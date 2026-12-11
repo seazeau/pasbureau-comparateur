@@ -10,11 +10,13 @@ import {
   Ruler,
 } from 'lucide-react';
 import { products } from '@/data/products';
-import { seoCategories } from '@/data/categories';
+import { seoCategories, filterProductsForCategory } from '@/data/categories';
 import { duels } from '@/data/duels';
 import { guides } from '@/data/guides';
+import { merchantPromos, LAST_PRICE_CHECK_SHORT } from '@/data/promos';
 import { ProductComparator } from '@/components/ProductComparator';
 import { DeskFitChecker } from '@/components/DeskFitChecker';
+import { PromosBanner } from '@/components/PromosBanner';
 import {
   EditorialPicksSection,
   EditorialAuthoritySection,
@@ -118,23 +120,35 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Quick Category Shortcuts */}
+          {/* Quick Category Shortcuts with live model counts (quel-canape.fr style) */}
           <div className="mt-10 flex flex-wrap items-center gap-2 border-t border-zinc-200 pt-6">
             <span className="mr-1 text-xs font-semibold uppercase tracking-wider text-zinc-400">
-              Sélections rapides :
+              Par critère :
             </span>
-            {seoCategories.map((cat) => (
-              <Link
-                key={cat.slug}
-                href={`/meilleur/${cat.slug}`}
-                className="rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-700 transition-colors hover:border-emerald-700 hover:text-emerald-800"
-              >
-                {cat.title}
-              </Link>
-            ))}
+            {seoCategories.map((cat) => {
+              const count = filterProductsForCategory(cat.slug, products).length;
+              return (
+                <Link
+                  key={cat.slug}
+                  href={`/meilleur/${cat.slug}`}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-700 transition-colors hover:border-emerald-700 hover:text-emerald-800"
+                >
+                  <span>{cat.title.replace(/^Meilleur tapis (de marche )?/i, '')}</span>
+                  <span className="rounded bg-zinc-100 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-zinc-600 tabular-nums">
+                    {count}
+                  </span>
+                </Link>
+              );
+            })}
+            <span className="ml-auto hidden font-mono text-[11px] text-zinc-400 sm:inline">
+              Prix relevés le {LAST_PRICE_CHECK_SHORT}
+            </span>
           </div>
         </div>
       </section>
+
+      {/* Verified Promos & Discount Codes Strip */}
+      <PromosBanner promos={merchantPromos} />
 
       {/* Editorial Top 3 Picks */}
       <EditorialPicksSection products={products} />

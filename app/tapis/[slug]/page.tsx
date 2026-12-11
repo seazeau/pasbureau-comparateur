@@ -24,6 +24,7 @@ import { NoiseGauge } from '@/components/NoiseGauge';
 import { SofaClearanceVisual } from '@/components/SofaClearanceVisual';
 import { MobileStickyOfferBar } from '@/components/MobileStickyOfferBar';
 import { PriceAlertBox } from '@/components/PriceAlertBox';
+import { LAST_PRICE_CHECK_FULL } from '@/data/promos';
 import { JsonLd } from '@/components/JsonLd';
 import { buildBreadcrumbJsonLd, buildProductJsonLd } from '@/lib/seo';
 
@@ -309,7 +310,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
               </div>
               <p className="mt-1 text-xs text-zinc-500">
                 {sortedOffers.length} marchand{sortedOffers.length > 1 ? 's' : ''} référencé
-                {sortedOffers.length > 1 ? 's' : ''} en France
+                {sortedOffers.length > 1 ? 's' : ''} ·{' '}
+                <span className="font-mono text-zinc-600">relevé le {LAST_PRICE_CHECK_FULL}</span>
               </p>
 
               <div className="mt-4 space-y-3">

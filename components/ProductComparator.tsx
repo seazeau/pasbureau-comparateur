@@ -28,6 +28,7 @@ import {
 } from '@/data/products';
 import { MerchantButton } from './MerchantButton';
 import { AffiliateDisclosure } from './AffiliateDisclosure';
+import { LAST_PRICE_CHECK_SHORT } from '@/data/promos';
 
 interface ProductComparatorProps {
   products: Product[];
@@ -551,11 +552,16 @@ export function ProductComparator({ products }: ProductComparatorProps) {
 
                 {/* Offers + Compare toggle + Product link */}
                 <div className="mt-5 border-t border-zinc-100 pt-4">
+                  <div className="mb-2 flex items-center justify-between text-[11px] text-zinc-400">
+                    <span>Meilleures offres constatées</span>
+                    <span className="font-mono">Relevé le {LAST_PRICE_CHECK_SHORT}</span>
+                  </div>
                   <div className="flex flex-wrap gap-2">
                     {sortedOffers.map((offer, idx) => (
                       <MerchantButton
                         key={`${product.id}-${offer.merchant}`}
                         offer={offer}
+                        productSlug={product.slug}
                         variant={idx === 0 ? 'primary' : 'secondary'}
                         className="flex-1 min-w-[165px]"
                       />

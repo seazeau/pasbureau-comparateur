@@ -3,7 +3,8 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { Menu, X, ChevronDown, Footprints } from 'lucide-react';
-import { seoCategories } from '@/data/categories';
+import { seoCategories, filterProductsForCategory } from '@/data/categories';
+import { products } from '@/data/products';
 
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -61,18 +62,24 @@ export function Header() {
               <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
             {catOpen && (
-              <div className="absolute left-0 top-full w-60 pt-1">
+              <div className="absolute left-0 top-full w-72 pt-1">
                 <div className="rounded-xl border border-zinc-200 bg-white p-1.5 shadow-lg">
-                  {seoCategories.map((cat) => (
-                    <Link
-                      key={cat.slug}
-                      href={`/meilleur/${cat.slug}`}
-                      onClick={() => setCatOpen(false)}
-                      className="block rounded-lg px-3 py-2 text-sm text-zinc-700 transition-colors hover:bg-zinc-50 hover:text-emerald-800"
-                    >
-                      {cat.title}
-                    </Link>
-                  ))}
+                  {seoCategories.map((cat) => {
+                    const count = filterProductsForCategory(cat.slug, products).length;
+                    return (
+                      <Link
+                        key={cat.slug}
+                        href={`/meilleur/${cat.slug}`}
+                        onClick={() => setCatOpen(false)}
+                        className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-sm text-zinc-700 transition-colors hover:bg-zinc-50 hover:text-emerald-800"
+                      >
+                        <span className="truncate">{cat.title}</span>
+                        <span className="shrink-0 rounded bg-zinc-100 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-zinc-500 tabular-nums">
+                          {count}
+                        </span>
+                      </Link>
+                    );
+                  })}
                   <div className="my-1 border-t border-zinc-100" />
                   <Link
                     href="/comparatif"

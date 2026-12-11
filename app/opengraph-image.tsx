@@ -78,7 +78,7 @@ export default function OpenGraphImage() {
             Le bon tapis de marche sous bureau, sans erreur de taille ni de bruit.
           </div>
           <div style={{ display: 'flex', fontSize: '25px', color: '#a1a1aa', lineHeight: 1.35 }}>
-            22 walking pads et tapis compacts · Filtres temps reel · Quiz 4 questions · 16 duels
+            27 walking pads et tapis compacts · Filtres temps reel · Quiz 4 questions · 20 duels
           </div>
         </div>
 

@@ -459,6 +459,115 @@ export const duels: ProductDuel[] = [
       { label: 'Prix indicatif', productAValue: '699 €', productBValue: '899 €', winner: 'A', note: '200 € d’écart en faveur du R2.' },
     ],
   },
+  {
+    slug: 'walkingpad-z3-hybrid-vs-walkingpad-a1-pro',
+    title: 'WalkingPad Z3 Hybrid+ vs WalkingPad A1 Pro',
+    metaTitle: 'WalkingPad Z3 Hybrid+ vs A1 Pro : Faut-il choisir la nouveauté 2026 ? | PasBureau',
+    metaDescription:
+      'Duel KingSmith 2026 : WalkingPad Z3 Hybrid+ (549 €, 10 km/h) face au best-seller WalkingPad A1 Pro (449 €, 47 dB).',
+    productASlug: 'walkingpad-z3-hybrid',
+    productBSlug: 'walkingpad-a1-pro',
+    intro:
+      'Le nouveau WalkingPad Z3 Hybrid+ ajoute une rampe et monte à 10 km/h pour 100 € de plus que l’A1 Pro. Voici lequel correspond le mieux à votre usage.',
+    winnerSlug: 'walkingpad-a1-pro',
+    verdictSummary:
+      'Si vous achetez votre tapis uniquement pour marcher sous un bureau assis-debout, l’A1 Pro reste 100 € moins cher, plus fin (12,9 cm) et légèrement plus silencieux (47 dB). En revanche, si vous voulez aussi trottiner à 8–10 km/h le soir, le Z3 Hybrid+ est le meilleur 2-en-1 pliable de 2026.',
+    chooseAIf: [
+      'Vous voulez marcher sous le bureau ET faire du jogging léger jusqu’à 10 km/h',
+      'Vous appréciez la sécurité d’une rampe rabattable sans payer les 699 € du R2',
+    ],
+    chooseBIf: [
+      'Vous ne comptez jamais courir et voulez le silence maximal (47 dB) + 100 € d’économie',
+      'Vous avez besoin d’une épaisseur sous 13 cm pour passer sous un canapé',
+    ],
+    criteria: [
+      { label: 'Vitesse maximale', productAValue: '10 km/h (2-en-1)', productBValue: '6 km/h (marche)', winner: 'A', note: 'Le Z3 Hybrid+ ouvre le jogging léger.' },
+      { label: 'Niveau sonore', productAValue: '49 dB', productBValue: '47 dB', winner: 'B', note: 'L’A1 Pro reste la référence en visioconférence.' },
+      { label: 'Épaisseur pliée', productAValue: '14,5 cm', productBValue: '12,9 cm', winner: 'B', note: 'L’A1 Pro glisse sous plus de canapés.' },
+      { label: 'Prix indicatif', productAValue: '549 €', productBValue: '449 €', winner: 'B', note: '100 € moins cher sur l’A1 Pro.' },
+    ],
+  },
+  {
+    slug: 'flexispot-motionx-vs-walkingpad-a1-pro',
+    title: 'FlexiSpot MotionX vs WalkingPad A1 Pro',
+    metaTitle: 'FlexiSpot MotionX vs WalkingPad A1 Pro : Meilleur tapis de bureau 2026 ? | PasBureau',
+    metaDescription:
+      'Match des rois du télétravail : FlexiSpot MotionX (369 €, 46 dB, dès 0,5 km/h) contre WalkingPad A1 Pro (449 €, pliable 180°).',
+    productASlug: 'flexispot-motionx-gp01',
+    productBSlug: 'walkingpad-a1-pro',
+    intro:
+      'Deux des meilleurs tapis dédiés au bureau assis-debout en 2026 : d’un côté le silence et la progressivité dès 0,5 km/h de FlexiSpot, de l’autre le pliage en deux à 180° de KingSmith.',
+    winnerSlug: 'walkingpad-a1-pro',
+    verdictSummary:
+      'Match extrêmement serré ! Si vous laissez le tapis à plat sous votre bureau ou sous un lit, le FlexiSpot MotionX est une pépite : 80 € moins cher, 46 dB, 120 kg max et démarrage dès 0,5 km/h. Si vous devez le plier en deux chaque soir pour libérer le salon, l’A1 Pro garde l’avantage.',
+    chooseAIf: [
+      'Vous travaillez souvent au clavier et voulez un démarrage doux dès 0,5 km/h',
+      'Vous voulez économiser 80 € avec 120 kg de charge max et 46 dB',
+    ],
+    chooseBIf: [
+      'Vous avez besoin du pliage à 180° (82 cm) pour le ranger dans un placard',
+      'Vous mesurez plus d’1,80 m (bande 120 cm vs 115 cm)',
+    ],
+    criteria: [
+      { label: 'Niveau sonore', productAValue: '46 dB', productBValue: '47 dB', winner: 'A', note: 'Silence exceptionnel sur les deux, micro-avantage FlexiSpot.' },
+      { label: 'Pliage', productAValue: 'Plat rigide (131 cm)', productBValue: 'Pliable 180° (82 cm)', winner: 'B', note: 'Gros avantage rangement pour l’A1 Pro.' },
+      { label: 'Prix indicatif', productAValue: '369 €', productBValue: '449 €', winner: 'A', note: '80 € d’économie sur le FlexiSpot.' },
+      { label: 'Poids max utilisateur', productAValue: '120 kg', productBValue: '105 kg', winner: 'A', note: 'Plus de marge mécanique sur le MotionX.' },
+    ],
+  },
+  {
+    slug: 'urevo-cyberpad-vs-urevo-strol-2s-pro',
+    title: 'Urevo CyberPad vs Urevo Strol 2S Pro',
+    metaTitle: 'Urevo CyberPad (14 %) vs Strol 2S Pro (9 %) : Quel tapis incliné ? | PasBureau',
+    metaDescription:
+      'Duel des meilleurs tapis inclinés motorisés Urevo : CyberPad (349 €, 14 %, 48 dB) face au Strol 2S Pro (429 €, 2-en-1 12 km/h).',
+    productASlug: 'urevo-cyberpad',
+    productBSlug: 'urevo-strol-2s-pro',
+    intro:
+      'Deux tapis compacts à inclinaison motorisée signés Urevo : le CyberPad grimpe jusqu’à 14 % sous un bureau, tandis que le Strol 2S Pro s’arrête à 9 % mais ajoute une rampe pour courir à 12 km/h.',
+    winnerSlug: 'urevo-cyberpad',
+    verdictSummary:
+      'Pour 80 € de moins, l’Urevo CyberPad est plus silencieux (48 vs 52 dB), plus léger (26 vs 31 kg) et grimpe jusqu’à 14 % : c’est le meilleur choix si vous marchez en côte. Choisissez le Strol 2S Pro uniquement si vous voulez aussi courir jusqu’à 12 km/h.',
+    chooseAIf: [
+      'Vous voulez la pente la plus forte (14 %) dans un format silencieux sous bureau',
+      'Vous voulez économiser 80 € et 5 kg sur la balance',
+    ],
+    chooseBIf: [
+      'Vous voulez aussi faire du jogging jusqu’à 12 km/h avec rampe de sécurité',
+    ],
+    criteria: [
+      { label: 'Inclinaison motorisée', productAValue: '14 % max', productBValue: '9 % max', winner: 'A', note: 'Le CyberPad est la référence marche inclinée 2026.' },
+      { label: 'Vitesse maximale', productAValue: '6,4 km/h', productBValue: '12 km/h (2-en-1)', winner: 'B', note: 'Seul le Strol 2S Pro permet de courir.' },
+      { label: 'Niveau sonore', productAValue: '48 dB', productBValue: '52 dB', winner: 'A', note: 'Nettement plus discret sur le CyberPad.' },
+      { label: 'Prix indicatif', productAValue: '349 €', productBValue: '429 €', winner: 'A', note: '80 € moins cher sur le CyberPad.' },
+    ],
+  },
+  {
+    slug: 'domyos-w500b-vs-domyos-w900b',
+    title: 'Domyos W500B vs Domyos W900B',
+    metaTitle: 'Decathlon Domyos W500B vs W900B : Quel tapis de marche choisir ? | PasBureau',
+    metaDescription:
+      'Comparatif 100 % Decathlon : Domyos W500B (399 €, sous bureau 13,5 cm) face au Domyos W900B (549 €, inclinaison motorisée 10 %, 10 km/h).',
+    productASlug: 'domyos-w500b',
+    productBSlug: 'domyos-w900b',
+    intro:
+      'Chez Decathlon, le W500B et le W900B partagent la charge de 130 kg et le SAV 10 ans, mais répondent à deux besoins distincts : télétravail discret vs marche sportive inclinée.',
+    winnerSlug: 'domyos-w500b',
+    verdictSummary:
+      'Pour marcher sous un bureau assis-debout et ranger le tapis sous un lit (13,5 cm), seul le W500B convient, pour 150 € de moins. Le W900B est en revanche bien supérieur pour de la marche sportive intense grâce à son inclinaison motorisée à 10 % et sa bande de 130 × 45 cm.',
+    chooseAIf: [
+      'Vous voulez un tapis sous bureau facile à glisser sous un lit (13,5 cm) sous 400 €',
+    ],
+    chooseBIf: [
+      'Vous privilégiez la marche sportive avec pente motorisée 10 % et grande bande 130 × 45 cm',
+    ],
+    criteria: [
+      { label: 'Usage sous bureau', productAValue: 'Oui (13,5 cm)', productBValue: 'Non (console / 22 cm)', winner: 'A', note: 'Critère décisif pour le télétravail.' },
+      { label: 'Inclinaison motorisée', productAValue: 'Aucune', productBValue: '10 % motorisée', winner: 'B', note: 'Gros plus cardio sur le W900B.' },
+      { label: 'Vitesse & Bande', productAValue: '8 km/h · 125×43 cm', productBValue: '10 km/h · 130×45 cm', winner: 'B', note: 'Plus spacieux et rapide sur le W900B.' },
+      { label: 'Prix Decathlon', productAValue: '399 €', productBValue: '549 €', winner: 'A', note: '150 € d’écart.' },
+    ],
+  },
 ];
 
 export function getDuelBySlug(slug: string): ProductDuel | undefined {

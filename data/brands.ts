@@ -166,6 +166,36 @@ export const brandHubs: BrandHub[] = [
       'Léger (20 kg) et équipé de 12 programmes intégrés',
     ],
   },
+  {
+    slug: 'flexispot',
+    name: 'FlexiSpot',
+    matchBrands: ['FlexiSpot'],
+    metaTitle: 'Tapis de marche FlexiSpot MotionX : Avis & Test Bureau | PasBureau',
+    metaDescription:
+      'Avis complet sur le walking pad FlexiSpot MotionX (GP01) : démarrage 0,5 km/h, 46 dB et compatibilité bureau assis-debout.',
+    tagline:
+      'Le spécialiste mondial du bureau assis-debout décline son expertise ergonomique sur le walking pad silencieux.',
+    savNote: 'Garantie 2 ans en Europe avec support client francophone.',
+    strengths: [
+      'Conçu nativement pour la frappe au clavier dès 0,5 km/h',
+      'Moteur très silencieux (46 dB) et finesse de 12,2 cm',
+    ],
+  },
+  {
+    slug: 'homefitnesscode',
+    name: 'HomeFitnessCode',
+    matchBrands: ['HomeFitnessCode'],
+    metaTitle: 'Tapis de marche HomeFitnessCode Z3 : Avis & Meilleur Prix | PasBureau',
+    metaDescription:
+      'Que vaut le tapis de marche HomeFitnessCode à moins de 160 € sur Decathlon ? Test, inclinaison 5 % et limites.',
+    tagline:
+      'La marque ultra-accessible qui popularise le walking pad incliné sous la barre des 160 € en France.',
+    savNote: 'Disponible en France via Decathlon Marketplace et Amazon.',
+    strengths: [
+      'Prix d’accès imbattable avec inclinaison manuelle 5 %',
+      'Format ultra-léger (19,5 kg) facile à ranger',
+    ],
+  },
 ];
 
 export function getBrandBySlug(slug: string): BrandHub | undefined {

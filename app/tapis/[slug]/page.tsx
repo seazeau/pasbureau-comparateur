@@ -18,6 +18,8 @@ import {
   getInclineLabel,
 } from '@/data/products';
 import { duels } from '@/data/duels';
+import { brandHubs } from '@/data/brands';
+import { seoCategories, filterProductsForCategory } from '@/data/categories';
 import { MerchantButton } from '@/components/MerchantButton';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { NoiseGauge } from '@/components/NoiseGauge';
@@ -69,7 +71,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
     })
     .slice(0, 3);
 
-  const relatedDuel = duels.find(
+  const brandHub = brandHubs.find((b) => b.matchBrands.includes(product.brand));
+  const matchingCategories = seoCategories.filter(
+    (cat) => filterProductsForCategory(cat.slug, [product]).length > 0
+  );
+  const relatedDuels = duels.filter(
     (d) => d.productASlug === product.slug || d.productBSlug === product.slug
   );
 
@@ -160,7 +166,16 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
               <div className="mt-3 flex flex-wrap items-baseline justify-between gap-4">
                 <div>
-                  <p className="text-sm font-medium text-zinc-500">{product.brand}</p>
+                  {brandHub ? (
+                    <Link
+                      href={`/marque/${brandHub.slug}`}
+                      className="text-sm font-medium text-emerald-800 hover:underline"
+                    >
+                      {product.brand}
+                    </Link>
+                  ) : (
+                    <p className="text-sm font-medium text-zinc-500">{product.brand}</p>
+                  )}
                   <h1 className="text-3xl font-bold tracking-tight text-zinc-950 sm:text-4xl">
                     {product.name}
                   </h1>
@@ -259,15 +274,50 @@ export default async function ProductPage({ params }: ProductPageProps) {
               </h2>
               <p className="mt-2.5 text-sm leading-relaxed text-zinc-700">{product.verdict}</p>
 
-              {relatedDuel && (
+              {matchingCategories.length > 0 && (
                 <div className="mt-5 border-t border-zinc-100 pt-4">
-                  <Link
-                    href={`/comparatif/${relatedDuel.slug}`}
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-800 hover:underline"
-                  >
-                    <Swords className="h-4 w-4" aria-hidden="true" />
-                    Voir le duel : {relatedDuel.title} →
-                  </Link>
+                  <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+                    Classé dans nos sélections
+                  </p>
+                  <div className="mt-2 flex flex-wrap gap-2">
+                    {matchingCategories.map((cat) => (
+                      <Link
+                        key={cat.slug}
+                        href={`/meilleur/${cat.slug}`}
+                        className="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 text-xs font-medium text-zinc-700 transition-colors hover:border-emerald-700 hover:text-emerald-800"
+                      >
+                        {cat.title}
+                      </Link>
+                    ))}
+                    {brandHub && (
+                      <Link
+                        href={`/marque/${brandHub.slug}`}
+                        className="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 text-xs font-medium text-zinc-700 transition-colors hover:border-emerald-700 hover:text-emerald-800"
+                      >
+                        Tous les modèles {brandHub.name}
+                      </Link>
+                    )}
+                  </div>
+                </div>
+              )}
+
+              {relatedDuels.length > 0 && (
+                <div className="mt-5 border-t border-zinc-100 pt-4">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+                    Duels face-à-face avec le {product.name}
+                  </p>
+                  <div className="mt-2 flex flex-wrap gap-2">
+                    {relatedDuels.map((duel) => (
+                      <Link
+                        key={duel.slug}
+                        href={`/comparatif/${duel.slug}`}
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-200 bg-emerald-50/60 px-3 py-1.5 text-xs font-semibold text-emerald-900 transition-colors hover:bg-emerald-100/70"
+                      >
+                        <Swords className="h-3.5 w-3.5" aria-hidden="true" />
+                        {duel.title}
+                      </Link>
+                    ))}
+                  </div>
                 </div>
               )}
             </section>

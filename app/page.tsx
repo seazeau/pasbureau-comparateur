@@ -313,6 +313,59 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Structured SEO Editorial Summary (Semantic depth without cluttering above-the-fold UX) */}
+      <section className="border-t border-zinc-200 bg-zinc-50/60" aria-labelledby="seo-guide-home">
+        <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+          <div className="max-w-3xl">
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-800">
+              L’essentiel à savoir
+            </p>
+            <h2 id="seo-guide-home" className="mt-1 text-xl font-bold tracking-tight text-zinc-950">
+              Bien choisir un tapis de marche sous bureau (walking pad) en 2026
+            </h2>
+          </div>
+
+          <div className="mt-6 grid gap-6 text-sm leading-relaxed text-zinc-600 md:grid-cols-3">
+            <div>
+              <h3 className="text-sm font-bold text-zinc-950">
+                Walking pad, 2-en-1 ou tapis de course compact ?
+              </h3>
+              <p className="mt-2">
+                Un <strong>walking pad sous bureau</strong> (sans rampe, 11 à 14 cm d’épaisseur,
+                vitesse max 6 km/h) est conçu pour marcher 1 à 4 heures par jour en travaillant
+                debout. Un <strong>tapis 2-en-1</strong> ajoute une rampe rabattable pour trottiner
+                jusqu’à 10–12 km/h, tandis qu’un <strong>tapis de course compact pliable</strong>{' '}
+                vise le vrai running (14–16 km/h et inclinaison motorisée).
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-sm font-bold text-zinc-950">
+                Moteur brushless, décibels et confort en appartement
+              </h3>
+              <p className="mt-2">
+                Pour enchaîner les visioconférences sans bruit parasite, privilégiez un{' '}
+                <strong>moteur brushless</strong> mesuré sous 49 dB à 2,5 km/h. Sur parquet
+                flottant, l’ajout d’un tapis de sol amortissant en caoutchouc réduit les
+                vibrations basses fréquences pour les voisins du dessous et protège le revêtement.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-sm font-bold text-zinc-950">
+                Dimensions utiles, poids max et entretien silicone
+              </h3>
+              <p className="mt-2">
+                Conservez idéalement 15 à 20 kg de marge sous la charge maximale annoncée et une
+                bande d’au moins 115–120 cm si vous mesurez plus d’1,78 m. Un entretien simple
+                (lubrification à l’huile 100 % silicone toutes les 30 h) évite la surchauffe et
+                prolonge la durée de vie de plusieurs années.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

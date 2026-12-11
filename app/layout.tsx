@@ -24,6 +24,10 @@ export const metadata: Metadata = {
     template: `%s`,
   },
   description: SITE_DESCRIPTION,
+  robots:
+    process.env.VERCEL_ENV === 'preview'
+      ? { index: false, follow: false }
+      : { index: true, follow: true },
   alternates: {
     canonical: '/',
   },

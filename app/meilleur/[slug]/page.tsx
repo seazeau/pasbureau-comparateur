@@ -18,7 +18,11 @@ import {
 import { MerchantButton } from '@/components/MerchantButton';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { JsonLd } from '@/components/JsonLd';
-import { buildBreadcrumbJsonLd, buildFaqJsonLd } from '@/lib/seo';
+import {
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  buildItemListJsonLd,
+} from '@/lib/seo';
 
 interface CategoryPageProps {
   params: Promise<{ slug: string }>;
@@ -58,6 +62,7 @@ export default async function CategorySeoPage({ params }: CategoryPageProps) {
       { name: 'Accueil', path: '/' },
       { name: category.title, path: `/meilleur/${category.slug}` },
     ]),
+    buildItemListJsonLd(category.h1, matchedProducts),
     buildFaqJsonLd(category.faq),
   ];
 
@@ -260,6 +265,45 @@ export default async function CategorySeoPage({ params }: CategoryPageProps) {
 
           <div className="mt-4">
             <AffiliateDisclosure />
+          </div>
+        </section>
+
+        {/* Structured Semantic Buying Guide for SEO */}
+        <section
+          className="mt-12 max-w-3xl space-y-5 rounded-2xl border border-zinc-200 bg-zinc-50/70 p-6"
+          aria-labelledby="guide-cat-heading"
+        >
+          <h2 id="guide-cat-heading" className="text-lg font-bold tracking-tight text-zinc-950">
+            Comment bien choisir son {category.title.toLowerCase()} ?
+          </h2>
+          <div className="space-y-3 text-sm leading-relaxed text-zinc-700">
+            <p>
+              Sur le segment <strong>{category.title.toLowerCase()}</strong>, ne vous fiez pas
+              uniquement à la puissance moteur « pic » affichée sur les fiches marchands. Les
+              vrais critères qui font la différence au bout de 6 mois d’utilisation sont le{' '}
+              <strong>type de moteur (brushless)</strong>, la{' '}
+              <strong>surface utile de la bande de marche</strong> (visez 115 à 125 cm si vous
+              dépassez 1,78 m) et la qualité du <strong>SAV en France</strong>.
+            </p>
+            <p>
+              Pour un usage en appartement ou en télétravail avec appels visio, privilégiez un
+              appareil sous les 50 dB et glissez systématiquement un{' '}
+              <strong>tapis de sol acoustique haute densité (6 à 10 mm)</strong> sous le châssis
+              afin d’absorber les vibrations transmises au parquet. Enfin, une lubrification rapide
+              à l’huile 100 % silicone toutes les 25 à 30 heures prolonge nettement la durée de
+              vie du moteur et de la bande.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3 pt-1 text-xs font-semibold">
+            <Link href="/trouver-mon-tapis" className="text-emerald-800 hover:underline">
+              Faire le quiz sélecteur (4 questions) →
+            </Link>
+            <Link href="/calculateur-pas" className="text-emerald-800 hover:underline">
+              Estimer vos pas &amp; calories →
+            </Link>
+            <Link href="/comparatif" className="text-emerald-800 hover:underline">
+              Voir tous nos duels face-à-face →
+            </Link>
           </div>
         </section>
 

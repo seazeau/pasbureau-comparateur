@@ -2,7 +2,9 @@ import { Product, CategoryFAQ } from '@/data/types';
 import { getBestOffer } from '@/data/products';
 
 export const SITE_NAME = 'PasBureau';
-export const SITE_URL = 'https://pasbureau.fr';
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://pasbureau.fr'
+).replace(/\/$/, '');
 export const SITE_DESCRIPTION =
   'Comparateur indépendant de tapis de marche sous bureau (walking pads) et tapis de course compacts pliables en France. Specs mesurées, quiz rapide et calculateur télétravail.';
 
@@ -21,6 +23,8 @@ export function buildBreadcrumbJsonLd(items: { name: string; path: string }[]) {
 
 export function buildProductJsonLd(product: Product) {
   const bestOffer = getBestOffer(product);
+  const priceValidUntil = '2026-12-31';
+
   return {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -32,6 +36,7 @@ export function buildProductJsonLd(product: Product) {
     description: product.tagline,
     image: `${SITE_URL}${product.image}`,
     sku: product.id,
+    url: `${SITE_URL}/tapis/${product.slug}`,
     review: {
       '@type': 'Review',
       reviewRating: {
@@ -55,7 +60,37 @@ export function buildProductJsonLd(product: Product) {
       availability: product.offers.some((o) => o.inStock)
         ? 'https://schema.org/InStock'
         : 'https://schema.org/OutOfStock',
+      offers: product.offers.map((o) => ({
+        '@type': 'Offer',
+        priceCurrency: 'EUR',
+        price: o.price,
+        priceValidUntil,
+        itemCondition: 'https://schema.org/NewCondition',
+        availability: o.inStock
+          ? 'https://schema.org/InStock'
+          : 'https://schema.org/OutOfStock',
+        seller: {
+          '@type': 'Organization',
+          name: o.merchant,
+        },
+        url: `${SITE_URL}/tapis/${product.slug}`,
+      })),
     },
+  };
+}
+
+export function buildItemListJsonLd(name: string, items: Product[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name,
+    numberOfItems: items.length,
+    itemListElement: items.map((product, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: product.name,
+      url: `${SITE_URL}/tapis/${product.slug}`,
+    })),
   };
 }
 

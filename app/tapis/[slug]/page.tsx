@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
+import { ProductProjectionHero } from '@/components/ProductProjectionHero';
 import { notFound } from 'next/navigation';
 import {
   Check,
@@ -188,17 +188,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
               <p className="mt-3 text-base leading-relaxed text-zinc-600">{product.tagline}</p>
 
-              {/* Product Image */}
-              <div className="relative mt-6 aspect-[16/10] w-full overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-100">
-                <Image
-                  src={product.image}
-                  alt={product.name}
-                  fill
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 66vw"
-                  className="object-cover"
-                />
-              </div>
+              {/* In-situ Lifestyle Photo + AR Spatial Dimension Overlay */}
+              <ProductProjectionHero product={product} />
 
               {/* Sub-ratings */}
               <div className="mt-6 grid gap-3 rounded-2xl border border-zinc-200 bg-zinc-50/70 p-5 sm:grid-cols-2">

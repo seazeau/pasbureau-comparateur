@@ -8,7 +8,7 @@ export const products: Product[] = [
     brand: 'KingSmith WalkingPad',
     category: 'walking-pad',
     price: 449,
-    image: '/images/walking-pad.jpg',
+    image: '/images/scene-pad-desk.jpg',
     tagline: 'La référence du tapis de marche pliable 180° ultra-silencieux pour le télétravail.',
     verdict:
       'Le WalkingPad A1 Pro reste le choix le plus équilibré pour travailler debout au quotidien. Son moteur brushless descend sous les 48 dB, son pliage breveté en deux divise son encombrement et le mode adaptatif par zones de pression fonctionne sans télécommande.',
@@ -73,7 +73,7 @@ export const products: Product[] = [
     brand: 'KingSmith WalkingPad',
     category: 'walking-pad',
     price: 349,
-    image: '/images/walking-pad.jpg',
+    image: '/images/scene-pad-desk.jpg',
     tagline: 'L’entrée de gamme pliable à 180° la plus légère et accessible de KingSmith.',
     verdict:
       'Avec ses 23 kg sur la balance et son tarif contenu sous les 350 €, le WalkingPad Z1 rend le pliage 180° accessible aux petits budgets. Moins sophistiqué que l’A1 Pro (pas de mode auto au pied), il reste silencieux et parfait pour 1 à 2 heures de marche quotidienne.',
@@ -132,7 +132,7 @@ export const products: Product[] = [
     brand: 'KingSmith WalkingPad',
     category: '2-en-1',
     price: 699,
-    image: '/images/tapis-2en1.jpg',
+    image: '/images/scene-2en1-living.jpg',
     tagline: 'Le 2-en-1 premium pliable à 180° pour marcher sous le bureau et courir jusqu’à 12 km/h.',
     verdict:
       'Le WalkingPad R2 réussit le pari difficile de combiner un vrai tapis pliable en deux avec une vitesse de pointe à 12 km/h. Une fois la rampe rabattue, il passe en mode marche (6 km/h) sous un bureau assis-debout, puis se range verticalement contre un mur en 15 cm d’épaisseur.',
@@ -197,7 +197,7 @@ export const products: Product[] = [
     brand: 'Decathlon Domyos',
     category: 'walking-pad',
     price: 399,
-    image: '/images/walking-pad-slim.jpg',
+    image: '/images/scene-pad-sofa.jpg',
     tagline: 'Le tapis de marche Decathlon robuste avec SAV local et pièces détachées garanties 10 ans.',
     verdict:
       'Le Domyos W500B mise sur la fiabilité et la sérénité d’achat chez Decathlon. Sa bande de 125 × 43 cm offre un confort supérieur aux mini-tapis d’entrée de gamme et il supporte jusqu’à 130 kg. En contrepartie, son châssis plat rigide ne se plie pas en deux.',
@@ -250,7 +250,7 @@ export const products: Product[] = [
     brand: 'Urevo',
     category: '2-en-1',
     price: 299,
-    image: '/images/tapis-2en1-silver.jpg',
+    image: '/images/scene-2en1-living.jpg',
     tagline: 'Le 2-en-1 le plus vendu sur Amazon : moteur 2,25 CV et petit prix sous 300 €.',
     verdict:
       'L’Urevo 2-en-1 est difficile à battre sur le ratio performances/prix. Avec son moteur de 2,25 CV (pic), il passe de 6 km/h sous le bureau à 12 km/h pour un footing léger. Ses finitions sont plus plastiques qu’un WalkingPad R2, mais il coûte plus de deux fois moins cher.',
@@ -309,7 +309,7 @@ export const products: Product[] = [
     brand: 'Citysports',
     category: 'walking-pad',
     price: 189,
-    image: '/images/walking-pad-slim.jpg',
+    image: '/images/scene-pad-sofa.jpg',
     tagline: 'Le tapis de marche sous bureau à moins de 200 € pour débuter sans se ruiner.',
     verdict:
       'Le Citysports WP2 est le modèle d’accès incontournable pour tester la marche au bureau avec un budget serré. Ultra-fin (12,5 cm) et léger, il fait le travail entre 2 et 4 km/h mais reste limité en longueur de bande et en amorti sur les très longues sessions.',
@@ -368,7 +368,7 @@ export const products: Product[] = [
     brand: 'Sperax',
     category: 'walking-pad',
     price: 259,
-    image: '/images/walking-pad-incline.jpg',
+    image: '/images/scene-pad-incline.jpg',
     tagline: 'Walking pad ultra-plat avec inclinaison manuelle et moteur silencieux 2,5 CV.',
     verdict:
       'Très populaire chez les télétravailleurs actifs, le Sperax se distingue des walking pads plats classiques par ses pieds d’inclinaison manuelle à 6 % qui boostent la dépense calorique sans augmenter la vitesse de marche.',
@@ -422,7 +422,7 @@ export const products: Product[] = [
     brand: 'Sportstech',
     category: 'walking-pad',
     price: 379,
-    image: '/images/walking-pad-slim.jpg',
+    image: '/images/scene-pad-sofa.jpg',
     tagline: 'Design allemand soigné, bande extra-large et amorti 4 couches pour les longues sessions.',
     verdict:
       'Le Sportstech sWalk est conçu pour ceux qui marchent 3 à 4 heures par jour au bureau. Son système d’amorti actif et ses bandes LED latérales qui changent de couleur selon la vitesse en font un appareil rassurant et agréable sous le pied.',
@@ -480,7 +480,7 @@ export const products: Product[] = [
     brand: 'Urevo',
     category: '2-en-1',
     price: 429,
-    image: '/images/tapis-2en1-silver.jpg',
+    image: '/images/scene-2en1-living.jpg',
     tagline: 'L’un des rares tapis 2-en-1 compacts dotés d’une vraie inclinaison motorisée à 9 %.',
     verdict:
       'Si vous cherchez à brûler davantage de calories sans courir, l’Urevo Strol 2S Pro coche une case quasi unique : une inclinaison motorisée jusqu’à 9 % pilotable en marchant, dans un format 2-en-1 capable de monter à 12 km/h.',
@@ -534,7 +534,7 @@ export const products: Product[] = [
     brand: 'Decathlon Domyos',
     category: 'tapis-de-course',
     price: 599,
-    image: '/images/tapis-course.jpg',
+    image: '/images/scene-running-home.jpg',
     tagline: 'Le tapis de course compact Decathlon avec inclinaison motorisée 10 % et 16 km/h.',
     verdict:
       'Pour ceux qui privilégient la vraie course à pied tout en manquant d’espace, le Domyos Run500 offre une grande bande de 130 × 45 cm, une inclinaison motorisée jusqu’à 10 % et un pliage vertical rapide. Il ne passe pas sous un bureau, mais surclasse tous les walking pads en running.',
@@ -594,7 +594,7 @@ export const products: Product[] = [
     brand: 'KingSmith WalkingPad',
     category: 'walking-pad',
     price: 499,
-    image: '/images/walking-pad.jpg',
+    image: '/images/scene-pad-desk.jpg',
     tagline: 'Le walking pad pliable à 180° le plus design et léger de la gamme premium KingSmith.',
     verdict:
       'Le WalkingPad C2 combine le pliage 180° emblématique de la marque avec un poids réduit de 25 kg et un châssis très soigné. Plus compact qu’un A1 Pro une fois plié, il sacrifie en revanche 5 kg de charge maximale (100 kg max).',
@@ -653,7 +653,7 @@ export const products: Product[] = [
     brand: 'KingSmith WalkingPad',
     category: 'walking-pad',
     price: 399,
-    image: '/images/walking-pad.jpg',
+    image: '/images/scene-pad-desk.jpg',
     tagline: 'L’alternative pliable à 180° ultra-fine (12,9 cm) pour le télétravail quotidien.',
     verdict:
       'Positionné entre le Z1 et l’A1 Pro, le WalkingPad P1 reprend la finesse de 12,9 cm et la largeur confortable de 41,5 cm de l’A1 Pro à un tarif plus doux, au prix d’un écran LED déporté sur la télécommande.',
@@ -711,7 +711,7 @@ export const products: Product[] = [
     brand: 'KingSmith WalkingPad',
     category: '2-en-1',
     price: 899,
-    image: '/images/tapis-2en1.jpg',
+    image: '/images/scene-2en1-living.jpg',
     tagline: 'Le fleuron pliable à 180° de KingSmith : écran OLED intégré, NFC et bande 46 cm.',
     verdict:
       'Le WalkingPad X21 est la vitrine technologique de KingSmith. Sa double articulation réduit son empreinte au sol à 0,16 m², sa bande de 46 cm est la plus large des pliables 180° et son écran OLED sur la rampe est ultra-lisible. Son seul frein : son prix proche de 900 €.',
@@ -776,7 +776,7 @@ export const products: Product[] = [
     brand: 'KingSmith WalkingPad',
     category: 'tapis-de-course',
     price: 799,
-    image: '/images/tapis-course.jpg',
+    image: '/images/scene-running-home.jpg',
     tagline: 'Tapis de course pliable à 180° avec accoudoirs latéraux pour un maintien rassurant.',
     verdict:
       'Le WalkingPad G1 répond au principal reproche fait aux tapis ultra-compacts en course : la stabilité latérale. Ses deux poignées latérales escamotables rassurent jusqu’à 12 km/h tout en conservant le pliage à 180°.',
@@ -834,7 +834,7 @@ export const products: Product[] = [
     brand: 'Urevo',
     category: 'walking-pad',
     price: 249,
-    image: '/images/walking-pad-incline.jpg',
+    image: '/images/scene-pad-incline.jpg',
     tagline: 'Walking pad poids plume (20 kg) avec petite inclinaison manuelle 3 % et 120 kg max.',
     verdict:
       'L’Urevo E3S est taillé pour être glissé sous un canapé chaque soir sans effort grâce à ses 20 kg et 12,5 cm d’épaisseur. Sa pente douce de 3 % active mieux les mollets que le plat tout en restant confortable pour taper au clavier.',
@@ -888,7 +888,7 @@ export const products: Product[] = [
     brand: 'Urevo',
     category: 'walking-pad',
     price: 219,
-    image: '/images/walking-pad-slim.jpg',
+    image: '/images/scene-pad-sofa.jpg',
     tagline: 'L’un des walking pads les plus fins (11,4 cm) et légers (18,5 kg) du marché français.',
     verdict:
       'Si votre priorité absolue est un appareil minuscule à glisser sous un canapé très bas (12 cm de dégagement), l’Urevo E4 fait référence avec 11,4 cm de haut et 18,5 kg seulement, tout en conservant un moteur discret de 48 dB.',
@@ -941,7 +941,7 @@ export const products: Product[] = [
     brand: 'DeerRun',
     category: 'walking-pad',
     price: 199,
-    image: '/images/walking-pad-slim.jpg',
+    image: '/images/scene-pad-sofa.jpg',
     tagline: 'Le best-seller ultra-fin (11 cm) sous 200 € avec application communautaire PitPat.',
     verdict:
       'Très présent sur les réseaux sociaux, le DeerRun Q1 Mini séduit par son profil ultra-plat de 11 cm et son tarif sous les 200 €. Il fait très bien son travail pour marcher 1h/jour, mais l’application PitPat obligatoire au premier démarrage peut agacer.',
@@ -994,7 +994,7 @@ export const products: Product[] = [
     brand: 'Mobvoi',
     category: '2-en-1',
     price: 329,
-    image: '/images/tapis-2en1-silver.jpg',
+    image: '/images/scene-2en1-living.jpg',
     tagline: 'Le 2-en-1 connecté (Apple Watch / Wear OS) avec rampe rabattable jusqu’à 12 km/h.',
     verdict:
       'Conçu par le spécialiste des montres connectées TicWatch, le Mobvoi Pro se démarque par sa synchronisation native avec les montres connectées et sa construction sérieuse sous 330 €. Sa bande de 102 cm limite toutefois la course rapide.',
@@ -1046,7 +1046,7 @@ export const products: Product[] = [
     brand: 'Sportstech',
     category: 'tapis-de-course',
     price: 419,
-    image: '/images/tapis-course.jpg',
+    image: '/images/scene-running-home.jpg',
     tagline: 'Tapis de course pliable compact avec inclinaison manuelle 3 niveaux jusqu’à 18 %.',
     verdict:
       'Un classique allemand pour la marche sportive et le footing léger en petit appartement. Son atout rare : une inclinaison manuelle jusqu’à 18 % et une ceinture cardio incluse, mais sa bande de 34,5 cm de large est nettement plus étroite que la moyenne.',
@@ -1105,7 +1105,7 @@ export const products: Product[] = [
     brand: 'Decathlon Domyos',
     category: 'tapis-de-course',
     price: 499,
-    image: '/images/tapis-course.jpg',
+    image: '/images/scene-running-home.jpg',
     tagline: 'Le tapis de course compact Decathlon sous 500 € : 14 km/h, 130 kg max et bande 45 cm.',
     verdict:
       'Pour 100 € de moins que le Run500, le Domyos Run100E garde une grande largeur de bande de 45 cm, une charge max de 130 kg et le SAV Decathlon 10 ans. Son inclinaison motorisée se limite à 3 %, suffisant pour simuler le plat extérieur.',
@@ -1159,7 +1159,7 @@ export const products: Product[] = [
     brand: 'Merach',
     category: 'walking-pad',
     price: 279,
-    image: '/images/walking-pad-incline.jpg',
+    image: '/images/scene-pad-incline.jpg',
     tagline: 'Walking pad incliné 6 % silencieux (48 dB) avec bande de 110 cm et app gratuite.',
     verdict:
       'Alternative sérieuse au Sperax, le Merach T12 ajoute 5 cm de longueur de bande (110 cm) tout en conservant une inclinaison manuelle de 6 % et un moteur discret à 48 dB sous les 280 €.',
@@ -1213,7 +1213,7 @@ export const products: Product[] = [
     brand: 'Fitfiu Fitness',
     category: 'tapis-de-course',
     price: 229,
-    image: '/images/tapis-course.jpg',
+    image: '/images/scene-running-home.jpg',
     tagline: 'Le tapis de course pliable premier prix sous 230 € pour le cardio occasionnel.',
     verdict:
       'Le Fitfiu MC-100 permet de s’équiper d’un tapis avec guidon jusqu’à 10 km/h pour le prix d’un walking pad d’entrée de gamme. Il convient aux petits gabarits pour de la marche rapide ou un footing léger, mais reste trop étroit pour du vrai running.',
@@ -1271,7 +1271,7 @@ export const products: Product[] = [
     brand: 'KingSmith WalkingPad',
     category: '2-en-1',
     price: 549,
-    image: '/images/tapis-2en1.jpg',
+    image: '/images/scene-2en1-living.jpg',
     tagline: 'La nouveauté 2026 pliable à 180° de KingSmith : ultra-fluide sous bureau et 10 km/h rampe levée.',
     verdict:
       'Le WalkingPad Z3 Hybrid+ comble enfin le fossé entre l’A1 Pro (marche seule) et le R2 (699 €). Plus léger et plus abordable que le R2, il conserve le pliage breveté 180° et ajoute un amorti nouvelle génération très agréable en télétravail.',
@@ -1330,7 +1330,7 @@ export const products: Product[] = [
     brand: 'FlexiSpot',
     category: 'walking-pad',
     price: 369,
-    image: '/images/walking-pad-slim.jpg',
+    image: '/images/scene-pad-sofa.jpg',
     tagline: 'Le walking pad pensé pour les bureaux assis-debout : démarre dès 0,5 km/h pour taper sans effort.',
     verdict:
       'Conçu par le leader des bureaux assis-debout, le FlexiSpot MotionX excelle dans les allures lentes de travail (0,5 à 3 km/h) où la précision au clavier prime. Très discret (46 dB) et fin (12,2 cm), il s’intègre idéalement sous n’importe quel bureau FlexiSpot ou standard.',
@@ -1383,7 +1383,7 @@ export const products: Product[] = [
     brand: 'Urevo',
     category: 'walking-pad',
     price: 349,
-    image: '/images/walking-pad-incline.jpg',
+    image: '/images/scene-pad-incline.jpg',
     tagline: 'La référence 2026 du walking pad inclinable motorisé (14 %) sous bureau.',
     verdict:
       'L’Urevo CyberPad révolutionne la marche sous bureau avec une inclinaison motorisée automatique jusqu’à 14 % pilotée par télécommande, dans un format sans rampe de seulement 14,5 cm. Redoutable pour brûler des calories sans courir.',
@@ -1437,7 +1437,7 @@ export const products: Product[] = [
     brand: 'Decathlon Domyos',
     category: '2-en-1',
     price: 549,
-    image: '/images/tapis-2en1-silver.jpg',
+    image: '/images/scene-2en1-living.jpg',
     tagline: 'Le tapis de marche rapide Decathlon jusqu’à 10 km/h avec inclinaison motorisée 10 %.',
     verdict:
       'Grand frère musclé du W500B, le Domyos W900B ajoute une inclinaison motorisée jusqu’à 10 %, une vitesse de 10 km/h et une grande bande de 130 × 45 cm tout en conservant le SAV Decathlon 10 ans. Un choix royal pour les marcheurs sportifs.',
@@ -1491,7 +1491,7 @@ export const products: Product[] = [
     brand: 'HomeFitnessCode',
     category: 'walking-pad',
     price: 159,
-    image: '/images/walking-pad-incline.jpg',
+    image: '/images/scene-pad-incline.jpg',
     tagline: 'Le walking pad premier prix avec inclinaison 5 % sous 160 € très vendu sur Decathlon.',
     verdict:
       'Avec un prix plancher autour de 159 €, le HomeFitnessCode Z3 démocratise la marche inclinée à 5 % sous le bureau. Ses finitions et son amorti restent basiques, mais c’est le ticket d’entrée le plus agressif du marché français.',

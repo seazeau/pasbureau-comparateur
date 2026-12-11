@@ -55,7 +55,7 @@ export function EditorialPicksSection({ products }: EditorialSectionsProps) {
           href="#comparateur"
           className="inline-flex items-center gap-1 text-xs font-semibold text-zinc-700 hover:text-emerald-800"
         >
-          Voir les 10 modèles en détail
+          Voir les {products.length} modèles en détail
           <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
         </a>
       </div>

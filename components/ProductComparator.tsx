@@ -39,7 +39,7 @@ type InclineFilter = 'all' | 'with' | 'without';
 
 export function ProductComparator({ products }: ProductComparatorProps) {
   const [category, setCategory] = useState<'all' | ProductCategory>('all');
-  const [maxPrice, setMaxPrice] = useState<number>(750);
+  const [maxPrice, setMaxPrice] = useState<number>(950);
   const [underSofa, setUnderSofa] = useState<boolean>(false);
   const [inclineFilter, setInclineFilter] = useState<InclineFilter>('all');
   const [minWeightKg, setMinWeightKg] = useState<number>(0);
@@ -68,14 +68,14 @@ export function ProductComparator({ products }: ProductComparatorProps) {
 
   const hasActiveFilters =
     category !== 'all' ||
-    maxPrice < 750 ||
+    maxPrice < 950 ||
     underSofa ||
     inclineFilter !== 'all' ||
     minWeightKg > 0;
 
   const resetFilters = () => {
     setCategory('all');
-    setMaxPrice(750);
+    setMaxPrice(950);
     setUnderSofa(false);
     setInclineFilter('all');
     setMinWeightKg(0);
@@ -209,14 +209,14 @@ export function ProductComparator({ products }: ProductComparatorProps) {
                 Budget max
               </label>
               <span className="font-mono text-xs font-semibold text-zinc-950 tabular-nums">
-                {maxPrice === 750 ? 'Tous prix' : `≤ ${maxPrice} €`}
+                {maxPrice === 950 ? 'Tous prix' : `≤ ${maxPrice} €`}
               </span>
             </div>
             <input
               id="filter-budget"
               type="range"
               min={200}
-              max={750}
+              max={950}
               step={25}
               value={maxPrice}
               onChange={(e) => setMaxPrice(Number(e.target.value))}
@@ -224,8 +224,8 @@ export function ProductComparator({ products }: ProductComparatorProps) {
             />
             <div className="mt-1 flex justify-between font-mono text-[10px] text-zinc-400">
               <span>200 €</span>
-              <span>450 €</span>
-              <span>750 €</span>
+              <span>550 €</span>
+              <span>950 €</span>
             </div>
           </div>
 

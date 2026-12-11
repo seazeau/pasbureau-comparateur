@@ -106,6 +106,66 @@ export const brandHubs: BrandHub[] = [
       'Ultra-fin (12,5 cm) et léger (22,5 kg), prêt à l’emploi',
     ],
   },
+  {
+    slug: 'deerrun',
+    name: 'DeerRun',
+    matchBrands: ['DeerRun'],
+    metaTitle: 'Tapis de marche DeerRun Q1 Mini : Avis & Test (2026) | PasBureau',
+    metaDescription:
+      'Que vaut le DeerRun Q1 Mini à moins de 200 € ? Épaisseur 11 cm, bruit 49 dB, application PitPat et alternatives.',
+    tagline:
+      'Le mini walking pad ultra-plat (11 cm) très populaire sur Amazon pour les petits espaces et budgets serrés.',
+    savNote: 'Vendu sur Amazon France avec garantie légale 2 ans et retour 30 jours.',
+    strengths: [
+      'Épaisseur record de 11 cm et 19 kg seulement',
+      'Tarif sous 200 € avec charge max de 120 kg',
+    ],
+  },
+  {
+    slug: 'mobvoi',
+    name: 'Mobvoi',
+    matchBrands: ['Mobvoi'],
+    metaTitle: 'Tapis de marche Mobvoi Home Treadmill Pro : Avis & Comparatif | PasBureau',
+    metaDescription:
+      'Test du Mobvoi Home Treadmill Pro 2-en-1 : compatibilité Wear OS / Apple Watch, 12 km/h et rangement 13 cm.',
+    tagline:
+      'Le spécialiste des objets connectés propose des tapis 2-en-1 bien construits et synchronisés avec les montres.',
+    savNote: 'Distribué en France via Amazon avec garantie 2 ans.',
+    strengths: [
+      'Intégration native Wear OS et Apple Watch',
+      'Format 2-en-1 jusqu’à 12 km/h sous 330 €',
+    ],
+  },
+  {
+    slug: 'merach',
+    name: 'Merach',
+    matchBrands: ['Merach'],
+    metaTitle: 'Tapis de marche Merach T12 : Avis, Inclinaison 6 % & Prix | PasBureau',
+    metaDescription:
+      'Avis complet sur le Merach T12 Walking Pad : inclinaison 6 %, 48 dB, bande 110 cm et application gratuite.',
+    tagline:
+      'Marque fitness montante offrant des walking pads inclinés silencieux avec une application 100 % gratuite.',
+    savNote: 'Disponible en France via Amazon Prime avec retour 30 jours.',
+    strengths: [
+      'Inclinaison manuelle 6 % et silence 48 dB sous 280 €',
+      'Application Merach gratuite sans abonnement requis',
+    ],
+  },
+  {
+    slug: 'fitfiu',
+    name: 'Fitfiu Fitness',
+    matchBrands: ['Fitfiu Fitness'],
+    metaTitle: 'Tapis de course Fitfiu MC-100 : Avis & Limites (2026) | PasBureau',
+    metaDescription:
+      'Notre avis honnête sur le Fitfiu MC-100 à 229 € : pour qui est fait ce tapis pliable premier prix ?',
+    tagline:
+      'Marque espagnole spécialisée dans les appareils de fitness d’entrée de gamme à prix plancher.',
+    savNote: 'Disponible sur Amazon France et Decathlon Marketplace.',
+    strengths: [
+      'Tapis pliable avec guidon le plus abordable sous 230 €',
+      'Léger (20 kg) et équipé de 12 programmes intégrés',
+    ],
+  },
 ];
 
 export function getBrandBySlug(slug: string): BrandHub | undefined {

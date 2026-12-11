@@ -31,8 +31,8 @@ export default function QuizPage() {
             Trouvez votre tapis de marche idéal
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-zinc-600 sm:text-base">
-            4 questions concrètes pour filtrer automatiquement notre base de 10 modèles et
-            isoler les 2 choix les plus cohérents pour votre quotidien.
+            4 questions concrètes pour filtrer automatiquement notre base de {products.length}{' '}
+            modèles et isoler les 2 choix les plus cohérents pour votre quotidien.
           </p>
         </div>
 

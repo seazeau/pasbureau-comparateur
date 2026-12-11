@@ -50,7 +50,7 @@ export default function HomePage() {
                 Le bon tapis de marche sous bureau, sans erreur de taille ni de bruit.
               </h1>
               <p className="mt-4 text-base leading-relaxed text-zinc-600">
-                Nous comparons les 10 meilleurs walking pads et tapis de course compacts sur les
+                Nous comparons {products.length} walking pads et tapis de course compacts sur les
                 mesures qui comptent vraiment : décibels en visio, hauteur pliée sous canapé,
                 longueur de bande et prix multi-marchands.
               </p>
@@ -74,7 +74,9 @@ export default function HomePage() {
 
               <div className="mt-7 grid grid-cols-3 gap-3 border-t border-zinc-200 pt-5">
                 <div>
-                  <p className="font-mono text-xl font-bold text-zinc-950 tabular-nums">10</p>
+                  <p className="font-mono text-xl font-bold text-zinc-950 tabular-nums">
+                    {products.length}
+                  </p>
                   <p className="text-xs text-zinc-500">Modèles analysés</p>
                 </div>
                 <div>

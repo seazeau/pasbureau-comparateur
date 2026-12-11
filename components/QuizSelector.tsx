@@ -16,7 +16,7 @@ interface QuizSelectorProps {
 type UsageAnswer = 'teletravail' | 'visio-silence' | 'marche-jogging' | 'running' | 'inclinaison';
 type HeightAnswer = 'under-175' | '175-185' | 'over-185';
 type StorageAnswer = 'under-sofa' | 'fold-180' | 'dedicated';
-type BudgetAnswer = 260 | 400 | 500 | 800;
+type BudgetAnswer = 260 | 400 | 500 | 1000;
 
 interface QuizAnswers {
   usage?: UsageAnswer;
@@ -127,7 +127,7 @@ const QUESTIONS = [
         desc: 'Accès aux références pliables 180° et inclinaison motorisée.',
       },
       {
-        value: 800 as BudgetAnswer,
+        value: 1000 as BudgetAnswer,
         label: 'Pas de limite (je veux le meilleur choix)',
         desc: 'Tous les modèles, y compris 2-en-1 premium et running compact.',
       },
@@ -304,8 +304,8 @@ export function QuizSelector({ products }: QuizSelectorProps) {
                 Vos 2 modèles recommandés sur mesure
               </h2>
               <p className="mt-0.5 text-sm text-zinc-600">
-                Sélection calculée parmi nos 10 appareils selon votre usage, votre taille, votre
-                rangement et votre budget.
+                Sélection calculée parmi nos {products.length} appareils selon votre usage, votre
+                taille, votre rangement et votre budget.
               </p>
             </div>
           </div>

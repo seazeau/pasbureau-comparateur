@@ -298,6 +298,167 @@ export const duels: ProductDuel[] = [
       { label: 'Prix Decathlon', productAValue: '399 €', productBValue: '599 €', winner: 'A', note: '200 € de différence.' },
     ],
   },
+  {
+    slug: 'walkingpad-a1-pro-vs-walkingpad-c2',
+    title: 'WalkingPad A1 Pro vs WalkingPad C2',
+    metaTitle: 'WalkingPad A1 Pro vs C2 : Lequel choisir en 2026 ? | PasBureau',
+    metaDescription:
+      'Duel 100 % KingSmith : WalkingPad A1 Pro (449 €) contre WalkingPad C2 (499 €). Poids, largeur de bande, silence et design.',
+    productASlug: 'walkingpad-a1-pro',
+    productBSlug: 'walkingpad-c2',
+    intro:
+      'Ces deux walking pads pliables à 180° se ressemblent beaucoup, mais le C2 coûte 50 € de plus pour un format légèrement plus léger et coloré. Lequel offre le meilleur équilibre ?',
+    winnerSlug: 'walkingpad-a1-pro',
+    verdictSummary:
+      'Le WalkingPad A1 Pro reste le choix le plus rationnel : 50 € moins cher, bande plus large (41,5 vs 40 cm), charge max supérieure (105 vs 100 kg) et moteur légèrement plus silencieux (47 dB). Le C2 ne s’impose que si vous voulez gagner 3 kg à porter et un look plus travaillé.',
+    chooseAIf: [
+      'Vous voulez le meilleur rapport confort/prix chez KingSmith (50 € de moins)',
+      'Vous appréciez les 41,5 cm de largeur et les 47 dB en visio',
+    ],
+    chooseBIf: [
+      'Vous privilégiez la légèreté (25 kg) et un design qui se fond dans le salon',
+    ],
+    criteria: [
+      { label: 'Prix indicatif', productAValue: '449 €', productBValue: '499 €', winner: 'A', note: '50 € d’économie sur l’A1 Pro.' },
+      { label: 'Largeur de bande', productAValue: '41,5 cm', productBValue: '40 cm', winner: 'A', note: 'Plus d’aisance sur l’A1 Pro.' },
+      { label: 'Poids de l’appareil', productAValue: '28 kg', productBValue: '25 kg', winner: 'B', note: '3 kg plus facile à déplacer sur le C2.' },
+      { label: 'Niveau sonore', productAValue: '47 dB', productBValue: '48 dB', winner: 'A', note: 'Deux champions du silence, léger avantage A1 Pro.' },
+    ],
+  },
+  {
+    slug: 'deerrun-q1-mini-vs-urevo-spacewalk-e4',
+    title: 'DeerRun Q1 Mini vs Urevo SpaceWalk E4',
+    metaTitle: 'DeerRun Q1 Mini vs Urevo E4 : Quel walking pad ultra-fin ? | PasBureau',
+    metaDescription:
+      'Comparatif des mini walking pads ultra-plats (11 cm) autour de 200 € : DeerRun Q1 Mini contre Urevo SpaceWalk E4.',
+    productASlug: 'deerrun-q1-mini',
+    productBSlug: 'urevo-spacewalk-e4',
+    intro:
+      'Deux poids plumes ultra-fins autour de 200 € conçus pour passer sous les canapés les plus bas. Voici comment trancher entre le viral DeerRun Q1 Mini et l’Urevo E4.',
+    winnerSlug: 'urevo-spacewalk-e4',
+    verdictSummary:
+      'L’Urevo SpaceWalk E4 l’emporte d’une courte tête pour sa mise en route sans contrainte (pas d’application obligatoire comme PitPat sur DeerRun) et son fonctionnement légèrement plus discret (48 dB). Le DeerRun Q1 Mini reste un bon choix si vous le trouvez en promo sous 190 €.',
+    chooseAIf: [
+      'Vous voulez payer sous la barre des 200 € et aimez les défis sur l’app PitPat',
+      'Vous avez besoin d’un châssis très court (115 cm)',
+    ],
+    chooseBIf: [
+      'Vous voulez brancher et marcher immédiatement sans créer de compte sur une app',
+      'Vous cherchez l’appareil le plus léger (18,5 kg) et discret (48 dB)',
+    ],
+    criteria: [
+      { label: 'Épaisseur', productAValue: '11,0 cm', productBValue: '11,4 cm', winner: 'A', note: 'Les deux passent sous presque tous les canapés.' },
+      { label: 'Poids', productAValue: '19 kg', productBValue: '18,5 kg', winner: 'B', note: 'Ultra-maniables tous les deux.' },
+      { label: 'Simplicité d’usage', productAValue: 'App PitPat requise', productBValue: 'Télécommande directe', winner: 'B', note: 'Net avantage ergonomie pour Urevo.' },
+      { label: 'Prix indicatif', productAValue: '199 €', productBValue: '219 €', winner: 'A', note: '20 € moins cher sur le DeerRun.' },
+    ],
+  },
+  {
+    slug: 'sperax-vs-merach-t12',
+    title: 'Sperax Walking Pad vs Merach T12',
+    metaTitle: 'Sperax vs Merach T12 : Meilleur walking pad incliné 6 % ? | PasBureau',
+    metaDescription:
+      'Duel des walking pads inclinés manuellement à 6 % sous 280 € : Sperax (46 dB) face au Merach T12 (bande 110 cm).',
+    productASlug: 'sperax-walking-pad-incline',
+    productBSlug: 'merach-t12',
+    intro:
+      'Vous voulez marcher en pente à 6 % sous votre bureau sans dépasser 280 € ? Le Sperax et le Merach T12 dominent ce créneau avec deux atouts différents.',
+    winnerSlug: 'sperax-walking-pad-incline',
+    verdictSummary:
+      'Le Sperax garde un léger avantage grâce à son silence record (46 dB), sa finesse (11,8 cm) et son prix 20 € inférieur. En revanche, si vous mesurez entre 1,75 m et 1,82 m, les 5 cm de bande supplémentaires du Merach T12 (110 cm) font une vraie différence.',
+    chooseAIf: [
+      'Vous cherchez le moteur le plus silencieux possible (46 dB) et 11,8 cm d’épaisseur',
+      'Vous mesurez moins d’1,76 m',
+    ],
+    chooseBIf: [
+      'Vous voulez une bande plus longue (110 cm vs 105 cm) et une app gratuite complète',
+    ],
+    criteria: [
+      { label: 'Niveau sonore', productAValue: '46 dB', productBValue: '48 dB', winner: 'A', note: 'Le Sperax est le plus silencieux du comparatif.' },
+      { label: 'Longueur de bande', productAValue: '105 cm', productBValue: '110 cm', winner: 'B', note: '5 cm de marge bienvenus sur le Merach.' },
+      { label: 'Inclinaison', productAValue: 'Manuelle 6 %', productBValue: 'Manuelle 6 %', winner: 'tie', note: 'Même pente efficace sur les deux modèles.' },
+      { label: 'Prix indicatif', productAValue: '259 €', productBValue: '279 €', winner: 'A', note: '20 € d’économie sur le Sperax.' },
+    ],
+  },
+  {
+    slug: 'domyos-run100e-vs-domyos-run500',
+    title: 'Domyos Run100E vs Domyos Run500',
+    metaTitle: 'Decathlon Domyos Run100E vs Run500 : Faut-il ajouter 100 € ? | PasBureau',
+    metaDescription:
+      'Comparatif des tapis de course compacts Decathlon : Run100E (499 €) contre Run500 (599 €). Inclinaison 3 % vs 10 %, 14 vs 16 km/h et bande.',
+    productASlug: 'domyos-run100e',
+    productBSlug: 'domyos-run500',
+    intro:
+      '100 € séparent les deux tapis de course compacts phares de Decathlon. Voici si l’investissement supplémentaire vers le Run500 vaut le coup pour vos entraînements.',
+    winnerSlug: 'domyos-run500',
+    verdictSummary:
+      'Pour 100 € de plus, le Domyos Run500 apporte une inclinaison motorisée à 10 % (contre seulement 3 % sur le Run100E), 10 cm de longueur de bande en plus (130 cm) et 16 km/h. Si vous courez régulièrement ou faites de la marche en côte, le Run500 est nettement supérieur.',
+    chooseAIf: [
+      'Votre budget est bloqué sous 500 € et vous courez sur le plat jusqu’à 12–13 km/h',
+    ],
+    chooseBIf: [
+      'Vous voulez une vraie inclinaison motorisée (10 %), 130 cm de bande et 16 km/h',
+    ],
+    criteria: [
+      { label: 'Inclinaison motorisée', productAValue: '3 % max', productBValue: '10 % max', winner: 'B', note: 'Écart majeur pour le cardio et la marche inclinée.' },
+      { label: 'Surface de course', productAValue: '120 × 45 cm', productBValue: '130 × 45 cm', winner: 'B', note: '10 cm plus confortable pour les grandes foulées.' },
+      { label: 'Vitesse maximale', productAValue: '14 km/h', productBValue: '16 km/h', winner: 'B', note: 'Mieux adapté au fractionné sur le Run500.' },
+      { label: 'Prix Decathlon', productAValue: '499 €', productBValue: '599 €', winner: 'A', note: '100 € d’économie sur le Run100E.' },
+    ],
+  },
+  {
+    slug: 'urevo-2-en-1-vs-mobvoi-home-treadmill-pro',
+    title: 'Urevo SpaceWalk 2-en-1 vs Mobvoi Home Treadmill Pro',
+    metaTitle: 'Urevo 2-en-1 vs Mobvoi Pro : Quel 2-en-1 autour de 300 € ? | PasBureau',
+    metaDescription:
+      'Duel des tapis 2-en-1 abordables (12 km/h) : Urevo SpaceWalk 2-en-1 (299 €) contre Mobvoi Home Treadmill Pro (329 €).',
+    productASlug: 'urevo-2-en-1',
+    productBSlug: 'mobvoi-home-treadmill-pro',
+    intro:
+      'Deux tapis 2-en-1 autour de 300 € capables de monter à 12 km/h. L’Urevo mise sur une bande plus longue et un poids plus léger, Mobvoi sur l’écosystème montres connectées.',
+    winnerSlug: 'urevo-2-en-1',
+    verdictSummary:
+      'L’Urevo SpaceWalk 2-en-1 reste plus équilibré : 30 € moins cher, 7 kg plus léger (27 vs 34 kg) et une bande plus longue de 6 cm (108 vs 102 cm). Le Mobvoi Pro n’a l’avantage que si vous tenez à la synchronisation native avec votre montre Wear OS / Apple Watch.',
+    chooseAIf: [
+      'Vous voulez le plus léger (27 kg), le moins cher (299 €) et 6 cm de bande en plus',
+    ],
+    chooseBIf: [
+      'Vous utilisez une montre Wear OS ou Apple Watch et voulez une synchro directe',
+    ],
+    criteria: [
+      { label: 'Longueur de bande', productAValue: '108 × 42 cm', productBValue: '102 × 42 cm', winner: 'A', note: '6 cm de confort en plus sur l’Urevo.' },
+      { label: 'Poids', productAValue: '27 kg', productBValue: '34 kg', winner: 'A', note: 'Plus facile à déplacer pour l’Urevo.' },
+      { label: 'Connectivité montre', productAValue: 'Basique', productBValue: 'Wear OS / Apple Watch', winner: 'B', note: 'Point fort unique de Mobvoi.' },
+      { label: 'Prix indicatif', productAValue: '299 €', productBValue: '329 €', winner: 'A', note: '30 € de moins sur l’Urevo.' },
+    ],
+  },
+  {
+    slug: 'walkingpad-r2-vs-walkingpad-x21',
+    title: 'WalkingPad R2 vs WalkingPad X21',
+    metaTitle: 'WalkingPad R2 vs X21 : Quel tapis pliable 180° haut de gamme ? | PasBureau',
+    metaDescription:
+      'Comparatif des deux fleurons pliables 180° KingSmith : WalkingPad R2 (699 €) face au WalkingPad X21 (899 €).',
+    productASlug: 'walkingpad-r2',
+    productBSlug: 'walkingpad-x21',
+    intro:
+      'Le R2 et le X21 représentent le haut de gamme pliable 180° de KingSmith jusqu’à 12 km/h. Faut-il dépenser 200 € de plus pour le X21 ?',
+    winnerSlug: 'walkingpad-r2',
+    verdictSummary:
+      'Pour un télétravailleur qui veut marcher sous son bureau ET courir le soir, le WalkingPad R2 est bien meilleur car sa rampe se rabat à plat (6 km/h sous bureau) pour 200 € de moins. Le X21 est un pur tapis de course design (bande 46 cm, écran OLED, NFC) qui ne passe pas sous un bureau.',
+    chooseAIf: [
+      'Vous voulez le vrai double usage marche sous bureau + course pour 200 € de moins',
+      'Vous cherchez une épaisseur pliée plus fine (15 cm vs 22,6 cm)',
+    ],
+    chooseBIf: [
+      'Vous ne marchez pas sous un bureau et voulez la bande la plus large (46 cm) + écran OLED',
+    ],
+    criteria: [
+      { label: 'Usage sous bureau', productAValue: 'Oui (rampe rabattue)', productBValue: 'Non', winner: 'A', note: 'Le R2 est un vrai 2-en-1.' },
+      { label: 'Largeur de bande', productAValue: '44 cm', productBValue: '46 cm', winner: 'B', note: 'Confort royal en course sur le X21.' },
+      { label: 'Épaisseur pliée', productAValue: '15 cm', productBValue: '22,6 cm', winner: 'A', note: 'Le R2 est plus fin contre un mur.' },
+      { label: 'Prix indicatif', productAValue: '699 €', productBValue: '899 €', winner: 'A', note: '200 € d’écart en faveur du R2.' },
+    ],
+  },
 ];
 
 export function getDuelBySlug(slug: string): ProductDuel | undefined {

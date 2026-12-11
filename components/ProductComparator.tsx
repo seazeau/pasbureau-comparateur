@@ -15,6 +15,9 @@ import {
   TrendingUp,
   ArrowRight,
   Check,
+  Scale,
+  X,
+  Plus,
 } from 'lucide-react';
 import { Product, ProductCategory } from '@/data/types';
 import {
@@ -41,6 +44,26 @@ export function ProductComparator({ products }: ProductComparatorProps) {
   const [minWeightKg, setMinWeightKg] = useState<number>(0);
   const [sortBy, setSortBy] = useState<SortOption>('rating');
   const [viewMode, setViewMode] = useState<'cards' | 'table'>('cards');
+
+  // Free multi-model side-by-side comparison (up to 3 models)
+  const [compareIds, setCompareIds] = useState<string[]>([]);
+  const [compareModalOpen, setCompareModalOpen] = useState<boolean>(false);
+
+  const toggleCompare = (id: string) => {
+    setCompareIds((prev) => {
+      if (prev.includes(id)) return prev.filter((item) => item !== id);
+      if (prev.length >= 3) return prev;
+      return [...prev, id];
+    });
+  };
+
+  const comparedProducts = useMemo(
+    () =>
+      compareIds
+        .map((id) => products.find((p) => p.id === id))
+        .filter((p): p is Product => Boolean(p)),
+    [compareIds, products]
+  );
 
   const hasActiveFilters =
     category !== 'all' ||
@@ -87,6 +110,20 @@ export function ProductComparator({ products }: ProductComparatorProps) {
       });
   }, [products, category, maxPrice, underSofa, inclineFilter, minWeightKg, sortBy]);
 
+  // Helper to highlight winners in side-by-side modal
+  const bestInCompare = useMemo(() => {
+    if (comparedProducts.length < 2) return null;
+    return {
+      rating: Math.max(...comparedProducts.map((p) => p.rating.overall)),
+      price: Math.min(...comparedProducts.map((p) => p.price)),
+      noise: Math.min(...comparedProducts.map((p) => p.specs.noiseLevelDb)),
+      foldedHeight: Math.min(...comparedProducts.map((p) => p.specs.foldedHeightCm)),
+      speed: Math.max(...comparedProducts.map((p) => p.specs.maxSpeedKmh)),
+      beltLength: Math.max(...comparedProducts.map((p) => p.specs.beltLengthCm)),
+      maxWeight: Math.max(...comparedProducts.map((p) => p.specs.maxWeightKg)),
+    };
+  }, [comparedProducts]);
+
   return (
     <section id="comparateur" className="scroll-mt-20">
       {/* Filter Bar */}
@@ -95,7 +132,7 @@ export function ProductComparator({ products }: ProductComparatorProps) {
           <div className="flex items-center gap-2">
             <SlidersHorizontal className="h-4 w-4 text-emerald-700" aria-hidden="true" />
             <h2 className="text-sm font-semibold text-zinc-950">
-              Filtrer les {products.length} modèles testés
+              Comparateur interactif ({products.length} modèles)
             </h2>
             <span className="rounded-md bg-zinc-200/80 px-2 py-0.5 font-mono text-xs font-medium text-zinc-700 tabular-nums">
               {filteredProducts.length} résultat{filteredProducts.length > 1 ? 's' : ''}
@@ -148,12 +185,8 @@ export function ProductComparator({ products }: ProductComparatorProps) {
 
         {/* Filter Controls Grid */}
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {/* Category */}
           <div>
-            <label
-              htmlFor="filter-category"
-              className="block text-xs font-medium text-zinc-600"
-            >
+            <label htmlFor="filter-category" className="block text-xs font-medium text-zinc-600">
               Catégorie
             </label>
             <select
@@ -169,7 +202,6 @@ export function ProductComparator({ products }: ProductComparatorProps) {
             </select>
           </div>
 
-          {/* Budget Max Slider */}
           <div>
             <div className="flex items-center justify-between">
               <label htmlFor="filter-budget" className="text-xs font-medium text-zinc-600">
@@ -196,12 +228,8 @@ export function ProductComparator({ products }: ProductComparatorProps) {
             </div>
           </div>
 
-          {/* Inclinaison */}
           <div>
-            <label
-              htmlFor="filter-incline"
-              className="block text-xs font-medium text-zinc-600"
-            >
+            <label htmlFor="filter-incline" className="block text-xs font-medium text-zinc-600">
               Inclinaison
             </label>
             <select
@@ -216,12 +244,8 @@ export function ProductComparator({ products }: ProductComparatorProps) {
             </select>
           </div>
 
-          {/* Poids Max Utilisateur */}
           <div>
-            <label
-              htmlFor="filter-weight"
-              className="block text-xs font-medium text-zinc-600"
-            >
+            <label htmlFor="filter-weight" className="block text-xs font-medium text-zinc-600">
               Poids max supporté
             </label>
             <select
@@ -237,7 +261,6 @@ export function ProductComparator({ products }: ProductComparatorProps) {
             </select>
           </div>
 
-          {/* Sort */}
           <div>
             <label htmlFor="filter-sort" className="block text-xs font-medium text-zinc-600">
               Trier par
@@ -256,7 +279,7 @@ export function ProductComparator({ products }: ProductComparatorProps) {
           </div>
         </div>
 
-        {/* Toggle Under Sofa (< 14 cm) */}
+        {/* Toggle Under Sofa (< 14 cm) + Compare tip */}
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200/80 pt-4">
           <button
             type="button"
@@ -282,8 +305,9 @@ export function ProductComparator({ products }: ProductComparatorProps) {
             <span>Passe sous un canapé / lit (hauteur pliée &lt; 14 cm)</span>
           </button>
 
-          <p className="text-xs text-zinc-500">
-            Astuce : comparez la longueur de bande si vous mesurez plus d’1,80 m.
+          <p className="flex items-center gap-1.5 text-xs text-zinc-500">
+            <Scale className="h-3.5 w-3.5 text-emerald-700" aria-hidden="true" />
+            Cliquez sur <strong className="font-semibold text-zinc-700">+ Comparer</strong> sur 2 ou 3 modèles pour un duel instantané.
           </p>
         </div>
       </div>
@@ -326,6 +350,7 @@ export function ProductComparator({ products }: ProductComparatorProps) {
             <tbody className="divide-y divide-zinc-200">
               {filteredProducts.map((product) => {
                 const bestOffer = getBestOffer(product);
+                const isSelected = compareIds.includes(product.id);
                 return (
                   <tr key={product.id} className="transition-colors hover:bg-zinc-50/70">
                     <td className="px-4 py-4">
@@ -349,7 +374,18 @@ export function ProductComparator({ products }: ProductComparatorProps) {
                           <div className="mt-0.5 flex items-center gap-2 text-xs text-zinc-500">
                             <span>{getCategoryLabel(product.category)}</span>
                             <span>·</span>
-                            <span className="font-medium text-emerald-800">{product.bestFor}</span>
+                            <button
+                              type="button"
+                              onClick={() => toggleCompare(product.id)}
+                              disabled={!isSelected && compareIds.length >= 3}
+                              className={`font-medium transition-colors ${
+                                isSelected
+                                  ? 'text-emerald-700'
+                                  : 'text-zinc-500 hover:text-zinc-900 disabled:opacity-40'
+                              }`}
+                            >
+                              {isSelected ? '✓ Comparé' : '+ Comparer'}
+                            </button>
                           </div>
                         </div>
                       </div>
@@ -396,7 +432,7 @@ export function ProductComparator({ products }: ProductComparatorProps) {
         </div>
       ) : null}
 
-      {/* Cards Grid (always shown on mobile/tablet, and on desktop when cards mode is active) */}
+      {/* Cards Grid */}
       {filteredProducts.length > 0 && (
         <div
           className={`mt-6 grid gap-5 md:grid-cols-2 ${
@@ -405,10 +441,13 @@ export function ProductComparator({ products }: ProductComparatorProps) {
         >
           {filteredProducts.map((product) => {
             const sortedOffers = [...product.offers].sort((a, b) => a.price - b.price);
+            const isSelected = compareIds.includes(product.id);
             return (
               <article
                 key={product.id}
-                className="flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-5 transition-shadow hover:shadow-md"
+                className={`flex flex-col justify-between rounded-2xl border bg-white p-5 transition-all hover:shadow-md ${
+                  isSelected ? 'border-emerald-700 ring-1 ring-emerald-700/30' : 'border-zinc-200'
+                }`}
               >
                 <div>
                   {/* Top row: Category + Best For + Score */}
@@ -510,7 +549,7 @@ export function ProductComparator({ products }: ProductComparatorProps) {
                   </dl>
                 </div>
 
-                {/* Offers + Link to product page */}
+                {/* Offers + Compare toggle + Product link */}
                 <div className="mt-5 border-t border-zinc-100 pt-4">
                   <div className="flex flex-wrap gap-2">
                     {sortedOffers.map((offer, idx) => (
@@ -522,10 +561,30 @@ export function ProductComparator({ products }: ProductComparatorProps) {
                       />
                     ))}
                   </div>
-                  <div className="mt-3 flex items-center justify-between text-xs">
-                    <span className="text-zinc-500">
-                      Pliage : <strong className="font-medium text-zinc-700">{getFoldingLabel(product.specs.foldingType)}</strong>
-                    </span>
+                  <div className="mt-3 flex items-center justify-between gap-2 text-xs">
+                    <button
+                      type="button"
+                      onClick={() => toggleCompare(product.id)}
+                      disabled={!isSelected && compareIds.length >= 3}
+                      className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-colors ${
+                        isSelected
+                          ? 'bg-emerald-50 text-emerald-800 border border-emerald-200'
+                          : 'border border-zinc-200 bg-white text-zinc-600 hover:border-zinc-300 hover:text-zinc-950 disabled:opacity-40'
+                      }`}
+                    >
+                      {isSelected ? (
+                        <>
+                          <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                          Dans le comparatif
+                        </>
+                      ) : (
+                        <>
+                          <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                          Comparer
+                        </>
+                      )}
+                    </button>
+
                     <Link
                       href={`/tapis/${product.slug}`}
                       className="inline-flex items-center gap-1 font-semibold text-zinc-900 hover:text-emerald-800"
@@ -544,6 +603,238 @@ export function ProductComparator({ products }: ProductComparatorProps) {
       <div className="mt-6">
         <AffiliateDisclosure />
       </div>
+
+      {/* Floating Multi-Model Comparison Dock */}
+      {comparedProducts.length > 0 && (
+        <div className="fixed inset-x-0 bottom-4 z-40 px-4">
+          <div className="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-3 rounded-2xl border border-zinc-800 bg-zinc-950 px-4 py-3 text-white shadow-2xl">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400">
+                <Scale className="h-4 w-4" aria-hidden="true" />
+                Duel ({comparedProducts.length}/3) :
+              </span>
+              {comparedProducts.map((p) => (
+                <span
+                  key={p.id}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-zinc-800 px-2.5 py-1 text-xs font-medium text-zinc-100"
+                >
+                  <span className="max-w-[130px] truncate">{p.name}</span>
+                  <button
+                    type="button"
+                    onClick={() => toggleCompare(p.id)}
+                    aria-label={`Retirer ${p.name}`}
+                    className="text-zinc-400 hover:text-white"
+                  >
+                    <X className="h-3.5 w-3.5" />
+                  </button>
+                </span>
+              ))}
+            </div>
+
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setCompareIds([])}
+                className="rounded-lg px-2.5 py-1.5 text-xs text-zinc-400 hover:text-white"
+              >
+                Vider
+              </button>
+              <button
+                type="button"
+                disabled={comparedProducts.length < 2}
+                onClick={() => setCompareModalOpen(true)}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-emerald-500 disabled:cursor-not-allowed disabled:opacity-40"
+              >
+                Comparer côte à côte
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Side-by-Side Comparison Modal */}
+      {compareModalOpen && comparedProducts.length >= 2 && bestInCompare && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-zinc-950/60 p-4 backdrop-blur-xs"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Comparatif côte à côte"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setCompareModalOpen(false);
+          }}
+        >
+          <div className="max-h-[90vh] w-full max-w-4xl overflow-y-auto rounded-2xl border border-zinc-200 bg-white p-5 shadow-2xl sm:p-6">
+            <div className="flex items-center justify-between border-b border-zinc-200 pb-4">
+              <div>
+                <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-800">
+                  Comparateur libre
+                </p>
+                <h3 className="text-lg font-bold text-zinc-950">
+                  Comparatif côte à côte ({comparedProducts.length} modèles)
+                </h3>
+              </div>
+              <button
+                type="button"
+                onClick={() => setCompareModalOpen(false)}
+                className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-zinc-200 text-zinc-600 hover:bg-zinc-50 hover:text-zinc-950"
+                aria-label="Fermer le comparatif"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full min-w-[540px] border-collapse text-left text-xs sm:text-sm">
+                <thead>
+                  <tr className="border-b border-zinc-200">
+                    <th className="w-36 px-3 py-3 text-xs font-semibold uppercase tracking-wider text-zinc-400">
+                      Critère
+                    </th>
+                    {comparedProducts.map((p) => (
+                      <th key={p.id} className="px-3 py-3 align-bottom">
+                        <div className="relative mb-2 h-20 w-28 overflow-hidden rounded-lg border border-zinc-200 bg-zinc-100">
+                          <Image src={p.image} alt={p.name} fill sizes="112px" className="object-cover" />
+                        </div>
+                        <Link
+                          href={`/tapis/${p.slug}`}
+                          onClick={() => setCompareModalOpen(false)}
+                          className="font-bold text-zinc-950 hover:text-emerald-800"
+                        >
+                          {p.name}
+                        </Link>
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-zinc-200">
+                  <tr>
+                    <td className="px-3 py-3 font-medium text-zinc-600">Note globale</td>
+                    {comparedProducts.map((p) => (
+                      <td
+                        key={p.id}
+                        className={`px-3 py-3 font-mono font-bold tabular-nums ${
+                          p.rating.overall === bestInCompare.rating
+                            ? 'bg-emerald-50/70 text-emerald-900'
+                            : 'text-zinc-900'
+                        }`}
+                      >
+                        {p.rating.overall.toFixed(1)}/10
+                      </td>
+                    ))}
+                  </tr>
+                  <tr>
+                    <td className="px-3 py-3 font-medium text-zinc-600">Prix indicatif</td>
+                    {comparedProducts.map((p) => (
+                      <td
+                        key={p.id}
+                        className={`px-3 py-3 font-mono font-bold tabular-nums ${
+                          p.price === bestInCompare.price
+                            ? 'bg-emerald-50/70 text-emerald-900'
+                            : 'text-zinc-900'
+                        }`}
+                      >
+                        {p.price} €
+                      </td>
+                    ))}
+                  </tr>
+                  <tr>
+                    <td className="px-3 py-3 font-medium text-zinc-600">Niveau sonore</td>
+                    {comparedProducts.map((p) => (
+                      <td
+                        key={p.id}
+                        className={`px-3 py-3 font-mono tabular-nums ${
+                          p.specs.noiseLevelDb === bestInCompare.noise
+                            ? 'bg-emerald-50/70 font-bold text-emerald-900'
+                            : 'text-zinc-700'
+                        }`}
+                      >
+                        {p.specs.noiseLevelDb} dB
+                      </td>
+                    ))}
+                  </tr>
+                  <tr>
+                    <td className="px-3 py-3 font-medium text-zinc-600">Hauteur pliée</td>
+                    {comparedProducts.map((p) => (
+                      <td
+                        key={p.id}
+                        className={`px-3 py-3 font-mono tabular-nums ${
+                          p.specs.foldedHeightCm === bestInCompare.foldedHeight
+                            ? 'bg-emerald-50/70 font-bold text-emerald-900'
+                            : 'text-zinc-700'
+                        }`}
+                      >
+                        {p.specs.foldedHeightCm} cm ({getFoldingLabel(p.specs.foldingType)})
+                      </td>
+                    ))}
+                  </tr>
+                  <tr>
+                    <td className="px-3 py-3 font-medium text-zinc-600">Surface de marche</td>
+                    {comparedProducts.map((p) => (
+                      <td
+                        key={p.id}
+                        className={`px-3 py-3 font-mono tabular-nums ${
+                          p.specs.beltLengthCm === bestInCompare.beltLength
+                            ? 'bg-emerald-50/70 font-bold text-emerald-900'
+                            : 'text-zinc-700'
+                        }`}
+                      >
+                        {p.specs.beltLengthCm} × {p.specs.beltWidthCm} cm
+                      </td>
+                    ))}
+                  </tr>
+                  <tr>
+                    <td className="px-3 py-3 font-medium text-zinc-600">Vitesse max</td>
+                    {comparedProducts.map((p) => (
+                      <td
+                        key={p.id}
+                        className={`px-3 py-3 font-mono tabular-nums ${
+                          p.specs.maxSpeedKmh === bestInCompare.speed
+                            ? 'bg-emerald-50/70 font-bold text-emerald-900'
+                            : 'text-zinc-700'
+                        }`}
+                      >
+                        {p.specs.maxSpeedKmh} km/h
+                      </td>
+                    ))}
+                  </tr>
+                  <tr>
+                    <td className="px-3 py-3 font-medium text-zinc-600">Inclinaison</td>
+                    {comparedProducts.map((p) => (
+                      <td key={p.id} className="px-3 py-3 text-zinc-700">
+                        {getInclineLabel(p.specs.incline, p.specs.inclinePercent)}
+                      </td>
+                    ))}
+                  </tr>
+                  <tr>
+                    <td className="px-3 py-3 font-medium text-zinc-600">Poids max</td>
+                    {comparedProducts.map((p) => (
+                      <td
+                        key={p.id}
+                        className={`px-3 py-3 font-mono tabular-nums ${
+                          p.specs.maxWeightKg === bestInCompare.maxWeight
+                            ? 'bg-emerald-50/70 font-bold text-emerald-900'
+                            : 'text-zinc-700'
+                        }`}
+                      >
+                        {p.specs.maxWeightKg} kg
+                      </td>
+                    ))}
+                  </tr>
+                  <tr>
+                    <td className="px-3 py-4 font-medium text-zinc-600">Meilleure offre</td>
+                    {comparedProducts.map((p) => (
+                      <td key={p.id} className="px-3 py-4">
+                        <MerchantButton offer={getBestOffer(p)} variant="primary" className="w-full" />
+                      </td>
+                    ))}
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 }

@@ -197,7 +197,7 @@ export const products: Product[] = [
     brand: 'Decathlon Domyos',
     category: 'walking-pad',
     price: 399,
-    image: '/images/walking-pad.jpg',
+    image: '/images/walking-pad-slim.jpg',
     tagline: 'Le tapis de marche Decathlon robuste avec SAV local et pièces détachées garanties 10 ans.',
     verdict:
       'Le Domyos W500B mise sur la fiabilité et la sérénité d’achat chez Decathlon. Sa bande de 125 × 43 cm offre un confort supérieur aux mini-tapis d’entrée de gamme et il supporte jusqu’à 130 kg. En contrepartie, son châssis plat rigide ne se plie pas en deux.',
@@ -250,7 +250,7 @@ export const products: Product[] = [
     brand: 'Urevo',
     category: '2-en-1',
     price: 299,
-    image: '/images/tapis-2en1.jpg',
+    image: '/images/tapis-2en1-silver.jpg',
     tagline: 'Le 2-en-1 le plus vendu sur Amazon : moteur 2,25 CV et petit prix sous 300 €.',
     verdict:
       'L’Urevo 2-en-1 est difficile à battre sur le ratio performances/prix. Avec son moteur de 2,25 CV (pic), il passe de 6 km/h sous le bureau à 12 km/h pour un footing léger. Ses finitions sont plus plastiques qu’un WalkingPad R2, mais il coûte plus de deux fois moins cher.',
@@ -309,7 +309,7 @@ export const products: Product[] = [
     brand: 'Citysports',
     category: 'walking-pad',
     price: 189,
-    image: '/images/walking-pad.jpg',
+    image: '/images/walking-pad-slim.jpg',
     tagline: 'Le tapis de marche sous bureau à moins de 200 € pour débuter sans se ruiner.',
     verdict:
       'Le Citysports WP2 est le modèle d’accès incontournable pour tester la marche au bureau avec un budget serré. Ultra-fin (12,5 cm) et léger, il fait le travail entre 2 et 4 km/h mais reste limité en longueur de bande et en amorti sur les très longues sessions.',
@@ -368,7 +368,7 @@ export const products: Product[] = [
     brand: 'Sperax',
     category: 'walking-pad',
     price: 259,
-    image: '/images/walking-pad.jpg',
+    image: '/images/walking-pad-incline.jpg',
     tagline: 'Walking pad ultra-plat avec inclinaison manuelle et moteur silencieux 2,5 CV.',
     verdict:
       'Très populaire chez les télétravailleurs actifs, le Sperax se distingue des walking pads plats classiques par ses pieds d’inclinaison manuelle à 6 % qui boostent la dépense calorique sans augmenter la vitesse de marche.',
@@ -422,7 +422,7 @@ export const products: Product[] = [
     brand: 'Sportstech',
     category: 'walking-pad',
     price: 379,
-    image: '/images/walking-pad.jpg',
+    image: '/images/walking-pad-slim.jpg',
     tagline: 'Design allemand soigné, bande extra-large et amorti 4 couches pour les longues sessions.',
     verdict:
       'Le Sportstech sWalk est conçu pour ceux qui marchent 3 à 4 heures par jour au bureau. Son système d’amorti actif et ses bandes LED latérales qui changent de couleur selon la vitesse en font un appareil rassurant et agréable sous le pied.',
@@ -480,7 +480,7 @@ export const products: Product[] = [
     brand: 'Urevo',
     category: '2-en-1',
     price: 429,
-    image: '/images/tapis-2en1.jpg',
+    image: '/images/tapis-2en1-silver.jpg',
     tagline: 'L’un des rares tapis 2-en-1 compacts dotés d’une vraie inclinaison motorisée à 9 %.',
     verdict:
       'Si vous cherchez à brûler davantage de calories sans courir, l’Urevo Strol 2S Pro coche une case quasi unique : une inclinaison motorisée jusqu’à 9 % pilotable en marchant, dans un format 2-en-1 capable de monter à 12 km/h.',

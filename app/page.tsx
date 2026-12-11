@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import {
   ArrowRight,
@@ -6,12 +7,18 @@ import {
   Swords,
   BookOpen,
   CheckCircle2,
+  Ruler,
 } from 'lucide-react';
 import { products } from '@/data/products';
 import { seoCategories } from '@/data/categories';
 import { duels } from '@/data/duels';
 import { guides } from '@/data/guides';
 import { ProductComparator } from '@/components/ProductComparator';
+import { DeskFitChecker } from '@/components/DeskFitChecker';
+import {
+  EditorialPicksSection,
+  EditorialAuthoritySection,
+} from '@/components/EditorialSections';
 import { JsonLd } from '@/components/JsonLd';
 import { SITE_NAME, SITE_URL } from '@/lib/seo';
 
@@ -29,66 +36,92 @@ export default function HomePage() {
     <>
       <JsonLd data={websiteJsonLd} />
 
-      {/* Hero Section */}
-      <section className="border-b border-zinc-200 bg-zinc-50/60">
-        <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-          <div className="max-w-3xl">
-            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-800">
-              Comparateur indépendant · France 2026
-            </p>
-            <h1 className="mt-3 text-3xl font-bold tracking-tight text-zinc-950 sm:text-5xl sm:leading-[1.1]">
-              Trouvez le tapis de marche sous bureau adapté à votre espace et votre budget.
-            </h1>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-zinc-600 sm:text-lg">
-              Comparez en un coup d’œil les 10 meilleurs walking pads et tapis de course
-              compacts pliables sur les vrais critères : hauteur pliée, bruit en décibels,
-              taille de bande et prix multi-marchands.
-            </p>
+      {/* Editorial Split Hero with Parisian Home Office Lifestyle Visual */}
+      <section className="border-b border-zinc-200 bg-zinc-50/70">
+        <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-6">
+              <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-800">
+                Comparateur indépendant · France 2026
+              </p>
+              <h1 className="mt-3 text-3xl font-bold tracking-tight text-zinc-950 sm:text-5xl sm:leading-[1.08]">
+                Le bon tapis de marche sous bureau, sans erreur de taille ni de bruit.
+              </h1>
+              <p className="mt-4 text-base leading-relaxed text-zinc-600">
+                Nous comparons les 10 meilleurs walking pads et tapis de course compacts sur les
+                mesures qui comptent vraiment : décibels en visio, hauteur pliée sous canapé,
+                longueur de bande et prix multi-marchands.
+              </p>
 
-            <div className="mt-7 flex flex-wrap items-center gap-3">
-              <a
-                href="#comparateur"
-                className="inline-flex items-center gap-2 rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-emerald-800"
-              >
-                Comparer les 10 modèles
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-              <Link
-                href="/trouver-mon-tapis"
-                className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 bg-white px-5 py-3 text-sm font-semibold text-zinc-900 transition-colors hover:border-zinc-400 hover:bg-zinc-50"
-              >
-                <Compass className="h-4 w-4 text-emerald-700" aria-hidden="true" />
-                Quiz sélecteur (30 s)
-              </Link>
-              <Link
-                href="/calculateur-pas"
-                className="inline-flex items-center gap-2 rounded-lg px-3 py-3 text-sm font-medium text-zinc-600 transition-colors hover:text-zinc-950"
-              >
-                <Calculator className="h-4 w-4" aria-hidden="true" />
-                Calculateur de pas
-              </Link>
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <a
+                  href="#comparateur"
+                  className="inline-flex items-center gap-2 rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-emerald-800"
+                >
+                  Ouvrir le comparateur
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+                <Link
+                  href="/trouver-mon-tapis"
+                  className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 bg-white px-5 py-3 text-sm font-semibold text-zinc-900 transition-colors hover:border-zinc-400 hover:bg-zinc-50"
+                >
+                  <Compass className="h-4 w-4 text-emerald-700" aria-hidden="true" />
+                  Quiz 4 questions
+                </Link>
+              </div>
+
+              <div className="mt-7 grid grid-cols-3 gap-3 border-t border-zinc-200 pt-5">
+                <div>
+                  <p className="font-mono text-xl font-bold text-zinc-950 tabular-nums">10</p>
+                  <p className="text-xs text-zinc-500">Modèles analysés</p>
+                </div>
+                <div>
+                  <p className="font-mono text-xl font-bold text-zinc-950 tabular-nums">4</p>
+                  <p className="text-xs text-zinc-500">Marchands France</p>
+                </div>
+                <div>
+                  <p className="font-mono text-xl font-bold text-emerald-800 tabular-nums">
+                    &lt; 50 dB
+                  </p>
+                  <p className="text-xs text-zinc-500">Repère appels visio</p>
+                </div>
+              </div>
             </div>
 
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-xs text-zinc-500">
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 text-emerald-700" aria-hidden="true" />
-                Specs vérifiées (dB, cm, kg)
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 text-emerald-700" aria-hidden="true" />
-                Offres WalkingPad, Decathlon, Amazon, FitnessBoutique
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 text-emerald-700" aria-hidden="true" />
-                Vrais défauts listés sans filtre
-              </span>
+            {/* Editorial Lifestyle Photo + Floating Spec Caption */}
+            <div className="lg:col-span-6">
+              <div className="relative overflow-hidden rounded-3xl border border-zinc-200 bg-zinc-200 shadow-lg">
+                <div className="relative aspect-[16/10] w-full">
+                  <Image
+                    src="/images/hero-workspace.jpg"
+                    alt="Bureau assis-debout en chêne avec walking pad pliable ultra-fin en appartement"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                </div>
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-zinc-200 bg-white/95 px-4 py-3 text-xs">
+                  <span className="inline-flex items-center gap-1.5 font-medium text-zinc-800">
+                    <CheckCircle2 className="h-3.5 w-3.5 text-emerald-700" aria-hidden="true" />
+                    Setup type : bureau 124 cm + tapis 47 dB + dalle acoustique 8 mm
+                  </span>
+                  <a
+                    href="#verificateur-bureau"
+                    className="inline-flex items-center gap-1 font-semibold text-emerald-800 hover:underline"
+                  >
+                    <Ruler className="h-3.5 w-3.5" aria-hidden="true" />
+                    Vérifier mes mesures
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
 
           {/* Quick Category Shortcuts */}
           <div className="mt-10 flex flex-wrap items-center gap-2 border-t border-zinc-200 pt-6">
             <span className="mr-1 text-xs font-semibold uppercase tracking-wider text-zinc-400">
-              Accès rapide :
+              Sélections rapides :
             </span>
             {seoCategories.map((cat) => (
               <Link
@@ -103,13 +136,26 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Main Interactive Comparator */}
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-        <ProductComparator products={products} />
+      {/* Editorial Top 3 Picks */}
+      <EditorialPicksSection products={products} />
+
+      {/* Main Interactive Comparator (with floating multi-model comparison dock) */}
+      <div className="border-t border-zinc-200 bg-zinc-50/40">
+        <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+          <ProductComparator products={products} />
+        </div>
       </div>
 
+      {/* Interactive Desk & Sofa Fit Checker */}
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <DeskFitChecker products={products} />
+      </div>
+
+      {/* High-Contrast Dark Editorial Section: 3 Mistakes + Methodology */}
+      <EditorialAuthoritySection />
+
       {/* Decision Tools Highlight */}
-      <section className="border-y border-zinc-200 bg-zinc-50/70">
+      <section className="border-b border-zinc-200 bg-zinc-50/70">
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
           <div className="grid gap-6 md:grid-cols-2">
             <div className="flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-6">
@@ -166,7 +212,6 @@ export default function HomePage() {
       {/* Popular Duels & Guides */}
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 lg:grid-cols-2">
-          {/* Duels */}
           <div>
             <div className="flex items-center gap-2">
               <Swords className="h-4 w-4 text-emerald-700" aria-hidden="true" />
@@ -199,7 +244,6 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Guides */}
           <div>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">

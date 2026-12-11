@@ -20,6 +20,9 @@ import {
 import { duels } from '@/data/duels';
 import { MerchantButton } from '@/components/MerchantButton';
 import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
+import { NoiseGauge } from '@/components/NoiseGauge';
+import { SofaClearanceVisual } from '@/components/SofaClearanceVisual';
+import { MobileStickyOfferBar } from '@/components/MobileStickyOfferBar';
 import { JsonLd } from '@/components/JsonLd';
 import { buildBreadcrumbJsonLd, buildProductJsonLd } from '@/lib/seo';
 
@@ -199,6 +202,15 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   </div>
                 ))}
               </div>
+
+              {/* Visual Acoustic & Sofa Clearance Gauges */}
+              <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                <NoiseGauge noiseDb={product.specs.noiseLevelDb} />
+                <SofaClearanceVisual
+                  foldedHeightCm={product.specs.foldedHeightCm}
+                  foldingLabel={getFoldingLabel(product.specs.foldingType)}
+                />
+              </div>
             </header>
 
             {/* Pros & Cons */}
@@ -377,6 +389,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
           </div>
         </section>
       </div>
+      <div className="h-16 lg:hidden" aria-hidden="true" />
+      <MobileStickyOfferBar productName={product.name} bestOffer={sortedOffers[0]} />
     </>
   );
 }

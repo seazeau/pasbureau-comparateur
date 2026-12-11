@@ -25,48 +25,43 @@ export const duels: ProductDuel[] = [
       'Vous avez déjà un espace sous un lit de 150 cm pour le ranger à plat',
     ],
     criteria: [
-      {
-        label: 'Niveau sonore',
-        productAValue: '47 dB (brushless)',
-        productBValue: '51 dB',
-        winner: 'A',
-        note: 'L’A1 Pro est nettement plus discret en appel visio.',
-      },
-      {
-        label: 'Compacité & rangement',
-        productAValue: 'Pliable 180° (82 × 55 × 12,9 cm)',
-        productBValue: 'Plat rigide (148 × 60 × 13,5 cm)',
-        winner: 'A',
-        note: 'Deux fois moins long une fois plié pour l’A1 Pro.',
-      },
-      {
-        label: 'Prix indicatif',
-        productAValue: '449 €',
-        productBValue: '399 €',
-        winner: 'B',
-        note: '50 € d’économie directe chez Decathlon.',
-      },
-      {
-        label: 'Vitesse maximale',
-        productAValue: '6 km/h',
-        productBValue: '8 km/h',
-        winner: 'B',
-        note: 'Le W500B permet une marche très rapide voire un léger trot.',
-      },
-      {
-        label: 'Surface de marche',
-        productAValue: '120 × 41,5 cm',
-        productBValue: '125 × 43 cm',
-        winner: 'B',
-        note: 'Plus de marge pour les grandes foulées sur le Domyos.',
-      },
-      {
-        label: 'Poids max utilisateur',
-        productAValue: '105 kg',
-        productBValue: '130 kg',
-        winner: 'B',
-        note: 'Net avantage robustesse pour le W500B.',
-      },
+      { label: 'Niveau sonore', productAValue: '47 dB (brushless)', productBValue: '51 dB', winner: 'A', note: 'L’A1 Pro est nettement plus discret en appel visio.' },
+      { label: 'Compacité & rangement', productAValue: 'Pliable 180° (82 × 55 × 12,9 cm)', productBValue: 'Plat rigide (148 × 60 × 13,5 cm)', winner: 'A', note: 'Deux fois moins long une fois plié pour l’A1 Pro.' },
+      { label: 'Prix indicatif', productAValue: '449 €', productBValue: '399 €', winner: 'B', note: '50 € d’économie directe chez Decathlon.' },
+      { label: 'Vitesse maximale', productAValue: '6 km/h', productBValue: '8 km/h', winner: 'B', note: 'Le W500B permet une marche très rapide voire un léger trot.' },
+      { label: 'Surface de marche', productAValue: '120 × 41,5 cm', productBValue: '125 × 43 cm', winner: 'B', note: 'Plus de marge pour les grandes foulées sur le Domyos.' },
+      { label: 'Poids max utilisateur', productAValue: '105 kg', productBValue: '130 kg', winner: 'B', note: 'Net avantage robustesse pour le W500B.' },
+    ],
+  },
+  {
+    slug: 'walkingpad-a1-pro-vs-walkingpad-z1',
+    title: 'WalkingPad A1 Pro vs WalkingPad Z1',
+    metaTitle: 'WalkingPad A1 Pro vs Z1 : Les 100 € d’écart sont-ils justifiés ? | PasBureau',
+    metaDescription:
+      'Faut-il acheter le WalkingPad A1 Pro (449 €) ou le WalkingPad Z1 (349 €) ? Bruit, mode adaptatif, poids, bande de marche et verdict.',
+    productASlug: 'walkingpad-a1-pro',
+    productBSlug: 'walkingpad-z1',
+    intro:
+      'Ces deux modèles KingSmith partagent le même pliage breveté à 180°, mais 100 € les séparent. Voici ce qui distingue vraiment le best-seller A1 Pro du Z1 plus récent et plus léger.',
+    winnerSlug: 'walkingpad-a1-pro',
+    verdictSummary:
+      'Si vous marchez plus de 2 heures par jour en visioconférence, l’A1 Pro justifie ses 100 € supplémentaires par son moteur brushless légèrement plus silencieux (47 vs 49 dB), sa bande un peu plus large et surtout son mode automatique au pied. Pour un budget serré ou un besoin de légèreté (23 kg), le Z1 est remarquable.',
+    chooseAIf: [
+      'Vous voulez le mode adaptatif qui ajuste la vitesse sans sortir la télécommande',
+      'Vous privilégiez le silence absolu (47 dB) et une finition supérieure',
+      'Vous marchez intensément chaque jour (moteur 1,25 CV)',
+    ],
+    chooseBIf: [
+      'Vous voulez économiser 100 € tout en gardant le pliage 180°',
+      'Vous déplacez souvent votre tapis (23 kg seulement contre 28 kg)',
+      'Vous pesez entre 100 et 110 kg (charge max 110 kg sur le Z1)',
+    ],
+    criteria: [
+      { label: 'Prix indicatif', productAValue: '449 €', productBValue: '349 €', winner: 'B', note: '100 € d’économie immédiate sur le Z1.' },
+      { label: 'Mode adaptatif auto', productAValue: 'Oui (capteurs pression)', productBValue: 'Non (télécommande / app)', winner: 'A', note: 'Confort unique sur l’A1 Pro au bureau.' },
+      { label: 'Niveau sonore', productAValue: '47 dB', productBValue: '49 dB', winner: 'A', note: 'Légèrement plus feutré sur l’A1 Pro.' },
+      { label: 'Poids de l’appareil', productAValue: '28 kg', productBValue: '23 kg', winner: 'B', note: '5 kg de moins à soulever pour le Z1.' },
+      { label: 'Surface de marche', productAValue: '120 × 41,5 cm', productBValue: '121 × 40 cm', winner: 'A', note: '1,5 cm de largeur en plus, appréciable en télétravail.' },
     ],
   },
   {
@@ -93,41 +88,11 @@ export const duels: ProductDuel[] = [
       'Vous mesurez moins d’1,78 m (bande de 108 cm)',
     ],
     criteria: [
-      {
-        label: 'Prix indicatif',
-        productAValue: '699 €',
-        productBValue: '299 €',
-        winner: 'B',
-        note: 'L’Urevo coûte plus de deux fois moins cher.',
-      },
-      {
-        label: 'Compacité pliée',
-        productAValue: 'Pliable 180° (100 cm) + debout',
-        productBValue: 'Plat rigide (136 cm)',
-        winner: 'A',
-        note: 'Le R2 libère réellement l’espace au sol.',
-      },
-      {
-        label: 'Surface de course',
-        productAValue: '120 × 44 cm',
-        productBValue: '108 × 42 cm',
-        winner: 'A',
-        note: '12 cm de longueur en plus : décisif au-delà de 9 km/h.',
-      },
-      {
-        label: 'Vitesse maximale',
-        productAValue: '12 km/h',
-        productBValue: '12 km/h',
-        winner: 'tie',
-        note: 'Même vitesse de pointe sur les deux appareils.',
-      },
-      {
-        label: 'Niveau sonore',
-        productAValue: '54 dB',
-        productBValue: '55 dB',
-        winner: 'A',
-        note: 'Légèrement mieux maîtrisé sur le R2.',
-      },
+      { label: 'Prix indicatif', productAValue: '699 €', productBValue: '299 €', winner: 'B', note: 'L’Urevo coûte plus de deux fois moins cher.' },
+      { label: 'Compacité pliée', productAValue: 'Pliable 180° (100 cm) + debout', productBValue: 'Plat rigide (136 cm)', winner: 'A', note: 'Le R2 libère réellement l’espace au sol.' },
+      { label: 'Surface de course', productAValue: '120 × 44 cm', productBValue: '108 × 42 cm', winner: 'A', note: '12 cm de longueur en plus : décisif au-delà de 9 km/h.' },
+      { label: 'Vitesse maximale', productAValue: '12 km/h', productBValue: '12 km/h', winner: 'tie', note: 'Même vitesse de pointe sur les deux appareils.' },
+      { label: 'Niveau sonore', productAValue: '54 dB', productBValue: '55 dB', winner: 'A', note: 'Légèrement mieux maîtrisé sur le R2.' },
     ],
   },
   {
@@ -153,34 +118,184 @@ export const duels: ProductDuel[] = [
       'Vous cherchez un appareil ultra-fin (12,5 cm) à laisser sous un lit',
     ],
     criteria: [
-      {
-        label: 'Prix indicatif',
-        productAValue: '349 €',
-        productBValue: '189 €',
-        winner: 'B',
-        note: '160 € d’écart en faveur du Citysports.',
-      },
-      {
-        label: 'Niveau sonore',
-        productAValue: '49 dB',
-        productBValue: '53 dB',
-        winner: 'A',
-        note: 'Moteur brushless plus doux sur le Z1.',
-      },
-      {
-        label: 'Longueur de bande',
-        productAValue: '121 cm',
-        productBValue: '108 cm',
-        winner: 'A',
-        note: '13 cm de plus, nettement plus serein sans regarder ses pieds.',
-      },
-      {
-        label: 'Pliage',
-        productAValue: 'Pliable à 180° (81 cm)',
-        productBValue: 'Plat rigide (134 cm)',
-        winner: 'A',
-        note: 'Le Z1 se range dans un espace beaucoup plus réduit.',
-      },
+      { label: 'Prix indicatif', productAValue: '349 €', productBValue: '189 €', winner: 'B', note: '160 € d’écart en faveur du Citysports.' },
+      { label: 'Niveau sonore', productAValue: '49 dB', productBValue: '53 dB', winner: 'A', note: 'Moteur brushless plus doux sur le Z1.' },
+      { label: 'Longueur de bande', productAValue: '121 cm', productBValue: '108 cm', winner: 'A', note: '13 cm de plus, nettement plus serein sans regarder ses pieds.' },
+      { label: 'Pliage', productAValue: 'Pliable à 180° (81 cm)', productBValue: 'Plat rigide (134 cm)', winner: 'A', note: 'Le Z1 se range dans un espace beaucoup plus réduit.' },
+    ],
+  },
+  {
+    slug: 'walkingpad-r2-vs-domyos-run500',
+    title: 'WalkingPad R2 vs Domyos Run500',
+    metaTitle: 'WalkingPad R2 vs Domyos Run500 : 2-en-1 bureau ou vrai tapis de course ? | PasBureau',
+    metaDescription:
+      'Match à 600–700 € : WalkingPad R2 (pliable 180°, passe sous bureau) contre Decathlon Domyos Run500 (16 km/h, inclinaison 10 %). Lequel choisir ?',
+    productASlug: 'walkingpad-r2',
+    productBSlug: 'domyos-run500',
+    intro:
+      'Pour un budget similaire autour de 600 à 700 €, ces deux tapis compacts incarnent deux philosophies opposées : la polyvalence télétravail + jogging du WalkingPad R2 face aux vraies performances running du Domyos Run500.',
+    winnerSlug: 'domyos-run500',
+    verdictSummary:
+      'Si vous ne comptez PAS marcher sous votre bureau, le Domyos Run500 écrase le R2 : 100 € moins cher, 16 km/h, inclinaison motorisée 10 %, grande bande de 130 × 45 cm et SAV Decathlon. Le WalkingPad R2 ne s’impose que si le double usage sous bureau assis-debout est indispensable.',
+    chooseAIf: [
+      'Vous voulez absolument marcher sous votre bureau la journée (rampe rabattue)',
+      'Vous avez besoin d’un rangement ultra-fin (15 cm d’épaisseur contre 28 cm)',
+    ],
+    chooseBIf: [
+      'Votre priorité est la vraie course à pied (16 km/h, fractionné, Zwift/Kinomap)',
+      'Vous voulez une inclinaison motorisée jusqu’à 10 % pour 100 € de moins',
+      'Vous cherchez le meilleur confort articulaire (130 × 45 cm)',
+    ],
+    criteria: [
+      { label: 'Usage sous bureau', productAValue: 'Oui (rampe pliée, 6 km/h)', productBValue: 'Non (console fixe)', winner: 'A', note: 'Seul le R2 est compatible bureau assis-debout.' },
+      { label: 'Vitesse & Inclinaison', productAValue: '12 km/h · 0 %', productBValue: '16 km/h · 10 % motorisée', winner: 'B', note: 'Un autre monde en running sur le Run500.' },
+      { label: 'Surface de course', productAValue: '120 × 44 cm', productBValue: '130 × 45 cm', winner: 'B', note: '10 cm de longueur en plus pour courir libéré.' },
+      { label: 'Prix indicatif', productAValue: '699 €', productBValue: '599 €', winner: 'B', note: '100 € d’économie sur le Decathlon.' },
+      { label: 'Épaisseur pliée', productAValue: '15 cm', productBValue: '28 cm', winner: 'A', note: 'Le R2 reste presque deux fois plus fin.' },
+    ],
+  },
+  {
+    slug: 'sperax-vs-citysports-wp2',
+    title: 'Sperax Walking Pad vs Citysports WP2',
+    metaTitle: 'Sperax Walking Pad vs Citysports WP2 : Meilleur tapis pas cher ? | PasBureau',
+    metaDescription:
+      'Duel des best-sellers Amazon sous 260 € : Sperax (46 dB, inclinaison 6 %) contre Citysports WP2 (189 €). Notre verdict pour petit budget.',
+    productASlug: 'sperax-walking-pad-incline',
+    productBSlug: 'citysports-wp2',
+    intro:
+      'Ce sont les deux walking pads abordables les plus vendus sur Amazon France. Pour 70 € d’écart, le Sperax apporte un silence bluffant et une inclinaison manuelle.',
+    winnerSlug: 'sperax-walking-pad-incline',
+    verdictSummary:
+      'Pour 70 € de plus, le Sperax surclasse nettement le Citysports WP2 : 7 dB plus silencieux (46 vs 53 dB), inclinaison manuelle 6 % et capacité de 140 kg. Le Citysports WP2 garde pour lui son prix plancher sous 190 €.',
+    chooseAIf: [
+      'Vous faites des appels visio et voulez un moteur sous 47 dB',
+      'Vous voulez pouvoir marcher en pente (6 %) pour brûler plus de calories',
+      'Vous voulez une capacité de charge supérieure (140 kg max)',
+    ],
+    chooseBIf: [
+      'Votre budget est strictement plafonné sous les 200 €',
+      'Vous cherchez un appareil d’appoint pour 30 à 45 minutes par jour',
+    ],
+    criteria: [
+      { label: 'Niveau sonore', productAValue: '46 dB', productBValue: '53 dB', winner: 'A', note: 'Écart sonore très net en faveur du Sperax.' },
+      { label: 'Inclinaison', productAValue: 'Manuelle (6 %)', productBValue: 'Aucune', winner: 'A', note: 'Un vrai plus pour varier l’intensité.' },
+      { label: 'Prix indicatif', productAValue: '259 €', productBValue: '189 €', winner: 'B', note: '70 € moins cher pour le Citysports.' },
+      { label: 'Épaisseur', productAValue: '11,8 cm', productBValue: '12,5 cm', winner: 'A', note: 'Deux modèles ultra-fins, avantage Sperax.' },
+      { label: 'Poids max utilisateur', productAValue: '140 kg', productBValue: '110 kg', winner: 'A', note: 'Marge mécanique nettement supérieure sur le Sperax.' },
+    ],
+  },
+  {
+    slug: 'domyos-w500b-vs-sportstech-swalk',
+    title: 'Domyos W500B vs Sportstech sWalk',
+    metaTitle: 'Domyos W500B vs Sportstech sWalk : Confort & fiabilité à 380–400 € | PasBureau',
+    metaDescription:
+      'Comparatif à moins de 400 € : Decathlon Domyos W500B (130 kg, 8 km/h) face au Sportstech sWalk (48 dB, amorti 4 couches). Lequel acheter ?',
+    productASlug: 'domyos-w500b',
+    productBSlug: 'sportstech-swalk',
+    intro:
+      'À 20 € d’écart, le Domyos W500B et le Sportstech sWalk sont deux tapis plats rigides haut de gamme conçus pour les télétravailleurs exigeants. Le choix se joue entre silence/amorti et taille de bande/SAV.',
+    winnerSlug: 'domyos-w500b',
+    verdictSummary:
+      'Le Domyos W500B l’emporte d’une courte tête grâce à sa bande plus longue de 13 cm (125 vs 112 cm), sa vitesse jusqu’à 8 km/h et le SAV Decathlon en magasin. Le Sportstech sWalk reste préférable si vous mesurez moins d’1,78 m et cherchez le silence (48 dB) avec un amorti très souple.',
+    chooseAIf: [
+      'Vous mesurez plus d’1,78 m (bande 125 cm très rassurante)',
+      'Vous voulez la sérénité du SAV Decathlon et des pièces 10 ans',
+      'Vous voulez pouvoir monter à 8 km/h',
+    ],
+    chooseBIf: [
+      'Vous privilégiez un fonctionnement très feutré (48 dB)',
+      'Vous cherchez un appareil plus léger (26 kg vs 32 kg) et plus compact (132 cm)',
+    ],
+    criteria: [
+      { label: 'Surface de marche', productAValue: '125 × 43 cm', productBValue: '112 × 43 cm', winner: 'A', note: '13 cm de longueur en plus sur le Domyos.' },
+      { label: 'Niveau sonore', productAValue: '51 dB', productBValue: '48 dB', winner: 'B', note: 'Le sWalk est plus discret en visio.' },
+      { label: 'Vitesse maximale', productAValue: '8 km/h', productBValue: '6 km/h', winner: 'A', note: 'Plus de polyvalence sur le W500B.' },
+      { label: 'Poids max / SAV', productAValue: '130 kg · SAV Decathlon', productBValue: '120 kg · SAV en ligne', winner: 'A', note: 'Avantage tranquillité en France pour Decathlon.' },
+      { label: 'Prix indicatif', productAValue: '399 €', productBValue: '379 €', winner: 'B', note: '20 € d’écart en faveur du Sportstech.' },
+    ],
+  },
+  {
+    slug: 'urevo-strol-2s-pro-vs-walkingpad-r2',
+    title: 'Urevo Strol 2S Pro vs WalkingPad R2',
+    metaTitle: 'Urevo Strol 2S Pro vs WalkingPad R2 : Inclinaison 9 % ou pliage 180° ? | PasBureau',
+    metaDescription:
+      'Comparatif des tapis 2-en-1 : Urevo Strol 2S Pro (429 €, inclinaison motorisée 9 %) face au WalkingPad R2 (699 €, pliable 180°).',
+    productASlug: 'urevo-strol-2s-pro',
+    productBSlug: 'walkingpad-r2',
+    intro:
+      'Deux tapis 2-en-1 capables de monter à 12 km/h : l’Urevo Strol 2S Pro mise sur une rare inclinaison motorisée à 9 % pour 270 € de moins, tandis que le WalkingPad R2 offre le pliage en deux à 180°.',
+    winnerSlug: 'urevo-strol-2s-pro',
+    verdictSummary:
+      'En rapport prestations/prix, l’Urevo Strol 2S Pro frappe très fort : inclinaison motorisée 9 %, moteur 2,5 CV et 270 € d’économie. Le WalkingPad R2 reste unique uniquement si vous devez impérativement le plier en deux (100 cm) et le ranger debout.',
+    chooseAIf: [
+      'Vous voulez une vraie inclinaison motorisée à 9 % pour brûler plus en marchant',
+      'Vous voulez économiser 270 € sans sacrifier la polyvalence 2-en-1',
+    ],
+    chooseBIf: [
+      'Vous avez besoin du pliage 180° et du rangement vertical contre un mur',
+      'Vous courez souvent et voulez une bande plus large (44 cm) et longue (120 cm)',
+    ],
+    criteria: [
+      { label: 'Inclinaison', productAValue: 'Motorisée (9 %)', productBValue: 'Aucune', winner: 'A', note: 'Gros avantage entraînement et dépense calorique.' },
+      { label: 'Prix indicatif', productAValue: '429 €', productBValue: '699 €', winner: 'A', note: '270 € moins cher pour l’Urevo.' },
+      { label: 'Pliage & Compacité', productAValue: 'Plat rigide (134 × 63 × 16,5 cm)', productBValue: 'Pliable 180° (100 × 72 × 15 cm)', winner: 'B', note: 'Le R2 est bien plus simple à ranger en studio.' },
+      { label: 'Surface de bande', productAValue: '115 × 42 cm', productBValue: '120 × 44 cm', winner: 'B', note: 'Plus spacieux sur le R2 pour courir.' },
+    ],
+  },
+  {
+    slug: 'urevo-strol-2s-pro-vs-sperax',
+    title: 'Urevo Strol 2S Pro vs Sperax Walking Pad',
+    metaTitle: 'Urevo Strol 2S Pro vs Sperax : Quel tapis incliné choisir ? | PasBureau',
+    metaDescription:
+      'Inclinaison motorisée 9 % + 2-en-1 (Urevo Strol 2S Pro) contre inclinaison manuelle 6 % ultra-plate (Sperax). Comparatif complet.',
+    productASlug: 'urevo-strol-2s-pro',
+    productBSlug: 'sperax-walking-pad-incline',
+    intro:
+      'Si vous voulez marcher en pente pour accélérer vos résultats, ces deux modèles s’imposent dans deux budgets différents (259 € vs 429 €).',
+    winnerSlug: 'urevo-strol-2s-pro',
+    verdictSummary:
+      'L’Urevo Strol 2S Pro est nettement plus complet (inclinaison motorisée 9 % pilotable en marchant, mode course 12 km/h, bande 115 cm). Le Sperax reste imbattable si vous cherchez avant tout un modèle ultra-plat (11,8 cm), très silencieux (46 dB) et sous 260 €.',
+    chooseAIf: [
+      'Vous voulez changer la pente en direct sans descendre du tapis (motorisé 9 %)',
+      'Vous souhaitez aussi courir jusqu’à 12 km/h',
+    ],
+    chooseBIf: [
+      'Vous voulez un silence maximal en visio (46 dB) et 11,8 cm d’épaisseur',
+      'Votre budget tourne autour de 250 €',
+    ],
+    criteria: [
+      { label: 'Type d’inclinaison', productAValue: 'Motorisée 9 %', productBValue: 'Manuelle 6 %', winner: 'A', note: 'Réglage en direct bien plus pratique sur l’Urevo.' },
+      { label: 'Vitesse max', productAValue: '12 km/h (2-en-1)', productBValue: '6,1 km/h', winner: 'A', note: 'Le Strol 2S Pro permet aussi le jogging.' },
+      { label: 'Silence & Épaisseur', productAValue: '52 dB · 16,5 cm', productBValue: '46 dB · 11,8 cm', winner: 'B', note: 'Le Sperax est beaucoup plus discret et fin.' },
+      { label: 'Prix indicatif', productAValue: '429 €', productBValue: '259 €', winner: 'B', note: '170 € d’économie sur le Sperax.' },
+    ],
+  },
+  {
+    slug: 'domyos-w500b-vs-domyos-run500',
+    title: 'Domyos W500B vs Domyos Run500',
+    metaTitle: 'Decathlon Domyos W500B vs Run500 : Marche bureau ou course ? | PasBureau',
+    metaDescription:
+      'Duel 100 % Decathlon : le tapis de marche sous bureau W500B (399 €) face au tapis de course compact Run500 (599 €). Comment choisir ?',
+    productASlug: 'domyos-w500b',
+    productBSlug: 'domyos-run500',
+    intro:
+      'Vous voulez absolument acheter chez Decathlon pour le SAV et la garantie pièces 10 ans ? Voici la différence exacte entre le W500B et le Run500.',
+    winnerSlug: 'domyos-w500b',
+    verdictSummary:
+      'Pour le télétravail sous un bureau assis-debout, seul le Domyos W500B (13,5 cm sans console haute) fonctionne. Pour de vraies séances de course à pied à la maison avec inclinaison motorisée 10 % et 16 km/h, choisissez le Domyos Run500.',
+    chooseAIf: [
+      'Vous voulez marcher sous un bureau assis-debout pendant vos journées de travail',
+      'Vous voulez le glisser sous un lit (13,5 cm) pour 200 € de moins',
+    ],
+    chooseBIf: [
+      'Vous cherchez un vrai tapis de course (16 km/h, inclinaison 10 %, Zwift)',
+      'Vous n’avez pas besoin de le mettre sous un bureau',
+    ],
+    criteria: [
+      { label: 'Compatible bureau debout', productAValue: 'Oui (13,5 cm)', productBValue: 'Non (console fixe)', winner: 'A', note: 'Critère décisif selon votre usage.' },
+      { label: 'Vitesse & Inclinaison', productAValue: '8 km/h · 0 %', productBValue: '16 km/h · 10 % motorisée', winner: 'B', note: 'Le Run500 est un vrai appareil de running.' },
+      { label: 'Bruit & Encombrement', productAValue: '51 dB · 32 kg', productBValue: '58 dB · 54 kg', winner: 'A', note: 'Le W500B est plus léger et discret.' },
+      { label: 'Prix Decathlon', productAValue: '399 €', productBValue: '599 €', winner: 'A', note: '200 € de différence.' },
     ],
   },
 ];

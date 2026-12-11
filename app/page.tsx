@@ -213,17 +213,25 @@ export default function HomePage() {
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 lg:grid-cols-2">
           <div>
-            <div className="flex items-center gap-2">
-              <Swords className="h-4 w-4 text-emerald-700" aria-hidden="true" />
-              <h2 className="text-lg font-bold tracking-tight text-zinc-950">
-                Duels face-à-face
-              </h2>
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <Swords className="h-4 w-4 text-emerald-700" aria-hidden="true" />
+                <h2 className="text-lg font-bold tracking-tight text-zinc-950">
+                  Duels face-à-face
+                </h2>
+              </div>
+              <Link
+                href="/comparatif"
+                className="text-xs font-semibold text-emerald-800 hover:underline"
+              >
+                Voir les {duels.length} duels →
+              </Link>
             </div>
             <p className="mt-1 text-sm text-zinc-600">
               Nos comparatifs directs critère par critère pour trancher entre deux modèles.
             </p>
             <div className="mt-4 space-y-3">
-              {duels.map((duel) => (
+              {duels.slice(0, 4).map((duel) => (
                 <Link
                   key={duel.slug}
                   href={`/comparatif/${duel.slug}`}

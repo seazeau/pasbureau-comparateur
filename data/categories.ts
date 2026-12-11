@@ -126,6 +126,52 @@ export const seoCategories: SeoCategory[] = [
       },
     ],
   },
+  {
+    slug: 'grand-gabarit',
+    title: 'Meilleur tapis de marche grand gabarit (120–140 kg)',
+    metaTitle: 'Meilleur Tapis de Marche Grand Gabarit (120–140 kg & +1,85 m) | PasBureau',
+    metaDescription:
+      'Comparatif des walking pads robustes pour grands gabarits : charge max 120 à 140 kg et bande longue (≥ 112 cm) pour marcher confortablement.',
+    h1: 'Meilleur tapis de marche pour grand gabarit (120 kg+)',
+    intro:
+      'Au-delà de 95 kg ou d’1,82 m, la majorité des mini-tapis d’entrée de gamme montrent vite leurs limites (bande trop courte, moteur qui chauffe). Voici les modèles réellement dimensionnés pour durer.',
+    criteriaNote: 'Filtre appliqué : poids max supporté ≥ 120 kg.',
+    faq: [
+      {
+        question: 'Quelle marge prévoir sur le poids maximal utilisateur ?',
+        answer:
+          'Pour préserver le moteur et la planche sur plusieurs années, gardez idéalement 15 à 20 kg de marge entre votre poids réel et la charge maximale annoncée par le fabricant.',
+      },
+      {
+        question: 'Quelle longueur de bande choisir si je mesure plus d’1,85 m ?',
+        answer:
+          'Visez au minimum 120 cm de longueur utile (ex. Domyos W500B avec 125 × 43 cm ou Domyos Run500 avec 130 × 45 cm) afin de conserver une foulée naturelle sans regarder vos pieds.',
+      },
+    ],
+  },
+  {
+    slug: 'appartement',
+    title: 'Meilleur tapis de marche pour appartement',
+    metaTitle: 'Meilleur Tapis de Marche pour Appartement (Silencieux & Ultra-Plat) | PasBureau',
+    metaDescription:
+      'Quel walking pad choisir en appartement sans gêner les voisins ? Notre sélection combinant bruit ≤ 50 dB et hauteur pliée ≤ 14 cm.',
+    h1: 'Meilleur tapis de marche pour appartement (silence + compacité)',
+    intro:
+      'En appartement, deux critères priment sur tout le reste : ne pas réveiller les voisins du dessous et pouvoir ranger l’appareil en 10 secondes sous un canapé ou dans un placard. Voici les modèles qui cochent les deux cases.',
+    criteriaNote: 'Filtre appliqué : bruit ≤ 50 dB et hauteur pliée ≤ 14 cm.',
+    faq: [
+      {
+        question: 'Faut-il absolument un tapis de sol en appartement ?',
+        answer:
+          'Oui, surtout sur parquet flottant ou carrelage. Une dalle haute densité de 6 à 10 mm absorbe les vibrations basses fréquences transmises dans la dalle béton et protège le sol des rayures.',
+      },
+      {
+        question: 'Un walking pad pliable passe-t-il sous un canapé standard ?',
+        answer:
+          'La plupart des canapés sur pieds dégagent 12 à 15 cm. Les modèles entre 11,8 et 13,6 cm (Sperax, WalkingPad A1 Pro, Z1) glissent dessous sans effort.',
+      },
+    ],
+  },
 ];
 
 export function getCategoryBySlug(slug: string): SeoCategory | undefined {
@@ -153,6 +199,14 @@ export function filterProductsForCategory(slug: string, allProducts: Product[]):
     case '2-en-1':
       return allProducts
         .filter((p) => p.category === '2-en-1')
+        .sort((a, b) => b.rating.overall - a.rating.overall);
+    case 'grand-gabarit':
+      return allProducts
+        .filter((p) => p.specs.maxWeightKg >= 120)
+        .sort((a, b) => b.specs.beltLengthCm - a.specs.beltLengthCm || b.specs.maxWeightKg - a.specs.maxWeightKg);
+    case 'appartement':
+      return allProducts
+        .filter((p) => p.specs.noiseLevelDb <= 50 && p.specs.foldedHeightCm <= 14)
         .sort((a, b) => b.rating.overall - a.rating.overall);
     default:
       return allProducts;

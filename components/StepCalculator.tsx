@@ -288,6 +288,35 @@ export function StepCalculator({ recommendedProducts }: StepCalculatorProps) {
         </div>
       </div>
 
+      {/* Rentabilité vs Salle de sport */}
+      <div className="rounded-2xl border border-zinc-200 bg-white p-6">
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-800">
+              Rentabilité vs salle de sport
+            </p>
+            <h2 className="mt-1 text-base font-bold text-zinc-950">
+              Un tapis à 399 € est amorti en 11 mois face à un abonnement à 35 €/mois
+            </h2>
+            <p className="mt-1 text-xs text-zinc-600">
+              Sur 24 mois, vous économisez <strong className="text-zinc-950">441 €</strong> tout en
+              marchant <strong className="text-zinc-950">{formatInt(results.month.steps * 24)} pas</strong>{' '}
+              sans temps de trajet.
+            </p>
+          </div>
+          <div className="flex gap-3 font-mono text-xs tabular-nums">
+            <div className="rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2.5">
+              <span className="block text-[10px] font-sans text-zinc-500">Salle (24 mois)</span>
+              <span className="text-base font-bold text-zinc-900">840 €</span>
+            </div>
+            <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5">
+              <span className="block text-[10px] font-sans text-emerald-800">Walking pad</span>
+              <span className="text-base font-bold text-emerald-900">399 €</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* Contextual Product Recommendation */}
       <div className="rounded-2xl border border-zinc-200 bg-zinc-50/70 p-6">
         <div className="flex flex-wrap items-center justify-between gap-2">

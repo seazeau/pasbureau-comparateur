@@ -23,6 +23,7 @@ import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { NoiseGauge } from '@/components/NoiseGauge';
 import { SofaClearanceVisual } from '@/components/SofaClearanceVisual';
 import { MobileStickyOfferBar } from '@/components/MobileStickyOfferBar';
+import { PriceAlertBox } from '@/components/PriceAlertBox';
 import { JsonLd } from '@/components/JsonLd';
 import { buildBreadcrumbJsonLd, buildProductJsonLd } from '@/lib/seo';
 
@@ -311,24 +312,27 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 {sortedOffers.length > 1 ? 's' : ''} en France
               </p>
 
-              <div className="mt-4 space-y-2.5">
+              <div className="mt-4 space-y-3">
                 {sortedOffers.map((offer, idx) => (
-                  <div key={offer.merchant} className="space-y-1">
-                    <MerchantButton
-                      offer={offer}
-                      variant={idx === 0 ? 'primary' : 'secondary'}
-                      className="w-full"
-                    />
-                    {offer.promoLabel && (
-                      <p className="px-1 text-[11px] font-medium text-emerald-800">
-                        {offer.promoLabel}
-                      </p>
-                    )}
-                  </div>
+                  <MerchantButton
+                    key={offer.merchant}
+                    offer={offer}
+                    productSlug={product.slug}
+                    variant={idx === 0 ? 'primary' : 'secondary'}
+                    showTrust
+                    className="w-full"
+                  />
                 ))}
               </div>
 
-              <div className="mt-5 flex items-center gap-2 rounded-lg bg-zinc-50 p-3 text-xs text-zinc-600">
+              <div className="mt-5">
+                <PriceAlertBox
+                  productName={product.name}
+                  currentPrice={sortedOffers[0].price}
+                />
+              </div>
+
+              <div className="mt-4 flex items-center gap-2 rounded-lg bg-zinc-50 p-3 text-xs text-zinc-600">
                 <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-700" aria-hidden="true" />
                 <span>Prix indicatifs constatés. Vérifiez les frais de port sur le site marchand.</span>
               </div>

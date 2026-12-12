@@ -47,6 +47,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr" className={`${plusJakarta.variable} ${jetbrainsMono.variable}`}>
+      <head>
+        <meta
+          name="impact-site-verification"
+          content="01d11c77-84d6-4c4b-baa5-36f1d6039334"
+          {...{ value: '01d11c77-84d6-4c4b-baa5-36f1d6039334' }}
+        />
+      </head>
       <body className="flex min-h-screen flex-col bg-white text-zinc-950 antialiased">
         <Header />
         <main className="flex-1">{children}</main>

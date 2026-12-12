@@ -5,7 +5,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { buildBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Calculateur Télétravail : Pas, Distance & Calories sur Walking Pad | PasBureau',
+  title: 'Calculateur Télétravail : Pas, Distance & Calories sur Walking Pad | QuelTapis',
   description:
     'Estimez le nombre de pas, les kilomètres parcourus et les calories brûlées par jour, semaine et mois sur un tapis de marche sous bureau.',
   alternates: {

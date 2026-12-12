@@ -48,14 +48,14 @@ export const products: Product[] = [
       {
         merchant: 'WalkingPad',
         price: 449,
-        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-a1-pro?ref=pasbureau',
+        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-a1-pro?ref=queltapis',
         inStock: true,
         promoLabel: 'Livraison UE incluse',
       },
       {
         merchant: 'Amazon',
         price: 469,
-        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+A1+Pro&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+A1+Pro&tag=queltapis-21',
         inStock: true,
       },
       {
@@ -113,14 +113,14 @@ export const products: Product[] = [
       {
         merchant: 'WalkingPad',
         price: 349,
-        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-z1?ref=pasbureau',
+        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-z1?ref=queltapis',
         inStock: true,
         promoLabel: 'Meilleur prix',
       },
       {
         merchant: 'Amazon',
         price: 369,
-        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+Z1&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+Z1&tag=queltapis-21',
         inStock: true,
       },
     ],
@@ -172,14 +172,14 @@ export const products: Product[] = [
       {
         merchant: 'WalkingPad',
         price: 699,
-        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-r2?ref=pasbureau',
+        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-r2?ref=queltapis',
         inStock: true,
         promoLabel: 'Garantie 2 ans UE',
       },
       {
         merchant: 'Amazon',
         price: 729,
-        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+R2&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+R2&tag=queltapis-21',
         inStock: true,
       },
       {
@@ -290,7 +290,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 299,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Urevo+tapis+2+en+1&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Urevo+tapis+2+en+1&tag=queltapis-21',
         inStock: true,
         promoLabel: 'Livraison Prime',
       },
@@ -349,7 +349,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 189,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Citysports+WP2&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Citysports+WP2&tag=queltapis-21',
         inStock: true,
         promoLabel: 'Sous 200 €',
       },
@@ -409,7 +409,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 259,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Sperax+Walking+Pad&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Sperax+Walking+Pad&tag=queltapis-21',
         inStock: true,
         promoLabel: 'Best-seller',
       },
@@ -462,7 +462,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 379,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Sportstech+sWalk&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Sportstech+sWalk&tag=queltapis-21',
         inStock: true,
       },
       {
@@ -521,7 +521,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 429,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Urevo+Strol+2S+Pro&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Urevo+Strol+2S+Pro&tag=queltapis-21',
         inStock: true,
         promoLabel: 'Inclinaison auto 9 %',
       },
@@ -634,14 +634,14 @@ export const products: Product[] = [
       {
         merchant: 'WalkingPad',
         price: 499,
-        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-c2?ref=pasbureau',
+        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-c2?ref=queltapis',
         inStock: true,
         promoLabel: 'Livraison UE incluse',
       },
       {
         merchant: 'Amazon',
         price: 519,
-        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+C2&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+C2&tag=queltapis-21',
         inStock: true,
       },
     ],
@@ -693,13 +693,13 @@ export const products: Product[] = [
       {
         merchant: 'WalkingPad',
         price: 399,
-        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-p1?ref=pasbureau',
+        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-p1?ref=queltapis',
         inStock: true,
       },
       {
         merchant: 'Amazon',
         price: 419,
-        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+P1&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+P1&tag=queltapis-21',
         inStock: true,
       },
     ],
@@ -751,14 +751,14 @@ export const products: Product[] = [
       {
         merchant: 'WalkingPad',
         price: 899,
-        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-x21?ref=pasbureau',
+        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-x21?ref=queltapis',
         inStock: true,
         promoLabel: 'Garantie 2 ans UE',
       },
       {
         merchant: 'Amazon',
         price: 929,
-        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+X21&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+X21&tag=queltapis-21',
         inStock: true,
       },
       {
@@ -816,13 +816,13 @@ export const products: Product[] = [
       {
         merchant: 'WalkingPad',
         price: 799,
-        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-g1?ref=pasbureau',
+        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-g1?ref=queltapis',
         inStock: true,
       },
       {
         merchant: 'Amazon',
         price: 829,
-        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+G1&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+G1&tag=queltapis-21',
         inStock: true,
       },
     ],
@@ -875,7 +875,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 249,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Urevo+SpaceWalk+E3S&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Urevo+SpaceWalk+E3S&tag=queltapis-21',
         inStock: true,
         promoLabel: 'Livraison Prime',
       },
@@ -928,7 +928,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 219,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Urevo+SpaceWalk+E4&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Urevo+SpaceWalk+E4&tag=queltapis-21',
         inStock: true,
         promoLabel: 'Ultra-fin 11,4 cm',
       },
@@ -981,7 +981,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 199,
-        affiliateUrl: 'https://www.amazon.fr/s?k=DeerRun+Q1+Mini&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=DeerRun+Q1+Mini&tag=queltapis-21',
         inStock: true,
         promoLabel: 'Sous 200 €',
       },
@@ -1034,7 +1034,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 329,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Mobvoi+Home+Treadmill+Pro&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Mobvoi+Home+Treadmill+Pro&tag=queltapis-21',
         inStock: true,
       },
     ],
@@ -1087,7 +1087,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 419,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Sportstech+F10&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Sportstech+F10&tag=queltapis-21',
         inStock: true,
       },
       {
@@ -1200,7 +1200,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 279,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Merach+Walking+Pad&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Merach+Walking+Pad&tag=queltapis-21',
         inStock: true,
         promoLabel: 'Livraison Prime',
       },
@@ -1253,7 +1253,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 229,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Fitfiu+MC-100&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Fitfiu+MC-100&tag=queltapis-21',
         inStock: true,
       },
       {
@@ -1311,14 +1311,14 @@ export const products: Product[] = [
       {
         merchant: 'WalkingPad',
         price: 549,
-        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-z3-hybrid?ref=pasbureau',
+        affiliateUrl: 'https://www.walkingpad.com/fr/products/walkingpad-z3-hybrid?ref=queltapis',
         inStock: true,
         promoLabel: 'Nouveauté 2026',
       },
       {
         merchant: 'Amazon',
         price: 569,
-        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+Z3&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=WalkingPad+Z3&tag=queltapis-21',
         inStock: true,
       },
     ],
@@ -1370,7 +1370,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 369,
-        affiliateUrl: 'https://www.amazon.fr/s?k=FlexiSpot+tapis+de+marche&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=FlexiSpot+tapis+de+marche&tag=queltapis-21',
         inStock: true,
         promoLabel: 'Top télétravail 2026',
       },
@@ -1424,7 +1424,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 349,
-        affiliateUrl: 'https://www.amazon.fr/s?k=Urevo+CyberPad&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=Urevo+CyberPad&tag=queltapis-21',
         inStock: true,
         promoLabel: 'Inclinaison auto 14 %',
       },
@@ -1539,7 +1539,7 @@ export const products: Product[] = [
       {
         merchant: 'Amazon',
         price: 169,
-        affiliateUrl: 'https://www.amazon.fr/s?k=HomeFitnessCode+tapis+de+marche&tag=pasbureau-21',
+        affiliateUrl: 'https://www.amazon.fr/s?k=HomeFitnessCode+tapis+de+marche&tag=queltapis-21',
         inStock: true,
       },
     ],

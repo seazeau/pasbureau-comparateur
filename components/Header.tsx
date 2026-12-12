@@ -21,7 +21,7 @@ export function Header() {
             <Footprints className="h-4 w-4" aria-hidden="true" />
           </span>
           <span className="text-base font-bold tracking-tight">
-            Pas<span className="text-emerald-700">Bureau</span>
+            Quel<span className="text-emerald-700">Tapis</span>
           </span>
         </Link>
 

@@ -21,9 +21,9 @@ export const merchantPromos: MerchantPromo[] = [
     badge: '-5 % boutique officielle',
     title: 'Remise immédiate sur A1 Pro, Z1 et R2',
     detail: 'Cumulable avec la livraison UE incluse et garantie 2 ans.',
-    code: 'PASBUREAU5',
+    code: 'QUELTAPIS5',
     validUntil: '31/12/2026',
-    affiliateUrl: 'https://www.walkingpad.com/fr?ref=pasbureau',
+    affiliateUrl: 'https://www.walkingpad.com/fr?ref=queltapis',
   },
   {
     id: 'promo-decathlon',
@@ -41,7 +41,7 @@ export const merchantPromos: MerchantPromo[] = [
     title: 'Citysports WP2 dès 189 € & Sperax à 259 €',
     detail: 'Livraison 24h Prime et retour gratuit 30 jours sur les best-sellers.',
     validUntil: '31/12/2026',
-    affiliateUrl: 'https://www.amazon.fr/s?k=walking+pad&tag=pasbureau-21',
+    affiliateUrl: 'https://www.amazon.fr/s?k=walking+pad&tag=queltapis-21',
   },
   {
     id: 'promo-fitnessboutique',

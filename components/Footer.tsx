@@ -16,7 +16,7 @@ export function Footer() {
                 <Footprints className="h-3.5 w-3.5" aria-hidden="true" />
               </span>
               <span className="text-sm font-bold tracking-tight">
-                Pas<span className="text-emerald-700">Bureau</span>
+                Quel<span className="text-emerald-700">Tapis</span>
               </span>
             </Link>
             <p className="mt-3 text-xs leading-relaxed text-zinc-600">
@@ -132,7 +132,7 @@ export function Footer() {
         <div className="mt-10 space-y-4 border-t border-zinc-200 pt-6">
           <AffiliateDisclosure compact />
           <div className="flex flex-col justify-between gap-2 text-xs text-zinc-400 sm:flex-row">
-            <p>© 2026 PasBureau. Prix indicatifs constatés en France.</p>
+            <p>© 2026 QuelTapis. Prix indicatifs constatés en France.</p>
             <p>Données mises à jour régulièrement — Fait pour décider vite.</p>
           </div>
         </div>

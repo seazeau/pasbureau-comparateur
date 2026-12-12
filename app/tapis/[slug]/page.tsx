@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   if (!product) return {};
 
   return {
-    title: `${product.name} : Avis, Fiche Technique & Meilleur Prix | PasBureau`,
+    title: `${product.name} : Avis, Fiche Technique & Meilleur Prix | QuelTapis`,
     description: `${product.name} (${product.price} €) — Note ${product.rating.overall}/10, bruit ${product.specs.noiseLevelDb} dB, hauteur pliée ${product.specs.foldedHeightCm} cm. Points forts, vrais défauts et offres multi-marchands.`,
     alternates: {
       canonical: `/tapis/${product.slug}`,

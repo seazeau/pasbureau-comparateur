@@ -5,7 +5,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { buildBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Trouver mon tapis de marche (Quiz 4 questions) | PasBureau',
+  title: 'Trouver mon tapis de marche (Quiz 4 questions) | QuelTapis',
   description:
     'Répondez à 4 questions simples (usage, taille, rangement, budget) pour découvrir les 2 meilleurs walking pads ou tapis compacts adaptés à votre profil.',
   alternates: {

@@ -5,9 +5,9 @@ import { JsonLd } from '@/components/JsonLd';
 import { buildBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'À propos de PasBureau — Comparateur Indépendant | PasBureau',
+  title: 'À propos de QuelTapis — Comparateur Indépendant | QuelTapis',
   description:
-    'Pourquoi nous avons créé PasBureau : aider les télétravailleurs français à choisir un tapis de marche fiable sans erreurs de taille ni de bruit.',
+    'Pourquoi nous avons créé QuelTapis : aider les télétravailleurs français à choisir un tapis de marche fiable sans erreurs de taille ni de bruit.',
   alternates: {
     canonical: '/a-propos',
   },
@@ -27,7 +27,7 @@ export default function AboutPage() {
           À propos
         </p>
         <h1 className="mt-2 text-3xl font-bold tracking-tight text-zinc-950 sm:text-4xl">
-          Pourquoi PasBureau existe
+          Pourquoi QuelTapis existe
         </h1>
         <div className="mt-6 space-y-4 text-sm leading-relaxed text-zinc-700 sm:text-base">
           <p>
@@ -36,7 +36,7 @@ export default function AboutPage() {
             gonflées, dimensions de bande floues et avis sponsorisés partout.
           </p>
           <p>
-            <strong>PasBureau</strong> a été conçu comme un outil d’aide à la décision rapide,
+            <strong>QuelTapis</strong> a été conçu comme un outil d’aide à la décision rapide,
             sans blabla : nous normalisons les vraies caractéristiques techniques (hauteur pliée
             en cm, niveau sonore en dB, surface utile de la bande, poids maximal réel et SAV en
             France) pour vous permettre de comparer objectivement en moins de deux minutes.
@@ -45,10 +45,10 @@ export default function AboutPage() {
             Pour toute correction technique, suggestion de modèle ou partenariat éditorial,
             écrivez-nous à{' '}
             <a
-              href="mailto:contact@pasbureau.fr"
+              href="mailto:contact@queltapis.fr"
               className="font-medium text-emerald-800 underline"
             >
-              contact@pasbureau.fr
+              contact@queltapis.fr
             </a>
             .
           </p>

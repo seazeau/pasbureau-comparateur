@@ -7,7 +7,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { buildBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Tous nos Duels & Comparatifs Face-à-Face (2026) | PasBureau',
+  title: 'Tous nos Duels & Comparatifs Face-à-Face (2026) | QuelTapis',
   description:
     '10 duels détaillés entre les meilleurs tapis de marche et walking pads (WalkingPad A1 Pro vs Domyos W500B, R2 vs Urevo, Z1 vs Citysports...).',
   alternates: {

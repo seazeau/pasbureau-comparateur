@@ -4,7 +4,7 @@ export const seoCategories: SeoCategory[] = [
   {
     slug: 'pliable',
     title: 'Meilleur tapis de marche pliable',
-    metaTitle: 'Meilleur Tapis de Marche Pliable (2026) — Comparatif & Top 3 | PasBureau',
+    metaTitle: 'Meilleur Tapis de Marche Pliable (2026) — Comparatif & Top 3 | QuelTapis',
     metaDescription:
       'Quel tapis de marche pliable choisir pour un petit appartement ? Comparatif des modèles pliables à 180° et ultra-plats (< 14 cm) qui passent sous un canapé ou un lit.',
     h1: 'Meilleur tapis de marche pliable en 2026',
@@ -32,7 +32,7 @@ export const seoCategories: SeoCategory[] = [
   {
     slug: 'silencieux',
     title: 'Meilleur tapis de marche silencieux',
-    metaTitle: 'Meilleur Tapis de Marche Silencieux (2026) — Moins de 50 dB | PasBureau',
+    metaTitle: 'Meilleur Tapis de Marche Silencieux (2026) — Moins de 50 dB | QuelTapis',
     metaDescription:
       'Comparatif des walking pads les plus silencieux (< 50 dB) pour marcher pendant vos appels visio en télétravail sans déranger vos voisins du dessous.',
     h1: 'Meilleur tapis de marche silencieux pour le télétravail',
@@ -60,7 +60,7 @@ export const seoCategories: SeoCategory[] = [
   {
     slug: 'inclinaison',
     title: 'Meilleur tapis de marche avec inclinaison',
-    metaTitle: 'Meilleur Tapis de Marche avec Inclinaison (2026) — Manuelle & Motorisée | PasBureau',
+    metaTitle: 'Meilleur Tapis de Marche avec Inclinaison (2026) — Manuelle & Motorisée | QuelTapis',
     metaDescription:
       'Marchez en pente sous votre bureau pour brûler jusqu’à 50 % de calories en plus. Comparatif des meilleurs tapis compacts avec inclinaison manuelle ou motorisée.',
     h1: 'Meilleur tapis de marche avec inclinaison',
@@ -83,7 +83,7 @@ export const seoCategories: SeoCategory[] = [
   {
     slug: 'pas-cher',
     title: 'Meilleur tapis de marche pas cher',
-    metaTitle: 'Meilleur Tapis de Marche Pas Cher (< 350 €) — Comparatif 2026 | PasBureau',
+    metaTitle: 'Meilleur Tapis de Marche Pas Cher (< 350 €) — Comparatif 2026 | QuelTapis',
     metaDescription:
       'Quel walking pad acheter à moins de 350 € ? Notre sélection fiable et sans piège des meilleurs tapis de marche pas chers pour démarrer le télétravail actif.',
     h1: 'Meilleur tapis de marche pas cher (moins de 350 €)',
@@ -106,7 +106,7 @@ export const seoCategories: SeoCategory[] = [
   {
     slug: '2-en-1',
     title: 'Meilleur tapis de marche et course 2-en-1',
-    metaTitle: 'Meilleur Tapis de Marche 2-en-1 (2026) — Marche Bureau & Course | PasBureau',
+    metaTitle: 'Meilleur Tapis de Marche 2-en-1 (2026) — Marche Bureau & Course | QuelTapis',
     metaDescription:
       'Marchez sous votre bureau la journée et courez jusqu’à 12 km/h le soir. Comparatif complet des meilleurs tapis pliables 2-en-1.',
     h1: 'Meilleur tapis 2-en-1 (marche sous bureau + course)',
@@ -129,7 +129,7 @@ export const seoCategories: SeoCategory[] = [
   {
     slug: 'grand-gabarit',
     title: 'Meilleur tapis de marche grand gabarit (120–140 kg)',
-    metaTitle: 'Meilleur Tapis de Marche Grand Gabarit (120–140 kg & +1,85 m) | PasBureau',
+    metaTitle: 'Meilleur Tapis de Marche Grand Gabarit (120–140 kg & +1,85 m) | QuelTapis',
     metaDescription:
       'Comparatif des walking pads robustes pour grands gabarits : charge max 120 à 140 kg et bande longue (≥ 112 cm) pour marcher confortablement.',
     h1: 'Meilleur tapis de marche pour grand gabarit (120 kg+)',
@@ -152,7 +152,7 @@ export const seoCategories: SeoCategory[] = [
   {
     slug: 'appartement',
     title: 'Meilleur tapis de marche pour appartement',
-    metaTitle: 'Meilleur Tapis de Marche pour Appartement (Silencieux & Ultra-Plat) | PasBureau',
+    metaTitle: 'Meilleur Tapis de Marche pour Appartement (Silencieux & Ultra-Plat) | QuelTapis',
     metaDescription:
       'Quel walking pad choisir en appartement sans gêner les voisins ? Notre sélection combinant bruit ≤ 50 dB et hauteur pliée ≤ 14 cm.',
     h1: 'Meilleur tapis de marche pour appartement (silence + compacité)',

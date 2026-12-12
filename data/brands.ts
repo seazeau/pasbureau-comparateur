@@ -16,7 +16,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'walkingpad',
     name: 'KingSmith WalkingPad',
     matchBrands: ['KingSmith WalkingPad'],
-    metaTitle: 'Tapis de marche WalkingPad : Comparatif A1 Pro, Z1 & R2 (2026) | PasBureau',
+    metaTitle: 'Tapis de marche WalkingPad : Comparatif A1 Pro, Z1 & R2 (2026) | QuelTapis',
     metaDescription:
       'Quel modèle WalkingPad choisir en 2026 ? Comparatif complet des modèles pliables à 180° (A1 Pro, Z1, R2) : bruit, prix, taille de bande et avis.',
     tagline:
@@ -32,7 +32,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'domyos',
     name: 'Decathlon Domyos',
     matchBrands: ['Decathlon Domyos'],
-    metaTitle: 'Tapis de marche Decathlon Domyos : W500B & Run500 (2026) | PasBureau',
+    metaTitle: 'Tapis de marche Decathlon Domyos : W500B & Run500 (2026) | QuelTapis',
     metaDescription:
       'Comparatif des tapis compacts Decathlon Domyos (W500B et Run500) : robustesse 130 kg, compatibilité Kinomap/Zwift et SAV 10 ans en magasin.',
     tagline:
@@ -48,7 +48,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'urevo',
     name: 'Urevo',
     matchBrands: ['Urevo'],
-    metaTitle: 'Tapis de marche Urevo : Comparatif 2-en-1 & Strol 2S Pro (2026) | PasBureau',
+    metaTitle: 'Tapis de marche Urevo : Comparatif 2-en-1 & Strol 2S Pro (2026) | QuelTapis',
     metaDescription:
       'Avis et comparatif des tapis Urevo en France : SpaceWalk 2-en-1 sous 300 € et Strol 2S Pro avec inclinaison motorisée 9 %.',
     tagline:
@@ -64,7 +64,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'sperax',
     name: 'Sperax',
     matchBrands: ['Sperax'],
-    metaTitle: 'Tapis de marche Sperax : Avis, Bruit & Inclinaison (2026) | PasBureau',
+    metaTitle: 'Tapis de marche Sperax : Avis, Bruit & Inclinaison (2026) | QuelTapis',
     metaDescription:
       'Test et fiche complète du Sperax Walking Pad : 46 dB, 11,8 cm d’épaisseur et inclinaison manuelle 6 % sous 260 €.',
     tagline:
@@ -80,7 +80,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'sportstech',
     name: 'Sportstech',
     matchBrands: ['Sportstech'],
-    metaTitle: 'Tapis de marche Sportstech sWalk : Avis & Fiche Technique | PasBureau',
+    metaTitle: 'Tapis de marche Sportstech sWalk : Avis & Fiche Technique | QuelTapis',
     metaDescription:
       'Avis indépendant sur le Sportstech sWalk : amorti 4 couches, silence 48 dB et confort pour les longues sessions de télétravail.',
     tagline:
@@ -95,7 +95,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'citysports',
     name: 'Citysports',
     matchBrands: ['Citysports'],
-    metaTitle: 'Tapis de marche Citysports WP2 : Avis & Meilleur Prix | PasBureau',
+    metaTitle: 'Tapis de marche Citysports WP2 : Avis & Meilleur Prix | QuelTapis',
     metaDescription:
       'Faut-il acheter le Citysports WP2 à moins de 200 € ? Analyse honnête, points forts, limites et alternatives.',
     tagline:
@@ -110,7 +110,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'deerrun',
     name: 'DeerRun',
     matchBrands: ['DeerRun'],
-    metaTitle: 'Tapis de marche DeerRun Q1 Mini : Avis & Test (2026) | PasBureau',
+    metaTitle: 'Tapis de marche DeerRun Q1 Mini : Avis & Test (2026) | QuelTapis',
     metaDescription:
       'Que vaut le DeerRun Q1 Mini à moins de 200 € ? Épaisseur 11 cm, bruit 49 dB, application PitPat et alternatives.',
     tagline:
@@ -125,7 +125,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'mobvoi',
     name: 'Mobvoi',
     matchBrands: ['Mobvoi'],
-    metaTitle: 'Tapis de marche Mobvoi Home Treadmill Pro : Avis & Comparatif | PasBureau',
+    metaTitle: 'Tapis de marche Mobvoi Home Treadmill Pro : Avis & Comparatif | QuelTapis',
     metaDescription:
       'Test du Mobvoi Home Treadmill Pro 2-en-1 : compatibilité Wear OS / Apple Watch, 12 km/h et rangement 13 cm.',
     tagline:
@@ -140,7 +140,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'merach',
     name: 'Merach',
     matchBrands: ['Merach'],
-    metaTitle: 'Tapis de marche Merach T12 : Avis, Inclinaison 6 % & Prix | PasBureau',
+    metaTitle: 'Tapis de marche Merach T12 : Avis, Inclinaison 6 % & Prix | QuelTapis',
     metaDescription:
       'Avis complet sur le Merach T12 Walking Pad : inclinaison 6 %, 48 dB, bande 110 cm et application gratuite.',
     tagline:
@@ -155,7 +155,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'fitfiu',
     name: 'Fitfiu Fitness',
     matchBrands: ['Fitfiu Fitness'],
-    metaTitle: 'Tapis de course Fitfiu MC-100 : Avis & Limites (2026) | PasBureau',
+    metaTitle: 'Tapis de course Fitfiu MC-100 : Avis & Limites (2026) | QuelTapis',
     metaDescription:
       'Notre avis honnête sur le Fitfiu MC-100 à 229 € : pour qui est fait ce tapis pliable premier prix ?',
     tagline:
@@ -170,7 +170,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'flexispot',
     name: 'FlexiSpot',
     matchBrands: ['FlexiSpot'],
-    metaTitle: 'Tapis de marche FlexiSpot MotionX : Avis & Test Bureau | PasBureau',
+    metaTitle: 'Tapis de marche FlexiSpot MotionX : Avis & Test Bureau | QuelTapis',
     metaDescription:
       'Avis complet sur le walking pad FlexiSpot MotionX (GP01) : démarrage 0,5 km/h, 46 dB et compatibilité bureau assis-debout.',
     tagline:
@@ -185,7 +185,7 @@ export const brandHubs: BrandHub[] = [
     slug: 'homefitnesscode',
     name: 'HomeFitnessCode',
     matchBrands: ['HomeFitnessCode'],
-    metaTitle: 'Tapis de marche HomeFitnessCode Z3 : Avis & Meilleur Prix | PasBureau',
+    metaTitle: 'Tapis de marche HomeFitnessCode Z3 : Avis & Meilleur Prix | QuelTapis',
     metaDescription:
       'Que vaut le tapis de marche HomeFitnessCode à moins de 160 € sur Decathlon ? Test, inclinaison 5 % et limites.',
     tagline:

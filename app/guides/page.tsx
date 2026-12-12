@@ -6,7 +6,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { buildBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Guides Pratiques : Choisir, Installer & Entretenir son Walking Pad | PasBureau',
+  title: 'Guides Pratiques : Choisir, Installer & Entretenir son Walking Pad | QuelTapis',
   description:
     'Nos guides concrets et chiffrés pour choisir la bonne taille de bande, régler votre bureau assis-debout et lubrifier votre tapis de marche.',
   alternates: {

@@ -4,7 +4,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'walkingpad-a1-pro-vs-domyos-w500b',
     title: 'WalkingPad A1 Pro vs Domyos W500B',
-    metaTitle: 'WalkingPad A1 Pro vs Domyos W500B : Lequel choisir ? | PasBureau',
+    metaTitle: 'WalkingPad A1 Pro vs Domyos W500B : Lequel choisir ? | QuelTapis',
     metaDescription:
       'Comparatif détaillé WalkingPad A1 Pro contre Decathlon Domyos W500B : bruit, compacité, taille de bande, prix et SAV. Notre verdict clair pour trancher.',
     productASlug: 'walkingpad-a1-pro',
@@ -36,7 +36,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'walkingpad-a1-pro-vs-walkingpad-z1',
     title: 'WalkingPad A1 Pro vs WalkingPad Z1',
-    metaTitle: 'WalkingPad A1 Pro vs Z1 : Les 100 € d’écart sont-ils justifiés ? | PasBureau',
+    metaTitle: 'WalkingPad A1 Pro vs Z1 : Les 100 € d’écart sont-ils justifiés ? | QuelTapis',
     metaDescription:
       'Faut-il acheter le WalkingPad A1 Pro (449 €) ou le WalkingPad Z1 (349 €) ? Bruit, mode adaptatif, poids, bande de marche et verdict.',
     productASlug: 'walkingpad-a1-pro',
@@ -67,7 +67,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'walkingpad-r2-vs-urevo-2-en-1',
     title: 'WalkingPad R2 vs Urevo SpaceWalk 2-en-1',
-    metaTitle: 'WalkingPad R2 vs Urevo 2-en-1 : Faut-il payer le double ? | PasBureau',
+    metaTitle: 'WalkingPad R2 vs Urevo 2-en-1 : Faut-il payer le double ? | QuelTapis',
     metaDescription:
       'Match des tapis 2-en-1 : WalkingPad R2 (699 €) face à l’Urevo SpaceWalk 2-en-1 (299 €). Compacité, confort de course et rapport qualité/prix.',
     productASlug: 'walkingpad-r2',
@@ -98,7 +98,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'walkingpad-z1-vs-citysports-wp2',
     title: 'WalkingPad Z1 vs Citysports WP2',
-    metaTitle: 'WalkingPad Z1 vs Citysports WP2 : Quel tapis abordable ? | PasBureau',
+    metaTitle: 'WalkingPad Z1 vs Citysports WP2 : Quel tapis abordable ? | QuelTapis',
     metaDescription:
       'Comparatif entre le WalkingPad Z1 pliable à 180° et le Citysports WP2 à moins de 200 €. Bruit, pliage, bande de marche et fiabilité.',
     productASlug: 'walkingpad-z1',
@@ -127,7 +127,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'walkingpad-r2-vs-domyos-run500',
     title: 'WalkingPad R2 vs Domyos Run500',
-    metaTitle: 'WalkingPad R2 vs Domyos Run500 : 2-en-1 bureau ou vrai tapis de course ? | PasBureau',
+    metaTitle: 'WalkingPad R2 vs Domyos Run500 : 2-en-1 bureau ou vrai tapis de course ? | QuelTapis',
     metaDescription:
       'Match à 600–700 € : WalkingPad R2 (pliable 180°, passe sous bureau) contre Decathlon Domyos Run500 (16 km/h, inclinaison 10 %). Lequel choisir ?',
     productASlug: 'walkingpad-r2',
@@ -157,7 +157,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'sperax-vs-citysports-wp2',
     title: 'Sperax Walking Pad vs Citysports WP2',
-    metaTitle: 'Sperax Walking Pad vs Citysports WP2 : Meilleur tapis pas cher ? | PasBureau',
+    metaTitle: 'Sperax Walking Pad vs Citysports WP2 : Meilleur tapis pas cher ? | QuelTapis',
     metaDescription:
       'Duel des best-sellers Amazon sous 260 € : Sperax (46 dB, inclinaison 6 %) contre Citysports WP2 (189 €). Notre verdict pour petit budget.',
     productASlug: 'sperax-walking-pad-incline',
@@ -187,7 +187,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'domyos-w500b-vs-sportstech-swalk',
     title: 'Domyos W500B vs Sportstech sWalk',
-    metaTitle: 'Domyos W500B vs Sportstech sWalk : Confort & fiabilité à 380–400 € | PasBureau',
+    metaTitle: 'Domyos W500B vs Sportstech sWalk : Confort & fiabilité à 380–400 € | QuelTapis',
     metaDescription:
       'Comparatif à moins de 400 € : Decathlon Domyos W500B (130 kg, 8 km/h) face au Sportstech sWalk (48 dB, amorti 4 couches). Lequel acheter ?',
     productASlug: 'domyos-w500b',
@@ -217,7 +217,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'urevo-strol-2s-pro-vs-walkingpad-r2',
     title: 'Urevo Strol 2S Pro vs WalkingPad R2',
-    metaTitle: 'Urevo Strol 2S Pro vs WalkingPad R2 : Inclinaison 9 % ou pliage 180° ? | PasBureau',
+    metaTitle: 'Urevo Strol 2S Pro vs WalkingPad R2 : Inclinaison 9 % ou pliage 180° ? | QuelTapis',
     metaDescription:
       'Comparatif des tapis 2-en-1 : Urevo Strol 2S Pro (429 €, inclinaison motorisée 9 %) face au WalkingPad R2 (699 €, pliable 180°).',
     productASlug: 'urevo-strol-2s-pro',
@@ -245,7 +245,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'urevo-strol-2s-pro-vs-sperax',
     title: 'Urevo Strol 2S Pro vs Sperax Walking Pad',
-    metaTitle: 'Urevo Strol 2S Pro vs Sperax : Quel tapis incliné choisir ? | PasBureau',
+    metaTitle: 'Urevo Strol 2S Pro vs Sperax : Quel tapis incliné choisir ? | QuelTapis',
     metaDescription:
       'Inclinaison motorisée 9 % + 2-en-1 (Urevo Strol 2S Pro) contre inclinaison manuelle 6 % ultra-plate (Sperax). Comparatif complet.',
     productASlug: 'urevo-strol-2s-pro',
@@ -273,7 +273,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'domyos-w500b-vs-domyos-run500',
     title: 'Domyos W500B vs Domyos Run500',
-    metaTitle: 'Decathlon Domyos W500B vs Run500 : Marche bureau ou course ? | PasBureau',
+    metaTitle: 'Decathlon Domyos W500B vs Run500 : Marche bureau ou course ? | QuelTapis',
     metaDescription:
       'Duel 100 % Decathlon : le tapis de marche sous bureau W500B (399 €) face au tapis de course compact Run500 (599 €). Comment choisir ?',
     productASlug: 'domyos-w500b',
@@ -301,7 +301,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'walkingpad-a1-pro-vs-walkingpad-c2',
     title: 'WalkingPad A1 Pro vs WalkingPad C2',
-    metaTitle: 'WalkingPad A1 Pro vs C2 : Lequel choisir en 2026 ? | PasBureau',
+    metaTitle: 'WalkingPad A1 Pro vs C2 : Lequel choisir en 2026 ? | QuelTapis',
     metaDescription:
       'Duel 100 % KingSmith : WalkingPad A1 Pro (449 €) contre WalkingPad C2 (499 €). Poids, largeur de bande, silence et design.',
     productASlug: 'walkingpad-a1-pro',
@@ -328,7 +328,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'deerrun-q1-mini-vs-urevo-spacewalk-e4',
     title: 'DeerRun Q1 Mini vs Urevo SpaceWalk E4',
-    metaTitle: 'DeerRun Q1 Mini vs Urevo E4 : Quel walking pad ultra-fin ? | PasBureau',
+    metaTitle: 'DeerRun Q1 Mini vs Urevo E4 : Quel walking pad ultra-fin ? | QuelTapis',
     metaDescription:
       'Comparatif des mini walking pads ultra-plats (11 cm) autour de 200 € : DeerRun Q1 Mini contre Urevo SpaceWalk E4.',
     productASlug: 'deerrun-q1-mini',
@@ -356,7 +356,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'sperax-vs-merach-t12',
     title: 'Sperax Walking Pad vs Merach T12',
-    metaTitle: 'Sperax vs Merach T12 : Meilleur walking pad incliné 6 % ? | PasBureau',
+    metaTitle: 'Sperax vs Merach T12 : Meilleur walking pad incliné 6 % ? | QuelTapis',
     metaDescription:
       'Duel des walking pads inclinés manuellement à 6 % sous 280 € : Sperax (46 dB) face au Merach T12 (bande 110 cm).',
     productASlug: 'sperax-walking-pad-incline',
@@ -383,7 +383,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'domyos-run100e-vs-domyos-run500',
     title: 'Domyos Run100E vs Domyos Run500',
-    metaTitle: 'Decathlon Domyos Run100E vs Run500 : Faut-il ajouter 100 € ? | PasBureau',
+    metaTitle: 'Decathlon Domyos Run100E vs Run500 : Faut-il ajouter 100 € ? | QuelTapis',
     metaDescription:
       'Comparatif des tapis de course compacts Decathlon : Run100E (499 €) contre Run500 (599 €). Inclinaison 3 % vs 10 %, 14 vs 16 km/h et bande.',
     productASlug: 'domyos-run100e',
@@ -409,7 +409,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'urevo-2-en-1-vs-mobvoi-home-treadmill-pro',
     title: 'Urevo SpaceWalk 2-en-1 vs Mobvoi Home Treadmill Pro',
-    metaTitle: 'Urevo 2-en-1 vs Mobvoi Pro : Quel 2-en-1 autour de 300 € ? | PasBureau',
+    metaTitle: 'Urevo 2-en-1 vs Mobvoi Pro : Quel 2-en-1 autour de 300 € ? | QuelTapis',
     metaDescription:
       'Duel des tapis 2-en-1 abordables (12 km/h) : Urevo SpaceWalk 2-en-1 (299 €) contre Mobvoi Home Treadmill Pro (329 €).',
     productASlug: 'urevo-2-en-1',
@@ -435,7 +435,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'walkingpad-r2-vs-walkingpad-x21',
     title: 'WalkingPad R2 vs WalkingPad X21',
-    metaTitle: 'WalkingPad R2 vs X21 : Quel tapis pliable 180° haut de gamme ? | PasBureau',
+    metaTitle: 'WalkingPad R2 vs X21 : Quel tapis pliable 180° haut de gamme ? | QuelTapis',
     metaDescription:
       'Comparatif des deux fleurons pliables 180° KingSmith : WalkingPad R2 (699 €) face au WalkingPad X21 (899 €).',
     productASlug: 'walkingpad-r2',
@@ -462,7 +462,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'walkingpad-z3-hybrid-vs-walkingpad-a1-pro',
     title: 'WalkingPad Z3 Hybrid+ vs WalkingPad A1 Pro',
-    metaTitle: 'WalkingPad Z3 Hybrid+ vs A1 Pro : Faut-il choisir la nouveauté 2026 ? | PasBureau',
+    metaTitle: 'WalkingPad Z3 Hybrid+ vs A1 Pro : Faut-il choisir la nouveauté 2026 ? | QuelTapis',
     metaDescription:
       'Duel KingSmith 2026 : WalkingPad Z3 Hybrid+ (549 €, 10 km/h) face au best-seller WalkingPad A1 Pro (449 €, 47 dB).',
     productASlug: 'walkingpad-z3-hybrid',
@@ -490,7 +490,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'flexispot-motionx-vs-walkingpad-a1-pro',
     title: 'FlexiSpot MotionX vs WalkingPad A1 Pro',
-    metaTitle: 'FlexiSpot MotionX vs WalkingPad A1 Pro : Meilleur tapis de bureau 2026 ? | PasBureau',
+    metaTitle: 'FlexiSpot MotionX vs WalkingPad A1 Pro : Meilleur tapis de bureau 2026 ? | QuelTapis',
     metaDescription:
       'Match des rois du télétravail : FlexiSpot MotionX (369 €, 46 dB, dès 0,5 km/h) contre WalkingPad A1 Pro (449 €, pliable 180°).',
     productASlug: 'flexispot-motionx-gp01',
@@ -518,7 +518,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'urevo-cyberpad-vs-urevo-strol-2s-pro',
     title: 'Urevo CyberPad vs Urevo Strol 2S Pro',
-    metaTitle: 'Urevo CyberPad (14 %) vs Strol 2S Pro (9 %) : Quel tapis incliné ? | PasBureau',
+    metaTitle: 'Urevo CyberPad (14 %) vs Strol 2S Pro (9 %) : Quel tapis incliné ? | QuelTapis',
     metaDescription:
       'Duel des meilleurs tapis inclinés motorisés Urevo : CyberPad (349 €, 14 %, 48 dB) face au Strol 2S Pro (429 €, 2-en-1 12 km/h).',
     productASlug: 'urevo-cyberpad',
@@ -545,7 +545,7 @@ export const duels: ProductDuel[] = [
   {
     slug: 'domyos-w500b-vs-domyos-w900b',
     title: 'Domyos W500B vs Domyos W900B',
-    metaTitle: 'Decathlon Domyos W500B vs W900B : Quel tapis de marche choisir ? | PasBureau',
+    metaTitle: 'Decathlon Domyos W500B vs W900B : Quel tapis de marche choisir ? | QuelTapis',
     metaDescription:
       'Comparatif 100 % Decathlon : Domyos W500B (399 €, sous bureau 13,5 cm) face au Domyos W900B (549 €, inclinaison motorisée 10 %, 10 km/h).',
     productASlug: 'domyos-w500b',

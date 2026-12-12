@@ -13,7 +13,7 @@ export async function GET(_request: Request, { params }: GoRouteParams) {
   const product = getProductBySlug(productSlug);
 
   if (!product) {
-    return NextResponse.redirect(new URL('/', 'https://pasbureau.fr'), { status: 307 });
+    return NextResponse.redirect(new URL('/', 'https://queltapis.fr'), { status: 307 });
   }
 
   const normalizedMerchant = merchantParam.toLowerCase();
@@ -23,7 +23,7 @@ export async function GET(_request: Request, { params }: GoRouteParams) {
     ) ?? product.offers[0];
 
   if (!matchedOffer) {
-    return NextResponse.redirect(new URL(`/tapis/${product.slug}`, 'https://pasbureau.fr'), {
+    return NextResponse.redirect(new URL(`/tapis/${product.slug}`, 'https://queltapis.fr'), {
       status: 307,
     });
   }

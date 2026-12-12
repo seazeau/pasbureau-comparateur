@@ -1,9 +1,9 @@
 import { Product, CategoryFAQ } from '@/data/types';
 import { getBestOffer } from '@/data/products';
 
-export const SITE_NAME = 'PasBureau';
+export const SITE_NAME = 'QuelTapis';
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://pasbureau.fr'
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://queltapis.fr'
 ).replace(/\/$/, '');
 export const SITE_DESCRIPTION =
   'Comparateur indépendant de tapis de marche sous bureau (walking pads) et tapis de course compacts pliables en France. Specs mesurées, quiz rapide et calculateur télétravail.';

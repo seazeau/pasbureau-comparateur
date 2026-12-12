@@ -37,7 +37,7 @@ export default function OpenGraphImage() {
               fontWeight: 700,
             }}
           >
-            PB
+            QT
           </div>
           <div
             style={{
@@ -47,8 +47,8 @@ export default function OpenGraphImage() {
               letterSpacing: '-0.02em',
             }}
           >
-            <span>Pas</span>
-            <span style={{ color: '#34d399' }}>Bureau</span>
+            <span>Quel</span>
+            <span style={{ color: '#34d399' }}>Tapis</span>
           </div>
           <div
             style={{

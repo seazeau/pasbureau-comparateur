@@ -4,7 +4,7 @@ export const guides: BuyingGuide[] = [
   {
     slug: 'choisir-tapis-de-marche-sous-bureau',
     title: 'Comment choisir son tapis de marche sous bureau en 2026 ?',
-    metaTitle: 'Guide d’achat : Choisir un tapis de marche sous bureau | PasBureau',
+    metaTitle: 'Guide d’achat : Choisir un tapis de marche sous bureau | QuelTapis',
     metaDescription:
       'Taille de bande, bruit en décibels, moteur brushless, hauteur pliée et poids max : les 5 critères chiffrés pour éviter les erreurs d’achat.',
     excerpt:
@@ -39,7 +39,7 @@ export const guides: BuyingGuide[] = [
   {
     slug: 'bureau-assis-debout-et-walking-pad',
     title: 'Installer un walking pad sous un bureau assis-debout : les mesures clés',
-    metaTitle: 'Bureau assis-debout + Walking Pad : Guide d’installation | PasBureau',
+    metaTitle: 'Bureau assis-debout + Walking Pad : Guide d’installation | QuelTapis',
     metaDescription:
       'Hauteur minimale du bureau, largeur entre les pieds, gestion des câbles et ergonomie écran : tout vérifier avant de commander.',
     excerpt:
@@ -67,7 +67,7 @@ export const guides: BuyingGuide[] = [
   {
     slug: 'entretien-lubrification-walking-pad',
     title: 'Entretien et lubrification : faire durer son tapis de marche 5 ans',
-    metaTitle: 'Entretien & Lubrification Walking Pad : Guide Pratique | PasBureau',
+    metaTitle: 'Entretien & Lubrification Walking Pad : Guide Pratique | QuelTapis',
     metaDescription:
       'Quand lubrifier la bande, comment la recentrer et quelle huile silicone utiliser pour éviter la surchauffe moteur de votre tapis de marche.',
     excerpt:

@@ -5,9 +5,9 @@ import { JsonLd } from '@/components/JsonLd';
 import { buildBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Méthodologie de Notation & Protocole de Test | PasBureau',
+  title: 'Méthodologie de Notation & Protocole de Test | QuelTapis',
   description:
-    'Comment PasBureau note chaque tapis de marche et walking pad sur 10 : pondération silence, compacité, confort de bande, prix et SAV en France.',
+    'Comment QuelTapis note chaque tapis de marche et walking pad sur 10 : pondération silence, compacité, confort de bande, prix et SAV en France.',
   alternates: {
     canonical: '/methodologie',
   },
@@ -57,7 +57,7 @@ export default function MethodologiePage() {
           Notre méthodologie de notation
         </h1>
         <p className="mt-3 text-base leading-relaxed text-zinc-600">
-          Chaque tapis référencé sur PasBureau reçoit une note globale sur 10 calculée à partir
+          Chaque tapis référencé sur QuelTapis reçoit une note globale sur 10 calculée à partir
           de 4 critères pondérés. Aucune marque ne peut payer pour améliorer sa note ou masquer
           un défaut.
         </p>
@@ -88,7 +88,7 @@ export default function MethodologiePage() {
         <section className="mt-8 rounded-2xl border border-zinc-200 bg-zinc-50 p-6">
           <h2 className="text-base font-bold text-zinc-950">Financement & indépendance</h2>
           <p className="mt-2 text-sm leading-relaxed text-zinc-600">
-            PasBureau est financé par des liens d’affiliation vers des marchands reconnus en
+            QuelTapis est financé par des liens d’affiliation vers des marchands reconnus en
             France (Decathlon, WalkingPad, Amazon, FitnessBoutique). Les commissions perçues ne
             modifient jamais le prix payé par l’utilisateur ni l’ordre des classements.
           </p>

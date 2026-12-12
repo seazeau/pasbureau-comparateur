@@ -2,9 +2,10 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Menu, X, ChevronDown, Footprints } from 'lucide-react';
+import { Menu, X, ChevronDown } from 'lucide-react';
 import { seoCategories, filterProductsForCategory } from '@/data/categories';
 import { products } from '@/data/products';
+import { BrandLogo } from './BrandLogo';
 
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -15,14 +16,9 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <Link
           href="/"
-          className="flex items-center gap-2.5 text-zinc-950 transition-opacity hover:opacity-80"
+          className="transition-opacity hover:opacity-80"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-950 text-white">
-            <Footprints className="h-4 w-4" aria-hidden="true" />
-          </span>
-          <span className="text-base font-bold tracking-tight">
-            Quel<span className="text-emerald-700">Tapis</span>
-          </span>
+          <BrandLogo size="md" />
         </Link>
 
         {/* Desktop Nav */}

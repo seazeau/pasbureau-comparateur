@@ -1,9 +1,9 @@
 import Link from 'next/link';
-import { Footprints } from 'lucide-react';
 import { seoCategories } from '@/data/categories';
 import { duels } from '@/data/duels';
 import { brandHubs } from '@/data/brands';
 import { AffiliateDisclosure } from './AffiliateDisclosure';
+import { BrandLogo } from './BrandLogo';
 
 export function Footer() {
   return (
@@ -11,13 +11,8 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
           <div className="lg:col-span-1">
-            <Link href="/" className="flex items-center gap-2 text-zinc-950">
-              <span className="flex h-7 w-7 items-center justify-center rounded-md bg-zinc-950 text-white">
-                <Footprints className="h-3.5 w-3.5" aria-hidden="true" />
-              </span>
-              <span className="text-sm font-bold tracking-tight">
-                Quel<span className="text-emerald-700">Tapis</span>
-              </span>
+            <Link href="/" className="inline-block transition-opacity hover:opacity-80">
+              <BrandLogo size="sm" />
             </Link>
             <p className="mt-3 text-xs leading-relaxed text-zinc-600">
               Comparateur indépendant dédié aux tapis de marche sous bureau (walking pads) et

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowRight, Lightbulb, Award, HelpCircle } from 'lucide-react';
+import { ArrowRight, Lightbulb, Award, HelpCircle, ExternalLink } from 'lucide-react';
 import { guides, getGuideBySlug } from '@/data/guides';
 import { getProductBySlug, getBestOffer } from '@/data/products';
 import { MerchantButton } from '@/components/MerchantButton';
@@ -156,6 +156,37 @@ export default async function GuideDetailPage({ params }: GuideDetailPageProps) 
             </section>
           ))}
         </div>
+
+        {/* Optional Accessory Affiliate CTA (acoustic mats, silicone lubricant, etc.) */}
+        {guide.accessoryCta && (
+          <section className="mt-10 rounded-2xl border border-emerald-200 bg-emerald-50/50 p-5 sm:p-6">
+            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+              <div>
+                <span className="font-mono text-xs font-semibold text-emerald-800">
+                  Accessoire recommandé · {guide.accessoryCta.priceHint}
+                </span>
+                <h2 className="mt-1 text-base font-bold text-zinc-950">
+                  {guide.accessoryCta.title}
+                </h2>
+                <p className="mt-1 text-xs leading-relaxed text-zinc-600">
+                  {guide.accessoryCta.description}
+                </p>
+              </div>
+              <a
+                href={guide.accessoryCta.url}
+                target="_blank"
+                rel="nofollow sponsored noopener noreferrer"
+                className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-emerald-700 px-4 py-2.5 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-emerald-800 whitespace-nowrap"
+              >
+                {guide.accessoryCta.buttonLabel}
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+            </div>
+            <div className="mt-3">
+              <AffiliateDisclosure compact />
+            </div>
+          </section>
+        )}
 
         {/* Profile-based Product Recommendations */}
         {guide.recommendations && guide.recommendations.length > 0 && (

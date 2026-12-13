@@ -214,6 +214,165 @@ export const guides: BuyingGuide[] = [
       },
     ],
   },
+  {
+    slug: 'tapis-de-sol-anti-bruit-walking-pad',
+    title: 'Tapis de marche sur parquet : quel tapis de sol anti-bruit choisir ?',
+    metaTitle: 'Tapis de sol anti-bruit pour walking pad sur parquet (2026) | QuelTapis',
+    metaDescription:
+      'Évitez les vibrations sur parquet et les plaintes des voisins du dessous : épaisseur (6 à 10 mm), densité caoutchouc et dimensions idéales pour votre tapis de marche.',
+    excerpt:
+      'Le guide rapide pour isoler votre walking pad sur parquet flottant ou carrelage et réduire jusqu’à 5 dB de vibrations transmises aux voisins.',
+    readingTimeMin: 4,
+    updatedAt: '2026-12-13',
+    categoryLabel: 'Accessoires & Bruit',
+    sections: [
+      {
+        heading: '1. Pourquoi un tapis de sol est indispensable en appartement',
+        paragraphs: [
+          'Même avec un walking pad silencieux à 46–48 dB (comme le WalkingPad A1 Pro, le FlexiSpot MotionX ou le Sperax), chaque impact de talon génère une vibration basse fréquence qui traverse le parquet flottant et la dalle béton jusqu’au plafond de vos voisins du dessous.',
+          'Un tapis de protection haute densité en caoutchouc ou PVC épais absorbe une grande partie de ces chocs, stabilise l’appareil et évite les traces noires des patins sur votre parquet.',
+        ],
+        tip: 'Évitez les tapis de yoga trop mous (mousse NBR) : le poids du tapis de marche (22 à 35 kg) les écrase et les déchire en quelques semaines.',
+      },
+      {
+        heading: '2. Quelle épaisseur et quelles dimensions choisir ?',
+        paragraphs: [
+          'Visez une épaisseur de 6 à 10 mm en PVC haute densité ou caoutchouc recyclé (EPDM). Pour les dimensions, prévoyez environ 160 × 70 cm pour un walking pad standard (qui mesure en moyenne 130 à 148 cm de long sur 55 à 60 cm de large), ou 180 × 80 cm pour un tapis 2-en-1.',
+        ],
+      },
+    ],
+    accessoryCta: {
+      title: 'Tapis de sol anti-bruit haute densité (6–8 mm)',
+      description:
+        'Protège le parquet, absorbe les vibrations pour les voisins et empêche le walking pad de glisser.',
+      buttonLabel: 'Voir les tapis de sol sur Amazon',
+      url: 'https://www.amazon.fr/s?k=tapis+de+sol+tapis+de+marche+anti+bruit+parquet&tag=queltapis-21',
+      priceHint: 'Dès 24 €',
+    },
+    faq: [
+      {
+        question: 'Un tapis de sol réduit-il vraiment le bruit pour les voisins du dessous ?',
+        answer:
+          'Oui, un tapis haute densité de 6 à 10 mm coupe efficacement les vibrations de structure transmises par le plancher (jusqu’à 4 à 5 dB perçus en moins dans la pièce inférieure).',
+      },
+      {
+        question: 'Peut-on poser un walking pad sur de la moquette ?',
+        answer:
+          'Ce n’est pas recommandé directement : la moquette obstrue souvent les grilles de ventilation sous le moteur. Placez toujours une plaque fine rigide ou un tapis de protection dense dessous.',
+      },
+    ],
+  },
+  {
+    slug: 'huile-silicone-tapis-de-marche',
+    title: 'Quelle huile silicone choisir pour lubrifier son tapis de marche ?',
+    metaTitle: 'Huile silicone pour tapis de marche & WalkingPad : Guide (2026) | QuelTapis',
+    metaDescription:
+      'Quelle huile silicone utiliser sur un WalkingPad ou tapis de marche, à quelle fréquence lubrifier et comment l’appliquer sans abîmer la bande.',
+    excerpt:
+      'Pourquoi ne jamais utiliser de WD-40, quelle huile 100 % silicone acheter et le tuto en 3 étapes pour faire durer votre moteur 5 ans.',
+    readingTimeMin: 3,
+    updatedAt: '2026-12-13',
+    categoryLabel: 'Entretien',
+    sections: [
+      {
+        heading: '1. Utilisez exclusivement de l’huile 100 % silicone (jamais de WD-40)',
+        paragraphs: [
+          'La bande d’un walking pad glisse sur une planche en MDF traitée. Les lubrifiants classiques à base de pétrole (comme le WD-40) attaquent le caoutchouc de la bande et la font patiner définitivement.',
+          'Choisissez uniquement un flacon d’huile 100 % silicone dédiée aux tapis de course, idéalement équipé d’une canule longue ou d’une seringue graduée pour atteindre le centre sous la bande sans tout démonter.',
+        ],
+      },
+      {
+        heading: '2. Fréquence et dosage exact',
+        paragraphs: [
+          'Pour un usage télétravail de 1h30 par jour, lubrifiez toutes les 3 à 4 semaines (environ toutes les 25 à 30 heures de marche). Appliquez seulement 5 à 10 ml répartis en deux fins filets sous le côté gauche et le côté droit, puis faites tourner le tapis à 3 km/h pendant 3 minutes en marchant dessus pour répartir le film.',
+        ],
+        tip: 'Trop d’huile fait glisser la bande ! Si vous mettez trop de produit, essuyez l’excédent sur les bords avec un chiffon sec.',
+      },
+    ],
+    accessoryCta: {
+      title: 'Huile 100 % silicone spéciale tapis de marche (avec canule)',
+      description:
+        'Indispensable toutes les 30 heures pour garder un moteur silencieux et éviter la surchauffe.',
+      buttonLabel: 'Voir l’huile silicone sur Amazon',
+      url: 'https://www.amazon.fr/s?k=huile+silicone+tapis+de+course+canule&tag=queltapis-21',
+      priceHint: 'Dès 9 €',
+    },
+    faq: [
+      {
+        question: 'Comment savoir si mon tapis de marche manque d’huile silicone ?',
+        answer:
+          'Trois signes simples : la bande est sèche au toucher lorsque vous glissez la main dessous, le tapis fait un léger bruit de frottement continu ou le moteur chauffe plus vite que d’habitude.',
+      },
+    ],
+  },
+  {
+    slug: 'consommation-electrique-tapis-de-marche',
+    title: 'Combien consomme un tapis de marche en électricité ? (Calcul en €/mois)',
+    metaTitle: 'Consommation électrique d’un tapis de marche : coût réel en €/mois | QuelTapis',
+    metaDescription:
+      'Combien coûte vraiment un walking pad sur votre facture EDF ? Calcul chiffré en kWh et en euros par mois selon votre temps de marche quotidien.',
+    excerpt:
+      'Bonne surprise : marcher 2 heures par jour sur un walking pad coûte moins cher qu’un seul café par mois. Voici le calcul exact.',
+    readingTimeMin: 3,
+    updatedAt: '2026-12-13',
+    categoryLabel: 'Budget & Pratique',
+    sections: [
+      {
+        heading: '1. Puissance réelle consommée à vitesse de bureau (2,5 km/h)',
+        paragraphs: [
+          'Même si un walking pad affiche 735 W (1 CV) ou 900 W en puissance maximale, il ne consomme jamais cette puissance en continu à 2,5 km/h. En marche lente sous bureau, la consommation réelle mesurée à la prise se situe entre 150 W et 300 W (en moyenne ~220 W pour un utilisateur de 75 kg).',
+        ],
+      },
+      {
+        heading: '2. Coût exact sur votre facture d’électricité en France',
+        paragraphs: [
+          'Au tarif réglementé français (~0,20 €/kWh en 2026), 2 heures de marche par jour à 220 W consomment 0,44 kWh/jour, soit environ 0,09 € par jour. Sur 20 jours de télétravail par mois, votre tapis de marche vous coûte environ 1,80 € par mois (soit ~21 € par an).',
+          'En revanche, pensez à éteindre l’interrupteur principal après votre journée : la veille électronique permanente (LED + récepteur télécommande) peut représenter 2 à 5 W inutiles 24h/24.',
+        ],
+        tip: 'Une bande bien lubrifiée réduit les frottements mécaniques et baisse la consommation électrique du moteur jusqu’à 15 %.',
+      },
+    ],
+  },
+  {
+    slug: 'tapis-de-marche-perte-de-poids',
+    title: 'Tapis de marche et perte de poids : combien de pas et de km par jour ?',
+    metaTitle: 'Tapis de marche et perte de poids : combien de pas par jour ? | QuelTapis',
+    metaDescription:
+      'Peut-on vraiment maigrir avec un walking pad sous bureau ? Calories brûlées, vitesse idéale, effet de l’inclinaison et programme réaliste sur 30 jours.',
+    excerpt:
+      'Les chiffres réalistes de dépense calorique en marchant au bureau (et pourquoi l’inclinaison change tout sans vous essouffler).',
+    readingTimeMin: 5,
+    updatedAt: '2026-12-13',
+    categoryLabel: 'Santé & Forme',
+    sections: [
+      {
+        heading: '1. Pourquoi la marche quotidienne bat souvent les séances intenses irrégulières',
+        paragraphs: [
+          'En perte de poids, la régularité (le NEAT — activité physique hors sport) compte plus qu’un sprint isolé. Marcher 1h30 par jour à 2,5 km/h pendant vos réunions représente environ 5 500 pas et 240 à 280 kcal supplémentaires, sans fatigue articulaire ni fringale post-séance.',
+          'Sur 4 jours de télétravail par semaine, cela représente plus de 4 200 kcal par mois uniquement en travaillant — un déficit facile à tenir toute l’année.',
+        ],
+        tip: 'Utilisez notre calculateur télétravail (/calculateur-pas) pour simuler votre dépense exacte selon votre poids, votre vitesse et votre pente.',
+      },
+      {
+        heading: '2. Le levier n°1 : ajouter 5 à 10 % d’inclinaison',
+        paragraphs: [
+          'À 2,5 km/h sur le plat, vous brûlez environ 160 à 185 kcal par heure. En passant à 6 % d’inclinaison (Sperax ou Merach T12) ou 9–14 % (Urevo Strol 2S Pro ou Urevo CyberPad), la dépense grimpe de +40 % à +75 % tout en restant à une allure douce.',
+        ],
+      },
+    ],
+    recommendations: [
+      {
+        profile: 'Meilleur inclinable motorisé (jusqu’à 14 %)',
+        productSlug: 'urevo-cyberpad',
+        why: 'Inclinaison automatique jusqu’à 14 % pour maximiser la dépense calorique sous bureau.',
+      },
+      {
+        profile: 'Inclinaison manuelle 6 % petit prix',
+        productSlug: 'sperax-walking-pad-incline',
+        why: 'Très silencieux (46 dB) avec pente 6 % sous 260 €.',
+      },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string): BuyingGuide | undefined {

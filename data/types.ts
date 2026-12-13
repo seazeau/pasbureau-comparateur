@@ -108,6 +108,14 @@ export interface GuideRecommendation {
   why: string;
 }
 
+export interface GuideAccessoryCta {
+  title: string;
+  description: string;
+  buttonLabel: string;
+  url: string;
+  priceHint: string;
+}
+
 export interface BuyingGuide {
   slug: string;
   title: string;
@@ -119,5 +127,6 @@ export interface BuyingGuide {
   categoryLabel: string;
   sections: GuideSection[];
   recommendations?: GuideRecommendation[];
+  accessoryCta?: GuideAccessoryCta;
   faq?: CategoryFAQ[];
 }

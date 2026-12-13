@@ -287,7 +287,7 @@ export default function HomePage() {
               L’essentiel pour bien mesurer votre bureau et faire durer votre tapis.
             </p>
             <div className="mt-4 space-y-3">
-              {guides.map((guide) => (
+              {guides.slice(0, 4).map((guide) => (
                 <Link
                   key={guide.slug}
                   href={`/guides/${guide.slug}`}

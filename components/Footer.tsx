@@ -63,6 +63,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/codes-promo" className="hover:text-emerald-800">
+                  Codes promo &amp; bons plans
+                </Link>
+              </li>
+              <li>
                 <Link href="/guides" className="hover:text-emerald-800">
                   Guides d’achat &amp; entretien
                 </Link>

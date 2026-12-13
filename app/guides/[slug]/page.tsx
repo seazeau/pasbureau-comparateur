@@ -1,10 +1,18 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowRight, Lightbulb } from 'lucide-react';
+import { ArrowRight, Lightbulb, Award, HelpCircle } from 'lucide-react';
 import { guides, getGuideBySlug } from '@/data/guides';
+import { getProductBySlug, getBestOffer } from '@/data/products';
+import { MerchantButton } from '@/components/MerchantButton';
+import { AffiliateDisclosure } from '@/components/AffiliateDisclosure';
 import { JsonLd } from '@/components/JsonLd';
-import { buildBreadcrumbJsonLd } from '@/lib/seo';
+import {
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  SITE_NAME,
+  SITE_URL,
+} from '@/lib/seo';
 
 interface GuideDetailPageProps {
   params: Promise<{ slug: string }>;
@@ -36,15 +44,40 @@ export default async function GuideDetailPage({ params }: GuideDetailPageProps) 
     notFound();
   }
 
-  const breadcrumb = buildBreadcrumbJsonLd([
-    { name: 'Accueil', path: '/' },
-    { name: 'Guides', path: '/guides' },
-    { name: guide.title, path: `/guides/${guide.slug}` },
-  ]);
+  const jsonLd: Record<string, unknown>[] = [
+    buildBreadcrumbJsonLd([
+      { name: 'Accueil', path: '/' },
+      { name: 'Guides', path: '/guides' },
+      { name: guide.title, path: `/guides/${guide.slug}` },
+    ]),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: guide.title,
+      description: guide.metaDescription,
+      dateModified: guide.updatedAt,
+      datePublished: guide.updatedAt,
+      author: {
+        '@type': 'Organization',
+        name: SITE_NAME,
+        url: SITE_URL,
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: SITE_NAME,
+        url: SITE_URL,
+      },
+      mainEntityOfPage: `${SITE_URL}/guides/${guide.slug}`,
+    },
+  ];
+
+  if (guide.faq && guide.faq.length > 0) {
+    jsonLd.push(buildFaqJsonLd(guide.faq));
+  }
 
   return (
     <>
-      <JsonLd data={breadcrumb} />
+      <JsonLd data={jsonLd} />
       <article className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
         <nav aria-label="Fil d'Ariane" className="text-xs text-zinc-500">
           <ol className="flex items-center gap-1.5">
@@ -66,7 +99,8 @@ export default async function GuideDetailPage({ params }: GuideDetailPageProps) 
 
         <header className="mt-4">
           <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-800">
-            {guide.categoryLabel} · {guide.readingTimeMin} min de lecture
+            {guide.categoryLabel} · {guide.readingTimeMin} min de lecture · Mis à jour le{' '}
+            {guide.updatedAt}
           </p>
           <h1 className="mt-2 text-3xl font-bold tracking-tight text-zinc-950 sm:text-4xl">
             {guide.title}
@@ -74,15 +108,43 @@ export default async function GuideDetailPage({ params }: GuideDetailPageProps) 
           <p className="mt-3 text-base leading-relaxed text-zinc-600">{guide.excerpt}</p>
         </header>
 
+        {/* Quick Table of Contents for long pillar guides */}
+        {guide.sections.length >= 4 && (
+          <nav
+            aria-label="Sommaire du guide"
+            className="mt-6 rounded-2xl border border-zinc-200 bg-zinc-50/70 p-4"
+          >
+            <p className="text-xs font-semibold uppercase tracking-wider text-zinc-500">
+              Sommaire
+            </p>
+            <ol className="mt-2.5 space-y-1.5 text-xs font-medium text-zinc-700">
+              {guide.sections.map((section, idx) => (
+                <li key={section.heading}>
+                  <a href={`#section-${idx + 1}`} className="hover:text-emerald-800 hover:underline">
+                    {section.heading}
+                  </a>
+                </li>
+              ))}
+              {guide.recommendations && guide.recommendations.length > 0 && (
+                <li>
+                  <a href="#recommandations" className="font-semibold text-emerald-800 hover:underline">
+                    Nos choix recommandés par profil →
+                  </a>
+                </li>
+              )}
+            </ol>
+          </nav>
+        )}
+
         <div className="mt-8 space-y-8 border-t border-zinc-200 pt-8">
-          {guide.sections.map((section) => (
-            <section key={section.heading}>
+          {guide.sections.map((section, idx) => (
+            <section key={section.heading} id={`section-${idx + 1}`} className="scroll-mt-24">
               <h2 className="text-xl font-bold tracking-tight text-zinc-950">
                 {section.heading}
               </h2>
               <div className="mt-3 space-y-3 text-sm leading-relaxed text-zinc-700 sm:text-base">
-                {section.paragraphs.map((p, idx) => (
-                  <p key={idx}>{p}</p>
+                {section.paragraphs.map((p, pIdx) => (
+                  <p key={pIdx}>{p}</p>
                 ))}
               </div>
               {section.tip && (
@@ -94,6 +156,89 @@ export default async function GuideDetailPage({ params }: GuideDetailPageProps) 
             </section>
           ))}
         </div>
+
+        {/* Profile-based Product Recommendations */}
+        {guide.recommendations && guide.recommendations.length > 0 && (
+          <section id="recommandations" className="mt-12 scroll-mt-24 border-t border-zinc-200 pt-10">
+            <div className="flex items-center gap-2">
+              <Award className="h-5 w-5 text-emerald-700" aria-hidden="true" />
+              <h2 className="text-xl font-bold tracking-tight text-zinc-950">
+                Quel modèle choisir selon votre profil ?
+              </h2>
+            </div>
+            <p className="mt-1.5 text-sm text-zinc-600">
+              Notre synthèse directe issue de nos 27 modèles comparés en France.
+            </p>
+
+            <div className="mt-5 space-y-3">
+              {guide.recommendations.map((rec) => {
+                const product = getProductBySlug(rec.productSlug);
+                if (!product) return null;
+                const bestOffer = getBestOffer(product);
+                return (
+                  <div
+                    key={rec.productSlug}
+                    className="flex flex-col justify-between gap-4 rounded-2xl border border-zinc-200 bg-white p-4 sm:flex-row sm:items-center"
+                  >
+                    <div className="min-w-0 flex-1">
+                      <span className="inline-block rounded-md bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-800">
+                        {rec.profile}
+                      </span>
+                      <h3 className="mt-1 text-base font-bold text-zinc-950">
+                        <Link href={`/tapis/${product.slug}`} className="hover:text-emerald-800">
+                          {product.name}
+                        </Link>{' '}
+                        <span className="font-mono text-xs font-semibold text-zinc-500">
+                          ({product.rating.overall.toFixed(1)}/10)
+                        </span>
+                      </h3>
+                      <p className="mt-1 text-xs leading-relaxed text-zinc-600">{rec.why}</p>
+                    </div>
+
+                    <div className="flex shrink-0 flex-col items-stretch gap-1.5 sm:items-end">
+                      <MerchantButton
+                        offer={bestOffer}
+                        productSlug={product.slug}
+                        variant="primary"
+                        className="min-w-[175px]"
+                      />
+                      <Link
+                        href={`/tapis/${product.slug}`}
+                        className="text-center text-xs font-semibold text-zinc-600 hover:text-emerald-800 sm:text-right"
+                      >
+                        Voir la fiche complète →
+                      </Link>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="mt-4">
+              <AffiliateDisclosure compact />
+            </div>
+          </section>
+        )}
+
+        {/* Structured FAQ */}
+        {guide.faq && guide.faq.length > 0 && (
+          <section className="mt-12 border-t border-zinc-200 pt-10" aria-labelledby="guide-faq">
+            <div className="flex items-center gap-2">
+              <HelpCircle className="h-4 w-4 text-emerald-700" aria-hidden="true" />
+              <h2 id="guide-faq" className="text-xl font-bold tracking-tight text-zinc-950">
+                Questions fréquentes
+              </h2>
+            </div>
+            <div className="mt-4 divide-y divide-zinc-200 rounded-2xl border border-zinc-200 bg-white">
+              {guide.faq.map((item, idx) => (
+                <div key={idx} className="p-5">
+                  <h3 className="text-sm font-semibold text-zinc-950">{item.question}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-zinc-600">{item.answer}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-zinc-200 bg-zinc-50 p-6">
           <div>

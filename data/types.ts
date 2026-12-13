@@ -102,6 +102,12 @@ export interface GuideSection {
   tip?: string;
 }
 
+export interface GuideRecommendation {
+  profile: string;
+  productSlug: string;
+  why: string;
+}
+
 export interface BuyingGuide {
   slug: string;
   title: string;
@@ -112,4 +118,6 @@ export interface BuyingGuide {
   updatedAt: string;
   categoryLabel: string;
   sections: GuideSection[];
+  recommendations?: GuideRecommendation[];
+  faq?: CategoryFAQ[];
 }

@@ -14,9 +14,9 @@ export function AffiliateDisclosure({ compact = false }: AffiliateDisclosureProp
       <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400" aria-hidden="true" />
       <span>
         Transparence affiliation : certains liens vers WalkingPad, Decathlon, Amazon ou
-        FitnessBoutique sont affiliés. Si vous achetez via ces liens, QuelTapis peut percevoir
-        une commission sans aucun surcoût pour vous — nos classements et notes restent
-        100 % indépendants.
+        FitnessBoutique sont affiliés. En tant que Partenaire Amazon, QuelTapis réalise un
+        bénéfice sur les achats remplissant les conditions requises, sans aucun surcoût pour
+        vous — nos classements et notes restent 100 % indépendants.
       </span>
     </p>
   );

@@ -31,7 +31,10 @@ export function MerchantButton({
   className = '',
 }: MerchantButtonProps) {
   const merchantKey = offer.merchant.toLowerCase().replace(/\s+/g, '');
-  const href = productSlug ? `/go/${productSlug}/${merchantKey}` : offer.affiliateUrl;
+  const href =
+    productSlug && offer.merchant !== 'Amazon'
+      ? `/go/${productSlug}/${merchantKey}`
+      : offer.affiliateUrl;
 
   const baseStyles =
     'inline-flex items-center justify-between gap-2.5 rounded-lg font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700';
